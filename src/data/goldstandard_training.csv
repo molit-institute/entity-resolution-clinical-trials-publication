@@ -1,0 +1,851 @@
+query_name,query_city,candidate_name,candidate_name_norm,candidate_city,label
+Investigational Site Number : 2760004,Ulm,Sine Institute,sine institute,Munich,0
+Investigational Site Number : 2760004,Ulm,Institut für Site und Facility Management,institut fuer site und facility management,Ahlen,0
+Investigational Site Number : 2760004,Ulm,"Institut für Abfall, Abwasser, Site und Facility Management",institut fuer abfall abwasser site und facility management,Ahlen,0
+Investigational Site Number : 2760004,Ulm,German Institute of Rubber Technology,german institute of rubber technology,Hanover,0
+Investigational Site Number : 2760004,Ulm,HUBER Diffraktionstechnik GmbH & Co. KG (Germany),huber diffraktionstechnik and co kg,Rimsting,0
+Investigational Site Number : 2760004,Ulm,Chemisches und Veterinäruntersuchungsamt Stuttgart,chemisches und veterinaeruntersuchungsamt stuttgart,Fellbach,0
+Investigational Site Number : 2760004,Ulm,Chemisches und Veterinäruntersuchungsamt Karlsruhe,chemisches und veterinaeruntersuchungsamt karlsruhe,Karlsruhe,0
+Investigational Site Number : 2760004,Ulm,Nationales Centrum für Tumorerkrankungen Dresden,nationales centrum fuer tumorerkrankungen dresden,Dresden,0
+Investigational Site Number : 2760004,Ulm,Fraunhofer Institute for Secure Information Technology,fraunhofer institute for secure information technology,Darmstadt,0
+Investigational Site Number : 2760004,Ulm,ERN-RND,ern rnd,Tübingen,0
+Universitaetsklinikum Frankfurt - Klinikum der Johann Wolfgang Goethe Universitaet,Frankfurt,Universitätsklinikum Frankfurt,universitaetsklinikum frankfurt,Frankfurt am Main,1
+Universitaetsklinikum Frankfurt - Klinikum der Johann Wolfgang Goethe Universitaet,Frankfurt,University Hospital Frankfurt,university hospital frankfurt,Frankfurt am Main,1
+Universitaetsklinikum Frankfurt - Klinikum der Johann Wolfgang Goethe Universitaet,Frankfurt,Klinikum Frankfurt Höchst,hospital frankfurt hoechst,Frankfurt am Main,0
+Universitaetsklinikum Frankfurt - Klinikum der Johann Wolfgang Goethe Universitaet,Frankfurt,Frankfurter Goethe Haus – Freies Deutsches Hochstift,frankfurter goethe haus,Frankfurt am Main,0
+Universitaetsklinikum Frankfurt - Klinikum der Johann Wolfgang Goethe Universitaet,Frankfurt,Johannes Wesling Klinikum Minden,johannes wesling hospital minden,Minden,0
+Universitaetsklinikum Frankfurt - Klinikum der Johann Wolfgang Goethe Universitaet,Frankfurt,Translationale Onkologie an der Universitätsmedizin der Johannes Gutenberg-Universität Mainz,translationale onkologie an der universitaetsmedizin der johannes gutenberg universitaet mainz,Mainz,0
+Universitaetsklinikum Frankfurt - Klinikum der Johann Wolfgang Goethe Universitaet,Frankfurt,Goethe Institut,goethe institut,Munich,0
+Universitaetsklinikum Frankfurt - Klinikum der Johann Wolfgang Goethe Universitaet,Frankfurt,Universitätsklinikum des Saarlandes,universitaetsklinikum des saarlandes,Homburg,0
+Universitaetsklinikum Frankfurt - Klinikum der Johann Wolfgang Goethe Universitaet,Frankfurt,Universitätsklinikum Brandenburg an der Havel,universitaetsklinikum brandenburg an der havel,Brandenburg,0
+Universitaetsklinikum Frankfurt - Klinikum der Johann Wolfgang Goethe Universitaet,Frankfurt,Universität der Bundeswehr München,universitaet der bundeswehr muenchen,Munich,0
+Local Institution - 0264,Münster,Fraunhofer Research Institution for Battery Cell Production,fraunhofer research institution for battery cell production,Münster,0
+Local Institution - 0264,Münster,ICLEI - Local Governments for Sustainability,iclei,Bonn,0
+Local Institution - 0264,Münster,ICLEI - Local Governments for Sustainability,iclei,Freiburg,0
+Local Institution - 0264,Münster,Fraunhofer Research Institution for Additive Manufacturing Technologies IAPT,fraunhofer research institution for additive manufacturing technologies iapt,Hamburg,0
+Local Institution - 0264,Münster,Senckenberg - Leibniz Institution for Biodiversity and Earth System Research,senckenberg,Frankfurt am Main,0
+Local Institution - 0264,Münster,Fraunhofer Research Institution for Energy Infrastructures and Geotechnologies IEG,fraunhofer research institution for energy infrastructures and geotechnologies ieg,Bochum,0
+Local Institution - 0264,Münster,Fraunhofer Research Institution for Microsystems and Solid State Technologies,fraunhofer research institution for microsystems and solid state technologies,Munich,0
+Local Institution - 0264,Münster,Fraunhofer Research Institution for Materials Recycling and Resource Strategies IWKS,fraunhofer research institution for materials recycling and resource strategies iwks,Alzenau in Unterfranken,0
+Local Institution - 0264,Münster,Fraunhofer Research Institution for Individualized and Cell-Based Medical Engineering,fraunhofer research institution for individualized and cell based medical engineering,Lübeck,0
+Local Institution - 0264,Münster,Senckenberg Research Institute and Natural History Museum Frankfurt/M,senckenberg research institute and natural history museum frankfurt m,Frankfurt am Main,0
+Universitaetsklinikum Koeln (AoeR),Cologne,Universitätsklinikum Erlangen,universitaetsklinikum erlangen,Erlangen,0
+Universitaetsklinikum Koeln (AoeR),Cologne,Universitätsklinikum Tübingen,universitaetsklinikum tuebingen,Tübingen,0
+Universitaetsklinikum Koeln (AoeR),Cologne,Universitätsklinikum Aachen,universitaetsklinikum aachen,Aachen,0
+Universitaetsklinikum Koeln (AoeR),Cologne,Universitätsklinikum Würzburg,universitaetsklinikum wuerzburg,Würzburg,0
+Universitaetsklinikum Koeln (AoeR),Cologne,Universitätsklinikum des Saarlandes,universitaetsklinikum des saarlandes,Homburg,0
+Universitaetsklinikum Koeln (AoeR),Cologne,Augenklinik Universitätsklinikum Würzburg,augenklinik universitaetsklinikum wuerzburg,Würzburg,0
+Universitaetsklinikum Koeln (AoeR),Cologne,Universitätsklinikum Knappschaftskrankenhaus Bochum,universitaetsklinikum knappschaftskrankenhaus bochum,Bochum,0
+Universitaetsklinikum Koeln (AoeR),Cologne,Helios Universitätsklinikum Wuppertal,helios universitaetsklinikum wuppertal,Wuppertal,0
+Universitaetsklinikum Koeln (AoeR),Cologne,LWL-Universitätsklinikum Bochum,lwl universitaetsklinikum bochum,Bochum,0
+Universitaetsklinikum Koeln (AoeR),Cologne,Herzzentrum Dresden Universitaetsklinik,herzzentrum dresden universitaetsklinikum,Dresden,0
+"University of Muenster, Dept. of Dermatology, Central Study Coordination for innovative Dermatology",Münster,University of Münster,university of muenster,Münster,1
+"University of Muenster, Dept. of Dermatology, Central Study Coordination for innovative Dermatology",Münster,University of Münster,university of muenster,Münster,1
+"University of Muenster, Dept. of Dermatology, Central Study Coordination for innovative Dermatology",Münster,Muenster University of Applied Sciences,muenster university of applied sciences,Münster,0
+"University of Muenster, Dept. of Dermatology, Central Study Coordination for innovative Dermatology",Münster,Dermatologie Freiburg,dermatologie freiburg,Freiburg,0
+"University of Muenster, Dept. of Dermatology, Central Study Coordination for innovative Dermatology",Münster,Berufsverband der Deutschen Dermatologen,berufsverband der deutschen dermatologen,Euskirchen,0
+"University of Muenster, Dept. of Dermatology, Central Study Coordination for innovative Dermatology",Münster,Central Institute of Mental Health,central institute of mental health,Mannheim,0
+"University of Muenster, Dept. of Dermatology, Central Study Coordination for innovative Dermatology",Münster,European Association for the Study of Diabetes,european association for the study of diabetes,Düsseldorf,0
+"University of Muenster, Dept. of Dermatology, Central Study Coordination for innovative Dermatology",Münster,European Foundation for the Study of Diabetes,european foundation for the study of diabetes,Düsseldorf,0
+"University of Muenster, Dept. of Dermatology, Central Study Coordination for innovative Dermatology",Münster,Max Planck Institute for the Study of Societies,max planck institute for the study of societies,Cologne,0
+"University of Muenster, Dept. of Dermatology, Central Study Coordination for innovative Dermatology",Münster,Centre for innovative process engineering,center for innovative process engineering,Stuhr,0
+RoMed Klinikum Rosenheim,Rosenheim,ift Rosenheim,ift rosenheim,Rosenheim,0
+RoMed Klinikum Rosenheim,Rosenheim,TH Rosenheim,th rosenheim,Rosenheim,0
+RoMed Klinikum Rosenheim,Rosenheim,Augencentrum Rosenheim,augencentrum rosenheim,Rosenheim,0
+RoMed Klinikum Rosenheim,Rosenheim,RoMed Kliniken,romed kliniken,Rosenheim,1
+RoMed Klinikum Rosenheim,Rosenheim,University of Hohenheim,university of hohenheim,Stuttgart,0
+RoMed Klinikum Rosenheim,Rosenheim,DJO Global (Germany),djo global,Freiburg,0
+RoMed Klinikum Rosenheim,Rosenheim,Rhön-Klinikum,rhoen hospital,Bad Neustadt an der Saale,0
+RoMed Klinikum Rosenheim,Rosenheim,LMU Klinikum,lmu hospital,Munich,0
+RoMed Klinikum Rosenheim,Rosenheim,Klinikum Hanau,hospital hanau,Hanau,0
+RoMed Klinikum Rosenheim,Rosenheim,Westpfalz Klinikum,westpfalz hospital,Kaiserslautern,0
+Local Institution - 0103,Gera,ICLEI - Local Governments for Sustainability,iclei,Bonn,0
+Local Institution - 0103,Gera,ICLEI - Local Governments for Sustainability,iclei,Freiburg,0
+Local Institution - 0103,Gera,Fraunhofer Research Institution for Battery Cell Production,fraunhofer research institution for battery cell production,Münster,0
+Local Institution - 0103,Gera,Fraunhofer Research Institution for Additive Manufacturing Technologies IAPT,fraunhofer research institution for additive manufacturing technologies iapt,Hamburg,0
+Local Institution - 0103,Gera,Senckenberg - Leibniz Institution for Biodiversity and Earth System Research,senckenberg,Frankfurt am Main,0
+Local Institution - 0103,Gera,Fraunhofer Research Institution for Energy Infrastructures and Geotechnologies IEG,fraunhofer research institution for energy infrastructures and geotechnologies ieg,Bochum,0
+Local Institution - 0103,Gera,Fraunhofer Research Institution for Microsystems and Solid State Technologies,fraunhofer research institution for microsystems and solid state technologies,Munich,0
+Local Institution - 0103,Gera,Fraunhofer Research Institution for Materials Recycling and Resource Strategies IWKS,fraunhofer research institution for materials recycling and resource strategies iwks,Alzenau in Unterfranken,0
+Local Institution - 0103,Gera,Fraunhofer Research Institution for Individualized and Cell-Based Medical Engineering,fraunhofer research institution for individualized and cell based medical engineering,Lübeck,0
+Local Institution - 0103,Gera,Senckenberg Research Institute and Natural History Museum Frankfurt/M,senckenberg research institute and natural history museum frankfurt m,Frankfurt am Main,0
+Hochtaunus-Kliniken Bad Homburg,Bad Homburg,Accadis Hochschule Bad Homburg,accadis hochschule bad homburg,Bad Homburg,0
+Hochtaunus-Kliniken Bad Homburg,Bad Homburg,Asklepios Kliniken Bad Abbach,asklepios kliniken bad abbach,Bad Abbach,0
+Hochtaunus-Kliniken Bad Homburg,Bad Homburg,Klinik Bad Bergzabern,hospital bad bergzabern,Bad Bergzaben,0
+Hochtaunus-Kliniken Bad Homburg,Bad Homburg,Klinik Bad Reichenhall,hospital bad reichenhall,Bad Reichenhall,0
+Hochtaunus-Kliniken Bad Homburg,Bad Homburg,Klinik Bad Oexen,hospital bad oexen,Bad Oeynhausen,0
+Hochtaunus-Kliniken Bad Homburg,Bad Homburg,Asklepios Kliniken Hamburg,asklepios kliniken hamburg,Hamburg,0
+Hochtaunus-Kliniken Bad Homburg,Bad Homburg,Schön Klinik Bad Aibling,schoen hospital bad aibling,Bad Aibling,0
+Hochtaunus-Kliniken Bad Homburg,Bad Homburg,TCM-Klinik Bad Kötzting,tcm hospital bad koetzting,Arnbruck,0
+Hochtaunus-Kliniken Bad Homburg,Bad Homburg,BG Klinikum Hamburg,bg hospital hamburg,Hamburg,0
+Hochtaunus-Kliniken Bad Homburg,Bad Homburg,Klinikum Coburg,hospital coburg,Coburg,0
+Klinikum Nuernberg,Nuremberg,Klinikum Nürnberg,hospital nuernberg,Nuremberg,1
+Klinikum Nuernberg,Nuremberg,TH Nürnberg,th nuernberg,Nuremberg,0
+Klinikum Nuernberg,Nuremberg,Tiergarten Nürnberg,tiergarten nuernberg,Nuremberg,0
+Klinikum Nuernberg,Nuremberg,Stadtbibliothek Nürnberg,stadtbibliothek nuernberg,Nuremberg,0
+Klinikum Nuernberg,Nuremberg,Hochschule für Musik Nürnberg,hochschule fuer musik nuernberg,Nuremberg,0
+Klinikum Nuernberg,Nuremberg,Evangelische Hochschule Nürnberg,evangelische hochschule nuernberg,Nuremberg,0
+Klinikum Nuernberg,Nuremberg,Akademie der Bildenden Künste Nürnberg,akademie der bildenden kuenste nuernberg,Nuremberg,0
+Klinikum Nuernberg,Nuremberg,Schön Klinik Nürnberg Fürth,schoen hospital nuernberg fuerth,Fürth,0
+Klinikum Nuernberg,Nuremberg,Friedrich-Alexander-Universität Erlangen-Nürnberg,friedrich alexander universitaet erlangen nuernberg,Erlangen,0
+Klinikum Nuernberg,Nuremberg,Helmholtz Institute Erlangen-Nürnberg,helmholtz institute erlangen nuernberg,Erlangen,0
+Universitätsklinikum Freiburg,Freiburg im Breisgau,Universitätsklinikum Freiburg,universitaetsklinikum freiburg,Freiburg im Breisgau,1
+Universitätsklinikum Freiburg,Freiburg im Breisgau,Dermatologie Freiburg,dermatologie freiburg,Freiburg,0
+Universitätsklinikum Freiburg,Freiburg im Breisgau,Universitätsklinikum Erlangen,universitaetsklinikum erlangen,Erlangen,0
+Universitätsklinikum Freiburg,Freiburg im Breisgau,Universitätsklinikum Tübingen,universitaetsklinikum tuebingen,Tübingen,0
+Universitätsklinikum Freiburg,Freiburg im Breisgau,Universitätsklinikum Aachen,universitaetsklinikum aachen,Aachen,0
+Universitätsklinikum Freiburg,Freiburg im Breisgau,Universitätsklinikum Würzburg,universitaetsklinikum wuerzburg,Würzburg,0
+Universitätsklinikum Freiburg,Freiburg im Breisgau,Orthopädische Universitätsklinik,orthopaedische universitaetsklinikum,Magdeburg,0
+Universitätsklinikum Freiburg,Freiburg im Breisgau,Universitätsklinikum des Saarlandes,universitaetsklinikum des saarlandes,Homburg,0
+Universitätsklinikum Freiburg,Freiburg im Breisgau,Augenklinik Universitätsklinikum Würzburg,augenklinik universitaetsklinikum wuerzburg,Würzburg,0
+Universitätsklinikum Freiburg,Freiburg im Breisgau,Universitätsklinikum Knappschaftskrankenhaus Bochum,universitaetsklinikum knappschaftskrankenhaus bochum,Bochum,0
+Gyn.-onkolog. Gemeinschaftspraxis Hildesheim,Hildesheim,Universität Hildesheim,universitaet hildesheim,Hildesheim,0
+Gyn.-onkolog. Gemeinschaftspraxis Hildesheim,Hildesheim,Dommuseum Hildesheim,dommuseum hildesheim,Hildesheim,0
+Gyn.-onkolog. Gemeinschaftspraxis Hildesheim,Hildesheim,Hochschule für angewandte Wissenschaft und Kunst Hildesheim/Holzminden/Göttingen,hochschule fuer angewandte wissenschaft und kunst hildesheim holzminden goettingen,Hildesheim,0
+Gyn.-onkolog. Gemeinschaftspraxis Hildesheim,Hildesheim,GKN (Germany),gkn,Radevormwald,0
+Gyn.-onkolog. Gemeinschaftspraxis Hildesheim,Hildesheim,WEK Tierarzt,wek tierarzt,Visbek,0
+Gyn.-onkolog. Gemeinschaftspraxis Hildesheim,Hildesheim,Arbeitsgemeinschaft Urologische Onkologie,arbeitsgemeinschaft urologische onkologie,Mecklenburg,0
+Gyn.-onkolog. Gemeinschaftspraxis Hildesheim,Hildesheim,Arbeitsgemeinschaft Dermatologische Onkologie,arbeitsgemeinschaft dermatologische onkologie,Saarbrücken,0
+Gyn.-onkolog. Gemeinschaftspraxis Hildesheim,Hildesheim,Arbeitsgemeinschaft Gynäkologische Onkologie Studiengruppe,arbeitsgemeinschaft gynaekologische onkologie studiengruppe,Wiesbaden,0
+Gyn.-onkolog. Gemeinschaftspraxis Hildesheim,Hildesheim,Berufsverband Niedergelassener Gynäkologischer Onkologen,berufsverband niedergelassener gynaekologischer onkologen,Neuenhagen,0
+Gyn.-onkolog. Gemeinschaftspraxis Hildesheim,Hildesheim,Centrum für Integrierte Onkologie,centrum fuer integrierte onkologie,Bonn,0
+Klinikum Kassel,Kassel,Klinikum Kassel,hospital kassel,Kassel,1
+Klinikum Kassel,Kassel,Vitos Orthopedic Clinic Kassel,vitos orthopedic hospital kassel,Kassel,0
+Klinikum Kassel,Kassel,Paracelsus Elena Klinik Kassel,paracelsus elena hospital kassel,Kassel,0
+Klinikum Kassel,Kassel,Universität Kassel,universitaet kassel,Kassel,0
+Klinikum Kassel,Kassel,University of Kassel,university of kassel,Kassel,0
+Klinikum Kassel,Kassel,Marienkrankenhaus Kassel,marienkrankenhaus kassel,Kassel,0
+Klinikum Kassel,Kassel,Museumslandschaft Hessen Kassel,museumslandschaft hessen kassel,Kassel,0
+Klinikum Kassel,Kassel,Philipps University of Marburg,philipps university of marburg,Marburg,0
+Klinikum Kassel,Kassel,Paracelsus-Kliniken,paracelsus kliniken,Osnabrück,0
+Klinikum Kassel,Kassel,Rhön-Klinikum,rhoen hospital,Bad Neustadt an der Saale,0
+Sozialstiftung Bamberg,Bamberg,Sozialstiftung Bamberg,sozialstiftung bamberg,Bamberg,1
+Sozialstiftung Bamberg,Bamberg,Staatsbibliothek Bamberg,staatsbibliothek bamberg,Bamberg,0
+Sozialstiftung Bamberg,Bamberg,University of Bamberg,university of bamberg,Bamberg,0
+Sozialstiftung Bamberg,Bamberg,Natural History Museum Bamberg,natural history museum bamberg,Bamberg,0
+Sozialstiftung Bamberg,Bamberg,Universität Hamburg,universitaet hamburg,Hamburg,0
+Sozialstiftung Bamberg,Bamberg,HAW Hamburg,haw hamburg,Hamburg,0
+Sozialstiftung Bamberg,Bamberg,Mammazentrum Hamburg,mammazentrum hamburg,Hamburg,0
+Sozialstiftung Bamberg,Bamberg,Marienkrankenhaus Hamburg,marienkrankenhaus hamburg,Hamburg,0
+Sozialstiftung Bamberg,Bamberg,Kooperationsstelle Hamburg,kooperationsstelle hamburg,Hamburg,0
+Sozialstiftung Bamberg,Bamberg,Dermatologikum Hamburg,dermatologikum hamburg,Hamburg,0
+MVZ am Klinikum Aschaffenburg,Aschaffenburg,Technische Hochschule Aschaffenburg,technische hochschule aschaffenburg,Aschaffenburg,0
+MVZ am Klinikum Aschaffenburg,Aschaffenburg,Klinikum Aschaffenburg,hospital aschaffenburg,A-Burg,0
+MVZ am Klinikum Aschaffenburg,Aschaffenburg,Klinikum am Weissenhof,hospital am weissenhof,Weinsberg,0
+MVZ am Klinikum Aschaffenburg,Aschaffenburg,MVZ - Kurfürstendamm,mvz,Berlin,0
+MVZ am Klinikum Aschaffenburg,Aschaffenburg,Amedes MVZ Hamburg,amedes mvz hamburg,Hamburg,0
+MVZ am Klinikum Aschaffenburg,Aschaffenburg,MVZ Labor Ravensburg,mvz labor ravensburg,Ravensburg,0
+MVZ am Klinikum Aschaffenburg,Aschaffenburg,Museum am Schölerberg,museum am schoelerberg,Osnabrück,0
+MVZ am Klinikum Aschaffenburg,Aschaffenburg,Senckenberg am Meer,senckenberg am meer,Wilhelmshaven,0
+MVZ am Klinikum Aschaffenburg,Aschaffenburg,Museum am Rothenbaum,museum am rothenbaum,Hamburg,0
+MVZ am Klinikum Aschaffenburg,Aschaffenburg,Rückenzentrum am Michel,rueckenzentrum am michel,Hamburg,0
+Teva Investigational Site 32879,Frankfurt,Teva Pharmaceuticals (Germany),teva pharmaceuticals,Ulm,0
+Teva Investigational Site 32879,Frankfurt,Theva (Germany),theva,Ismaning,0
+Teva Investigational Site 32879,Frankfurt,Sine Institute,sine institute,Munich,0
+Teva Investigational Site 32879,Frankfurt,Institut für Site und Facility Management,institut fuer site und facility management,Ahlen,0
+Teva Investigational Site 32879,Frankfurt,"Institut für Abfall, Abwasser, Site und Facility Management",institut fuer abfall abwasser site und facility management,Ahlen,0
+Teva Investigational Site 32879,Frankfurt,Chemisches und Veterinäruntersuchungsamt Stuttgart,chemisches und veterinaeruntersuchungsamt stuttgart,Fellbach,0
+Teva Investigational Site 32879,Frankfurt,Chemisches und Veterinäruntersuchungsamt Karlsruhe,chemisches und veterinaeruntersuchungsamt karlsruhe,Karlsruhe,0
+Teva Investigational Site 32879,Frankfurt,Nationales Centrum für Tumorerkrankungen Dresden,nationales centrum fuer tumorerkrankungen dresden,Dresden,0
+Teva Investigational Site 32879,Frankfurt,Fraunhofer Institute for Secure Information Technology,fraunhofer institute for secure information technology,Darmstadt,0
+Teva Investigational Site 32879,Frankfurt,Energieversorgungs und Verkehrsgesellschaft Aachen (Germany),energieversorgungs und verkehrsgesellschaft aachen,Aachen,0
+CaritasKlinikum Saarbrücken St. Theresia,Saarbrücken,cts CaritasKlinikum Saarbrücken,cts caritasklinikum saarbruecken,Saarbrücken,1
+CaritasKlinikum Saarbrücken St. Theresia,Saarbrücken,Saarbrücken Stadtwerke (Germany),saarbruecken stadtwerke,Saarbrücken,0
+CaritasKlinikum Saarbrücken St. Theresia,Saarbrücken,Klinikum Saarbrücken,hospital saarbruecken,Saarbrücken,0
+CaritasKlinikum Saarbrücken St. Theresia,Saarbrücken,St. Marien- und St. Annastiftskrankenhaus,sankt marien und sankt annastiftskrankenhaus,Ludwigshafen am Rhein,0
+CaritasKlinikum Saarbrücken St. Theresia,Saarbrücken,Krankenhaus St. Elisabeth und St. Barbara,hospital sankt elisabeth und sankt barbara,Halle,0
+CaritasKlinikum Saarbrücken St. Theresia,Saarbrücken,Klinikum St. Georg,hospital sankt georg,Leipzig,0
+CaritasKlinikum Saarbrücken St. Theresia,Saarbrücken,St. Mauritius Therapieklinik,sankt mauritius therapieklinik,Meerbusch,0
+CaritasKlinikum Saarbrücken St. Theresia,Saarbrücken,St. Josefs Hospital,sankt josefs hospital,Wiesbaden,0
+CaritasKlinikum Saarbrücken St. Theresia,Saarbrücken,St. Bernward Krankenhaus,sankt bernward hospital,Hildesheim,0
+CaritasKlinikum Saarbrücken St. Theresia,Saarbrücken,St. Vincentius-Kliniken,sankt vincentius kliniken,Karlsruhe,0
+Rotkreuzklinikum München,München,Rotkreuzklinikum München,rotkreuzklinikum muenchen,Munich,1
+Rotkreuzklinikum München,München,Verkehrsinstitut München,verkehrsinstitut muenchen,Munich,0
+Rotkreuzklinikum München,München,Reproduktionsmedizin München,reproduktionsmedizin muenchen,Munich,0
+Rotkreuzklinikum München,München,KSH München,ksh muenchen,Munich,0
+Rotkreuzklinikum München,München,AWO München,awo muenchen,Munich,0
+Rotkreuzklinikum München,München,Helmholtz Zentrum München,helmholtz center muenchen,Munich,0
+Rotkreuzklinikum München,München,Städtisches Klinikum München,staedtisches hospital muenchen,Munich,0
+Rotkreuzklinikum München,München,Lungenheilkunde München-Pasing,lungenheilkunde muenchen pasing,Munich,0
+Rotkreuzklinikum München,München,München Klinik Bogenhausen,muenchen hospital bogenhausen,Munich,0
+Rotkreuzklinikum München,München,München Klinik Schwabing,muenchen hospital schwabing,Munich,0
+Bundeswehrkrankenhaus Ulm,Ulm,Bundeswehrkrankenhaus,bundeswehrkrankenhaus,Ulm,1
+Bundeswehrkrankenhaus Ulm,Ulm,Universität Ulm,universitaet ulm,Ulm,0
+Bundeswehrkrankenhaus Ulm,Ulm,Universität Ulm,universitaet ulm,Ulm,0
+Bundeswehrkrankenhaus Ulm,Ulm,Universität Ulm,universitaet ulm,Ulm,0
+Bundeswehrkrankenhaus Ulm,Ulm,Hochschule Neu-Ulm,hochschule neu ulm,Neu-Ulm,0
+Bundeswehrkrankenhaus Ulm,Ulm,Universitäts und Rehabilitationskliniken Ulm,universitaets und rehabilitationskliniken ulm,Ulm,0
+Bundeswehrkrankenhaus Ulm,Ulm,Hochschule Ulm,hochschule ulm,Ulm,0
+Bundeswehrkrankenhaus Ulm,Ulm,Helmholtz-Institut Ulm,helmholtz institut ulm,Ulm,0
+Bundeswehrkrankenhaus Ulm,Ulm,Bundeswehrkrankenhaus,bundeswehrkrankenhaus,Hamburg,0
+Bundeswehrkrankenhaus Ulm,Ulm,Bundeswehrkrankenhaus,bundeswehrkrankenhaus,Westerstede,0
+Onkologische Schwerpunktpraxis Kurfürstendamm,Berlin,Institut für ökologische Wirtschaftsforschung,institut fuer oekologische wirtschaftsforschung,Berlin,0
+Onkologische Schwerpunktpraxis Kurfürstendamm,Berlin,MVZ - Kurfürstendamm,mvz,Berlin,0
+Onkologische Schwerpunktpraxis Kurfürstendamm,Berlin,rgb Onkologisches Management,rgb onkologisches management,Sarstedt,0
+Onkologische Schwerpunktpraxis Kurfürstendamm,Berlin,Das Onkologische und Palliativmedizinische Netzwerk Landshut,das onkologische und palliativmedizinische netzwerk landshut,Landshut,0
+Onkologische Schwerpunktpraxis Kurfürstendamm,Berlin,ECOLOG-Institut für sozial-ökologische Forschung und Bildung,ecolog institut fuer sozial oekologische forschung und bildung,Hanover,0
+Onkologische Schwerpunktpraxis Kurfürstendamm,Berlin,Biota Institut für ökologische Forschung und Planung (Germany),biota institut fuer oekologische forschung und planung,Bützow,0
+Onkologische Schwerpunktpraxis Kurfürstendamm,Berlin,Institute of Clinical Cancer Research,institute of clinical cancer research,Frankfurt am Main,0
+Onkologische Schwerpunktpraxis Kurfürstendamm,Berlin,Institute for Social-Ecological Research,institute for social ecological research,Frankfurt am Main,0
+Onkologische Schwerpunktpraxis Kurfürstendamm,Berlin,Leibniz Institute of Ecological Urban and Regional Development,leibniz institute of ecological urban and regional development,Dresden,0
+"Klinikum Westfalen, Knappschaftskrankenhaus Dortmund, Klinik für Anästhesiologie, operative Intensivmedizin und Schmerztherapie",Dortmund,Klinikum Westfalen (Germany),hospital westfalen,Dortmund,1
+"Klinikum Westfalen, Knappschaftskrankenhaus Dortmund, Klinik für Anästhesiologie, operative Intensivmedizin und Schmerztherapie",Dortmund,Klinikum Dortmund,hospital dortmund,Dortmund,0
+"Klinikum Westfalen, Knappschaftskrankenhaus Dortmund, Klinik für Anästhesiologie, operative Intensivmedizin und Schmerztherapie",Dortmund,Deutsche Gesellschaft für Anästhesiologie und Intensivmedizin,deutsche gesellschaft fuer anaesthesiologie und intensivmedizin,Nuremberg,0
+"Klinikum Westfalen, Knappschaftskrankenhaus Dortmund, Klinik für Anästhesiologie, operative Intensivmedizin und Schmerztherapie",Dortmund,Klinik und Poliklinik für Urologie,hospital und poliklinik fuer urologie,Dresden,0
+"Klinikum Westfalen, Knappschaftskrankenhaus Dortmund, Klinik für Anästhesiologie, operative Intensivmedizin und Schmerztherapie",Dortmund,Klinik und Poliklinik für Nuklearmedizin,hospital und poliklinik fuer nuklearmedizin,Cologne,0
+"Klinikum Westfalen, Knappschaftskrankenhaus Dortmund, Klinik für Anästhesiologie, operative Intensivmedizin und Schmerztherapie",Dortmund,Klinik für Neuropädiatrie und Muskelerkrankungen,hospital fuer neuropaediatrie und muskelerkrankungen,Freiburg,0
+"Klinikum Westfalen, Knappschaftskrankenhaus Dortmund, Klinik für Anästhesiologie, operative Intensivmedizin und Schmerztherapie",Dortmund,Klinik und Poliklinik für Neurologie,hospital und poliklinik fuer neurologie,Cologne,0
+"Klinikum Westfalen, Knappschaftskrankenhaus Dortmund, Klinik für Anästhesiologie, operative Intensivmedizin und Schmerztherapie",Dortmund,"Klinik und Poliklinik für Mund-, Kiefer- und Gesichtschirurgie",hospital und poliklinik fuer mund kiefer und gesichtschirurgie,Heidelberg,0
+"Klinikum Westfalen, Knappschaftskrankenhaus Dortmund, Klinik für Anästhesiologie, operative Intensivmedizin und Schmerztherapie",Dortmund,Knappschaftskrankenhaus Recklinghausen,knappschaftskrankenhaus recklinghausen,Recklinghausen,0
+"Klinikum Westfalen, Knappschaftskrankenhaus Dortmund, Klinik für Anästhesiologie, operative Intensivmedizin und Schmerztherapie",Dortmund,Klinik für Frauenheilkunde,hospital fuer frauenheilkunde,Freiburg,0
+Marien Hospital Düsseldorf,Düsseldorf,Marien Hospital Düsseldorf,marien hospital duesseldorf,Düsseldorf,1
+Marien Hospital Düsseldorf,Düsseldorf,Kunstakademie Düsseldorf,kunstakademie duesseldorf,Düsseldorf,0
+Marien Hospital Düsseldorf,Düsseldorf,Universitätsklinikum Düsseldorf,universitaetsklinikum duesseldorf,Düsseldorf,0
+Marien Hospital Düsseldorf,Düsseldorf,Marien Hospital Wesel,marien hospital wesel,Wesel,0
+Marien Hospital Düsseldorf,Düsseldorf,St. Marien Hospital,sankt marien hospital,Düren,0
+Marien Hospital Düsseldorf,Düsseldorf,Hospital Krefeld-Düsseldorf,hospital krefeld duesseldorf,Krefeld,0
+Marien Hospital Düsseldorf,Düsseldorf,Marien Hospital Witten,marien hospital witten,Witten,0
+Marien Hospital Düsseldorf,Düsseldorf,Universitätsklinik Marien Hospital Herne,universitaetsklinikum marien hospital herne,Herne,0
+Marien Hospital Düsseldorf,Düsseldorf,St. Marien-Hospital Bonn,sankt marien hospital bonn,Bonn,0
+Marien Hospital Düsseldorf,Düsseldorf,Martha-Maria Hospital,martha maria hospital,Nuremberg,0
+Klinikverbund Kempten-Oberallgäu gGmbH,Kempten,Kempten University of Applied Sciences,kempten university of applied sciences,Kempten (Allgäu),0
+Klinikverbund Kempten-Oberallgäu gGmbH,Kempten,Milchwirtschaftliche Untersuchungs- und Versuchsanstalt Kempten,milchwirtschaftliche untersuchungs und versuchsanstalt kempten,Kempten (Allgäu),0
+Klinikverbund Kempten-Oberallgäu gGmbH,Kempten,Klinikverbund Südwest,klinikverbund suedwest,Böblingen,0
+Klinikverbund Kempten-Oberallgäu gGmbH,Kempten,semantics gGmbH,semantics,Berlin,0
+Klinikverbund Kempten-Oberallgäu gGmbH,Kempten,AIO Studien gGmbH,aio studien,Berlin,0
+Klinikverbund Kempten-Oberallgäu gGmbH,Kempten,ParkinsonFonds Deutschland gGmbH,parkinsonfonds deutschland,Berlin,0
+Klinikverbund Kempten-Oberallgäu gGmbH,Kempten,Zoo Hannover gGmbH,zoo hannover,Hanover,0
+Klinikverbund Kempten-Oberallgäu gGmbH,Kempten,ITCC-P4 gGmbH,itcc p4,Heidelberg,0
+Klinikverbund Kempten-Oberallgäu gGmbH,Kempten,BG Kliniken,bg kliniken,Berlin,0
+Klinikverbund Kempten-Oberallgäu gGmbH,Kempten,CID GmbH,cid,Cologne,0
+Charité Universitaetsmedizin Berlin - Campus Mitte ( Site 0679),Berlin,Freie Universität Berlin,freie universitaet berlin,Berlin,0
+Charité Universitaetsmedizin Berlin - Campus Mitte ( Site 0679),Berlin,Freie Universität Berlin,freie universitaet berlin,Berlin,0
+Charité Universitaetsmedizin Berlin - Campus Mitte ( Site 0679),Berlin,Charité - Universitätsmedizin Berlin,charite,Berlin,1
+Charité Universitaetsmedizin Berlin - Campus Mitte ( Site 0679),Berlin,Charité - Universitätsmedizin Berlin,charite,Berlin,1
+Charité Universitaetsmedizin Berlin - Campus Mitte ( Site 0679),Berlin,Charité - Universitätsmedizin Berlin,charite,Berlin,1
+Charité Universitaetsmedizin Berlin - Campus Mitte ( Site 0679),Berlin,Medizin Campus Bodensee,medizin campus bodensee,Friedrichshafen,0
+Charité Universitaetsmedizin Berlin - Campus Mitte ( Site 0679),Berlin,SPZ Frankfurt Mitte,spz frankfurt mitte,Frankfurt am Main,0
+Charité Universitaetsmedizin Berlin - Campus Mitte ( Site 0679),Berlin,Kliniken Essen-Mitte,kliniken essen mitte,Essen,0
+Charité Universitaetsmedizin Berlin - Campus Mitte ( Site 0679),Berlin,Klinikum Würzburg Mitte,hospital wuerzburg mitte,Wurzburg,0
+Charité Universitaetsmedizin Berlin - Campus Mitte ( Site 0679),Berlin,Klinikum Bremen-Mitte,hospital bremen mitte,Bremen,0
+University Hospital Tuebingen,Tübingen,University Children's Hospital Tübingen,university children s hospital tuebingen,Tübingen,1
+University Hospital Tuebingen,Tübingen,University of Tübingen,university of tuebingen,Tübingen,0
+University Hospital Tuebingen,Tübingen,University Hospital Bonn,university hospital bonn,Bonn,0
+University Hospital Tuebingen,Tübingen,University Hospital Augsburg,university hospital augsburg,Augsburg,0
+University Hospital Tuebingen,Tübingen,University Hospital Heidelberg,university hospital heidelberg,Heidelberg,0
+University Hospital Tuebingen,Tübingen,University Hospital Regensburg,university hospital regensburg,Regensburg,0
+University Hospital Tuebingen,Tübingen,Düsseldorf University Hospital,duesseldorf university hospital,Düsseldorf,0
+University Hospital Tuebingen,Tübingen,University Hospital Münster,university hospital muenster,Münster,0
+University Hospital Tuebingen,Tübingen,Essen University Hospital,essen university hospital,Essen,0
+University Hospital Tuebingen,Tübingen,University Hospital Leipzig,university hospital leipzig,Leipzig,0
+University Children´s Hospital III Essen,Essen,Essen University Hospital,essen university hospital,Essen,1
+University Children´s Hospital III Essen,Essen,Essen University Hospital,essen university hospital,Essen,1
+University Children´s Hospital III Essen,Essen,Essen University Hospital,essen university hospital,Essen,1
+University Children´s Hospital III Essen,Essen,University Children's Hospital Tübingen,university children s hospital tuebingen,Tübingen,0
+University Children´s Hospital III Essen,Essen,University Hospital Bonn,university hospital bonn,Bonn,0
+University Children´s Hospital III Essen,Essen,University Hospital Augsburg,university hospital augsburg,Augsburg,0
+University Children´s Hospital III Essen,Essen,University Hospital Heidelberg,university hospital heidelberg,Heidelberg,0
+University Children´s Hospital III Essen,Essen,University Hospital Regensburg,university hospital regensburg,Regensburg,0
+University Children´s Hospital III Essen,Essen,Düsseldorf University Hospital,duesseldorf university hospital,Düsseldorf,0
+University Children´s Hospital III Essen,Essen,University Hospital Münster,university hospital muenster,Münster,0
+Klinikum rechts der Isar der TU Muenchen AöR,München,Klinikum rechts der Isar,hospital rechts der isar,Munich,1
+Klinikum rechts der Isar der TU Muenchen AöR,München,Universität der Bundeswehr München,universitaet der bundeswehr muenchen,Munich,0
+Klinikum rechts der Isar der TU Muenchen AöR,München,Isar-Amper-Klinikum München-Ost,isar amper hospital muenchen ost,Haar,0
+Klinikum rechts der Isar der TU Muenchen AöR,München,Klinikum Mutterhaus der Borromäerinnen,hospital mutterhaus der borromaeerinnen,Trier,0
+Klinikum rechts der Isar der TU Muenchen AöR,München,Klinikum Links der Weser,hospital links der weser,Bremen,0
+Klinikum rechts der Isar der TU Muenchen AöR,München,Hochschule der Polizei des Landes Brandenburg,hochschule der polizei des landes brandenburg,Oranienburg,0
+Klinikum rechts der Isar der TU Muenchen AöR,München,Kliniken der Stadt Köln,kliniken der stadt koeln,Cologne,0
+Klinikum rechts der Isar der TU Muenchen AöR,München,Ministerium der Finanzen des Landes Sachsen-Anhalt,ministerium der finanzen des landes sachsen anhalt,Magdeburg,0
+Klinikum rechts der Isar der TU Muenchen AöR,München,Bundesverband der deutschen Fischindustrie und des Fischgroßhandels,bundesverband der deutschen fischindustrie und des fischgrosshandels,Hamburg,0
+Klinikum rechts der Isar der TU Muenchen AöR,München,Hannah-Arendt-Institut für Totalitarismusforschung e.V. an der TU Dresden,hannah arendt institut fuer totalitarismusforschung e v an der tu dresden,Dresden,0
+Franziskus-Hospital Harderberg ( Site 1308),Georgsmarienhütte,St. Franziskus Hospital,sankt franziskus hospital,Münster,0
+Franziskus-Hospital Harderberg ( Site 1308),Georgsmarienhütte,Francis Hospital,francis hospital,Bielefeld,0
+Franziskus-Hospital Harderberg ( Site 1308),Georgsmarienhütte,Franziskus-Krankenhaus Berlin,franziskus hospital berlin,Berlin,0
+Franziskus-Hospital Harderberg ( Site 1308),Georgsmarienhütte,Sine Institute,sine institute,Munich,0
+Franziskus-Hospital Harderberg ( Site 1308),Georgsmarienhütte,Institut für Site und Facility Management,institut fuer site und facility management,Ahlen,0
+Franziskus-Hospital Harderberg ( Site 1308),Georgsmarienhütte,Nuremberg Hospital,nuremberg hospital,Nuremberg,0
+Franziskus-Hospital Harderberg ( Site 1308),Georgsmarienhütte,Starnberg Hospital,starnberg hospital,Starnberg,0
+Franziskus-Hospital Harderberg ( Site 1308),Georgsmarienhütte,Herford Hospital,herford hospital,Herford,0
+Franziskus-Hospital Harderberg ( Site 1308),Georgsmarienhütte,Prosper Hospital,prosper hospital,Recklinghausen,0
+Franziskus-Hospital Harderberg ( Site 1308),Georgsmarienhütte,"Institut für Abfall, Abwasser, Site und Facility Management",institut fuer abfall abwasser site und facility management,Ahlen,0
+Universitaetsmedizin Mannheim,Mannheim,Universität Mannheim,universitaet mannheim,Mannheim,0
+Universitaetsmedizin Mannheim,Mannheim,Universitätsklinikum Mannheim,universitaetsklinikum mannheim,Mannheim,1
+Universitaetsmedizin Mannheim,Mannheim,Universitäts HNO Klinik Mannheim,universitaets hno hospital mannheim,Mannheim,1
+Universitaetsmedizin Mannheim,Mannheim,Stadt Mannheim,stadt mannheim,Mannheim,0
+Universitaetsmedizin Mannheim,Mannheim,TH Mannheim,th mannheim,Mannheim,0
+Universitaetsmedizin Mannheim,Mannheim,Grosskraftwerk Mannheim (Germany),grosskraftwerk mannheim,Mannheim,0
+Universitaetsmedizin Mannheim,Mannheim,Universitätsmedizin Greifswald,universitaetsmedizin greifswald,Greifswald,0
+Universitaetsmedizin Mannheim,Mannheim,Universitätsmedizin Göttingen,universitaetsmedizin goettingen,Göttingen,0
+Universitaetsmedizin Mannheim,Mannheim,Universitätsmedizin Rostock,universitaetsmedizin rostock,Rostock,0
+Universitaetsmedizin Mannheim,Mannheim,Charité - Universitätsmedizin Berlin,charite,Berlin,0
+Universitätsklinikum Dresden,Dresden,Universitätsklinikum Erlangen,universitaetsklinikum erlangen,Erlangen,0
+Universitätsklinikum Dresden,Dresden,Universitätsklinikum Tübingen,universitaetsklinikum tuebingen,Tübingen,0
+Universitätsklinikum Dresden,Dresden,Universitätsklinikum Aachen,universitaetsklinikum aachen,Aachen,0
+Universitätsklinikum Dresden,Dresden,Universitätsklinikum Würzburg,universitaetsklinikum wuerzburg,Würzburg,0
+Universitätsklinikum Dresden,Dresden,Orthopädische Universitätsklinik,orthopaedische universitaetsklinikum,Magdeburg,0
+Universitätsklinikum Dresden,Dresden,Universitätsklinikum des Saarlandes,universitaetsklinikum des saarlandes,Homburg,0
+Universitätsklinikum Dresden,Dresden,Augenklinik Universitätsklinikum Würzburg,augenklinik universitaetsklinikum wuerzburg,Würzburg,0
+Universitätsklinikum Dresden,Dresden,Universitätsklinikum Knappschaftskrankenhaus Bochum,universitaetsklinikum knappschaftskrankenhaus bochum,Bochum,0
+Universitätsklinikum Dresden,Dresden,Helios Universitätsklinikum Wuppertal,helios universitaetsklinikum wuppertal,Wuppertal,0
+Universitätsklinikum Dresden,Dresden,LWL-Universitätsklinikum Bochum,lwl universitaetsklinikum bochum,Bochum,0
+Investigational Site Number : 2760001,Hanover,German Institute of Rubber Technology,german institute of rubber technology,Hanover,0
+Investigational Site Number : 2760001,Hanover,Sine Institute,sine institute,Munich,0
+Investigational Site Number : 2760001,Hanover,Institut für Site und Facility Management,institut fuer site und facility management,Ahlen,0
+Investigational Site Number : 2760001,Hanover,"Institut für Abfall, Abwasser, Site und Facility Management",institut fuer abfall abwasser site und facility management,Ahlen,0
+Investigational Site Number : 2760001,Hanover,HUBER Diffraktionstechnik GmbH & Co. KG (Germany),huber diffraktionstechnik and co kg,Rimsting,0
+Investigational Site Number : 2760001,Hanover,Chemisches und Veterinäruntersuchungsamt Stuttgart,chemisches und veterinaeruntersuchungsamt stuttgart,Fellbach,0
+Investigational Site Number : 2760001,Hanover,Chemisches und Veterinäruntersuchungsamt Karlsruhe,chemisches und veterinaeruntersuchungsamt karlsruhe,Karlsruhe,0
+Investigational Site Number : 2760001,Hanover,Nationales Centrum für Tumorerkrankungen Dresden,nationales centrum fuer tumorerkrankungen dresden,Dresden,0
+Investigational Site Number : 2760001,Hanover,Fraunhofer Institute for Secure Information Technology,fraunhofer institute for secure information technology,Darmstadt,0
+Investigational Site Number : 2760001,Hanover,ERN-RND,ern rnd,Tübingen,0
+Teva Investigational Site 32886,Berlin,Teva Pharmaceuticals (Germany),teva pharmaceuticals,Ulm,0
+Teva Investigational Site 32886,Berlin,Theva (Germany),theva,Ismaning,0
+Teva Investigational Site 32886,Berlin,Sine Institute,sine institute,Munich,0
+Teva Investigational Site 32886,Berlin,Institut für Site und Facility Management,institut fuer site und facility management,Ahlen,0
+Teva Investigational Site 32886,Berlin,"Institut für Abfall, Abwasser, Site und Facility Management",institut fuer abfall abwasser site und facility management,Ahlen,0
+Teva Investigational Site 32886,Berlin,Chemisches und Veterinäruntersuchungsamt Stuttgart,chemisches und veterinaeruntersuchungsamt stuttgart,Fellbach,0
+Teva Investigational Site 32886,Berlin,Chemisches und Veterinäruntersuchungsamt Karlsruhe,chemisches und veterinaeruntersuchungsamt karlsruhe,Karlsruhe,0
+Teva Investigational Site 32886,Berlin,Nationales Centrum für Tumorerkrankungen Dresden,nationales centrum fuer tumorerkrankungen dresden,Dresden,0
+Teva Investigational Site 32886,Berlin,Fraunhofer Institute for Secure Information Technology,fraunhofer institute for secure information technology,Darmstadt,0
+Teva Investigational Site 32886,Berlin,Energieversorgungs und Verkehrsgesellschaft Aachen (Germany),energieversorgungs und verkehrsgesellschaft aachen,Aachen,0
+Universitätsmedizin Greifswald,Greifswald,Universitätsmedizin Greifswald,universitaetsmedizin greifswald,Greifswald,1
+Universitätsmedizin Greifswald,Greifswald,Universitätsmedizin Greifswald,universitaetsmedizin greifswald,Greifswald,1
+Universitätsmedizin Greifswald,Greifswald,Universität Greifswald,universitaet greifswald,Greifswald,0
+Universitätsmedizin Greifswald,Greifswald,IPP Greifswald,ipp greifswald,Greifswald,0
+Universitätsmedizin Greifswald,Greifswald,Universitätsmedizin Göttingen,universitaetsmedizin goettingen,Göttingen,0
+Universitätsmedizin Greifswald,Greifswald,Universitätsmedizin Rostock,universitaetsmedizin rostock,Rostock,0
+Universitätsmedizin Greifswald,Greifswald,Charité - Universitätsmedizin Berlin,charite,Berlin,0
+Universitätsmedizin Greifswald,Greifswald,"Institut für Klimaschutz, Energie und Mobilität",institut fuer klimaschutz energie und mobilitaet,Berlin,0
+Universitätsmedizin Greifswald,Greifswald,Berlin Institute of Health at Charité - Universitätsmedizin Berlin,berlin institute of health at charite,Berlin,0
+Universitätsmedizin Greifswald,Greifswald,Klinikum Bremen-Mitte,hospital bremen mitte,Bremen,0
+Universitaetsklinikum Erlangen-Klinik für Gynäkologie und Geburtshilfe ( Site 1301),Erlangen,Universitätsklinikum Erlangen,universitaetsklinikum erlangen,Erlangen,1
+Universitaetsklinikum Erlangen-Klinik für Gynäkologie und Geburtshilfe ( Site 1301),Erlangen,Klinik und Poliklinik für Augenheilkunde Universitätsklinikum Regensburg,hospital und poliklinik fuer augenheilkunde universitaetsklinikum regensburg,Regensburg,0
+Universitaetsklinikum Erlangen-Klinik für Gynäkologie und Geburtshilfe ( Site 1301),Erlangen,Institut für Site und Facility Management,institut fuer site und facility management,Ahlen,0
+Universitaetsklinikum Erlangen-Klinik für Gynäkologie und Geburtshilfe ( Site 1301),Erlangen,Asklepios Klinik Langen,asklepios hospital langen,Langen,0
+Universitaetsklinikum Erlangen-Klinik für Gynäkologie und Geburtshilfe ( Site 1301),Erlangen,"Institut für Abfall, Abwasser, Site und Facility Management",institut fuer abfall abwasser site und facility management,Ahlen,0
+Universitaetsklinikum Erlangen-Klinik für Gynäkologie und Geburtshilfe ( Site 1301),Erlangen,Klinik und Poliklinik für Augenheilkunde am Universitätsklinikum Carl Gustav Carus,hospital und poliklinik fuer augenheilkunde am universitaetsklinikum carl gustav carus,Dresden,0
+Universitaetsklinikum Erlangen-Klinik für Gynäkologie und Geburtshilfe ( Site 1301),Erlangen,"Klinik und Poliklinik für Mund-, Kiefer- und Gesichtschirurgie",hospital und poliklinik fuer mund kiefer und gesichtschirurgie,Heidelberg,0
+Universitaetsklinikum Erlangen-Klinik für Gynäkologie und Geburtshilfe ( Site 1301),Erlangen,Universitätsklinikum Gießen und Marburg,universitaetsklinikum giessen und marburg,Giessen,0
+Universitaetsklinikum Erlangen-Klinik für Gynäkologie und Geburtshilfe ( Site 1301),Erlangen,Klinik und Poliklinik für Urologie,hospital und poliklinik fuer urologie,Dresden,0
+Universitaetsklinikum Erlangen-Klinik für Gynäkologie und Geburtshilfe ( Site 1301),Erlangen,Klinik und Poliklinik für Nuklearmedizin,hospital und poliklinik fuer nuklearmedizin,Cologne,0
+University Hospital Hamburg,Hamburg,University of Hamburg,university of hamburg,Hamburg,0
+University Hospital Hamburg,Hamburg,HafenCity University Hamburg,hafencity university hamburg,Hamburg,0
+University Hospital Hamburg,Hamburg,Technische Universität Hamburg,technische universitaet hamburg,Hamburg,0
+University Hospital Hamburg,Hamburg,University Hospital Bonn,university hospital bonn,Bonn,0
+University Hospital Hamburg,Hamburg,University Hospital Augsburg,university hospital augsburg,Augsburg,0
+University Hospital Hamburg,Hamburg,University Hospital Heidelberg,university hospital heidelberg,Heidelberg,0
+University Hospital Hamburg,Hamburg,University Hospital Regensburg,university hospital regensburg,Regensburg,0
+University Hospital Hamburg,Hamburg,Düsseldorf University Hospital,duesseldorf university hospital,Düsseldorf,0
+University Hospital Hamburg,Hamburg,University Hospital Münster,university hospital muenster,Münster,0
+University Hospital Hamburg,Hamburg,Essen University Hospital,essen university hospital,Essen,0
+"Klinikum der Universität München, Klinik für Allgemein-, Viszeral- und Transplantationschirurgie",München,Universität der Bundeswehr München,universitaet der bundeswehr muenchen,Munich,0
+"Klinikum der Universität München, Klinik für Allgemein-, Viszeral- und Transplantationschirurgie",München,Städtisches Klinikum München,staedtisches hospital muenchen,Munich,0
+"Klinikum der Universität München, Klinik für Allgemein-, Viszeral- und Transplantationschirurgie",München,Klinikum Bogenhausen,hospital bogenhausen,Munich,0
+"Klinikum der Universität München, Klinik für Allgemein-, Viszeral- und Transplantationschirurgie",München,München Klinik,muenchen hospital,Munich,0
+"Klinikum der Universität München, Klinik für Allgemein-, Viszeral- und Transplantationschirurgie",München,München Klinik,muenchen hospital,Munich,0
+"Klinikum der Universität München, Klinik für Allgemein-, Viszeral- und Transplantationschirurgie",München,München Klinik,muenchen hospital,Munich,0
+"Klinikum der Universität München, Klinik für Allgemein-, Viszeral- und Transplantationschirurgie",München,Schön Klinik München Harlaching,schoen hospital muenchen harlaching,Munich,0
+"Klinikum der Universität München, Klinik für Allgemein-, Viszeral- und Transplantationschirurgie",München,Schön Klinik München Schwabing,schoen hospital muenchen schwabing,Munich,0
+"Klinikum der Universität München, Klinik für Allgemein-, Viszeral- und Transplantationschirurgie",München,Urologische Klinik München,urologische hospital muenchen,Planegg,0
+"Klinikum der Universität München, Klinik für Allgemein-, Viszeral- und Transplantationschirurgie",München,Salus-Fachklinikum Uchtspringe Klinik für Allgemeine Psychiatrie und Psychotherapie,salus fachklinikum uchtspringe hospital fuer allgemeine psychiatrie und psychotherapie,Stendal,0
+Georg-August-Universitaet Goettingen Stiftung oeffentlichen Rechts Universitaetsmedizin Goettingen,Göttingen,Georg-August-Universität Göttingen,georg august universitaet goettingen,Göttingen,1
+Georg-August-Universitaet Goettingen Stiftung oeffentlichen Rechts Universitaetsmedizin Goettingen,Göttingen,Universitätsmedizin Göttingen,universitaetsmedizin goettingen,Göttingen,1
+Georg-August-Universitaet Goettingen Stiftung oeffentlichen Rechts Universitaetsmedizin Goettingen,Göttingen,Universitätsmedizin Göttingen,universitaetsmedizin goettingen,Göttingen,1
+Georg-August-Universitaet Goettingen Stiftung oeffentlichen Rechts Universitaetsmedizin Goettingen,Göttingen,Staats- und Universitätsbibliothek Göttingen,staats und universitaetsbibliothek goettingen,Göttingen,0
+Georg-August-Universitaet Goettingen Stiftung oeffentlichen Rechts Universitaetsmedizin Goettingen,Göttingen,University of Göttingen,university of goettingen,Göttingen,1
+Georg-August-Universitaet Goettingen Stiftung oeffentlichen Rechts Universitaetsmedizin Goettingen,Göttingen,European Neuroscience Institute Göttingen,european neuroscience institute goettingen,Göttingen,0
+Georg-August-Universitaet Goettingen Stiftung oeffentlichen Rechts Universitaetsmedizin Goettingen,Göttingen,Nephrologisches Zentrum Goettingen,nephrologisches center goettingen,Göttingen,0
+Georg-August-Universitaet Goettingen Stiftung oeffentlichen Rechts Universitaetsmedizin Goettingen,Göttingen,Evangelisches Krankenhaus Göttingen-Weende,evangelisches hospital goettingen weende,Göttingen,0
+Georg-August-Universitaet Goettingen Stiftung oeffentlichen Rechts Universitaetsmedizin Goettingen,Göttingen,Klinikum Bremen-Mitte,hospital bremen mitte,Bremen,0
+Georg-August-Universitaet Goettingen Stiftung oeffentlichen Rechts Universitaetsmedizin Goettingen,Göttingen,Herzog August Library,herzog august library,Wolfenbüttel,0
+University cancer center Hamburg-Eppendorf Martinistraße,Hamburg,University Cancer Center Hamburg,university cancer center hamburg,Hamburg,1
+University cancer center Hamburg-Eppendorf Martinistraße,Hamburg,University Cancer Center Hamburg,university cancer center hamburg,Hamburg,1
+University cancer center Hamburg-Eppendorf Martinistraße,Hamburg,University Medical Center Hamburg-Eppendorf,university medical center hamburg eppendorf,Hamburg,1
+University cancer center Hamburg-Eppendorf Martinistraße,Hamburg,University Medical Center Hamburg-Eppendorf,university medical center hamburg eppendorf,Hamburg,1
+University cancer center Hamburg-Eppendorf Martinistraße,Hamburg,University Medical Center Hamburg-Eppendorf,university medical center hamburg eppendorf,Hamburg,1
+University cancer center Hamburg-Eppendorf Martinistraße,Hamburg,Kinderkrebs-Zentrum Hamburg,kinderkrebs center hamburg,Hamburg,0
+University cancer center Hamburg-Eppendorf Martinistraße,Hamburg,German Cancer Research Center,german cancer research center,Heidelberg,0
+University cancer center Hamburg-Eppendorf Martinistraße,Hamburg,Comprehensive Cancer Center Mainfranken,comprehensive cancer center mainfranken,Würzburg,0
+University cancer center Hamburg-Eppendorf Martinistraße,Hamburg,Comprehensive Cancer Center Erlangen,comprehensive cancer center erlangen,Erlangen,0
+University cancer center Hamburg-Eppendorf Martinistraße,Hamburg,Hopp Children's Cancer Center Heidelberg,hopp children s cancer center heidelberg,Heidelberg,0
+Rems-Murr-Klinikum Winnenden,Winnenden,Rems-Murr-Klinikum,rems murr hospital,Winnenden,1
+Rems-Murr-Klinikum Winnenden,Winnenden,res publica Wissenschaftsverlag (Germany),res publica wissenschaftsverlag,Eberswalde,0
+Rems-Murr-Klinikum Winnenden,Winnenden,Rhön-Klinikum,rhoen hospital,Bad Neustadt an der Saale,0
+Rems-Murr-Klinikum Winnenden,Winnenden,LMU Klinikum,lmu hospital,Munich,0
+Rems-Murr-Klinikum Winnenden,Winnenden,Klinikum Hanau,hospital hanau,Hanau,0
+Rems-Murr-Klinikum Winnenden,Winnenden,Westpfalz Klinikum,westpfalz hospital,Kaiserslautern,0
+Rems-Murr-Klinikum Winnenden,Winnenden,Klinikum Vest,hospital vest,Recklinghausen,0
+Rems-Murr-Klinikum Winnenden,Winnenden,Ortenau Klinikum,ortenau hospital,Ettenheim,0
+Rems-Murr-Klinikum Winnenden,Winnenden,Klinikum Görlitz,hospital goerlitz,Görlitz,0
+Rems-Murr-Klinikum Winnenden,Winnenden,Klinikum Mittelbaden,hospital mittelbaden,Baden-Baden,0
+"Universitätsklinikum Essen, Klinik für Anästhesiologie und Intensivmedizin",Essen,Universitätsklinikum Essen,universitaetsklinikum essen,Essen,1
+"Universitätsklinikum Essen, Klinik für Anästhesiologie und Intensivmedizin",Essen,University of Duisburg-Essen,university of duisburg essen,Essen,0
+"Universitätsklinikum Essen, Klinik für Anästhesiologie und Intensivmedizin",Essen,Berufsförderungszentrum Essen,berufsfoerderungszentrum essen,Essen,0
+"Universitätsklinikum Essen, Klinik für Anästhesiologie und Intensivmedizin",Essen,Katholisches Klinikum Essen,katholisches hospital essen,Essen,0
+"Universitätsklinikum Essen, Klinik für Anästhesiologie und Intensivmedizin",Essen,Deutsche Gesellschaft für Anästhesiologie und Intensivmedizin,deutsche gesellschaft fuer anaesthesiologie und intensivmedizin,Nuremberg,0
+"Universitätsklinikum Essen, Klinik für Anästhesiologie und Intensivmedizin",Essen,Klinik und Poliklinik für Augenheilkunde Universitätsklinikum Regensburg,hospital und poliklinik fuer augenheilkunde universitaetsklinikum regensburg,Regensburg,0
+"Universitätsklinikum Essen, Klinik für Anästhesiologie und Intensivmedizin",Essen,Klinik und Poliklinik für Augenheilkunde am Universitätsklinikum Carl Gustav Carus,hospital und poliklinik fuer augenheilkunde am universitaetsklinikum carl gustav carus,Dresden,0
+"Universitätsklinikum Essen, Klinik für Anästhesiologie und Intensivmedizin",Essen,Universitätsklinikum Gießen und Marburg,universitaetsklinikum giessen und marburg,Giessen,0
+"Universitätsklinikum Essen, Klinik für Anästhesiologie und Intensivmedizin",Essen,Universitätsklinik für Strahlentherapie,universitaetsklinikum fuer strahlentherapie,Magdeburg,0
+"Universitätsklinikum Essen, Klinik für Anästhesiologie und Intensivmedizin",Essen,"Universitätsklinik für Hals-, Nasen- und Ohrenheilkunde",universitaetsklinikum fuer hals nasen und ohrenheilkunde,Magdeburg,0
+"Universitätsklinikum Knappschaftskrankenhaus Bochum GmbH, Klinik für Anästhesiologie, Intensivmedizin und Schmerztherapie",Bochum,Universitätsklinikum Knappschaftskrankenhaus Bochum,universitaetsklinikum knappschaftskrankenhaus bochum,Bochum,1
+"Universitätsklinikum Knappschaftskrankenhaus Bochum GmbH, Klinik für Anästhesiologie, Intensivmedizin und Schmerztherapie",Bochum,Universitätsklinikum Knappschaftskrankenhaus Bochum,universitaetsklinikum knappschaftskrankenhaus bochum,Bochum,1
+"Universitätsklinikum Knappschaftskrankenhaus Bochum GmbH, Klinik für Anästhesiologie, Intensivmedizin und Schmerztherapie",Bochum,Universitätsklinikum der Ruhr-Universität Bochum,universitaetsklinikum der ruhr universitaet bochum,Bochum,1
+"Universitätsklinikum Knappschaftskrankenhaus Bochum GmbH, Klinik für Anästhesiologie, Intensivmedizin und Schmerztherapie",Bochum,Katholisches Klinikum Bochum,katholisches hospital bochum,Bochum,0
+"Universitätsklinikum Knappschaftskrankenhaus Bochum GmbH, Klinik für Anästhesiologie, Intensivmedizin und Schmerztherapie",Bochum,Deutsche Gesellschaft für Anästhesiologie und Intensivmedizin,deutsche gesellschaft fuer anaesthesiologie und intensivmedizin,Nuremberg,0
+"Universitätsklinikum Knappschaftskrankenhaus Bochum GmbH, Klinik für Anästhesiologie, Intensivmedizin und Schmerztherapie",Bochum,Klinik und Poliklinik für Augenheilkunde Universitätsklinikum Regensburg,hospital und poliklinik fuer augenheilkunde universitaetsklinikum regensburg,Regensburg,0
+"Universitätsklinikum Knappschaftskrankenhaus Bochum GmbH, Klinik für Anästhesiologie, Intensivmedizin und Schmerztherapie",Bochum,Knappschaftskrankenhaus Recklinghausen,knappschaftskrankenhaus recklinghausen,Recklinghausen,0
+"Universitätsklinikum Knappschaftskrankenhaus Bochum GmbH, Klinik für Anästhesiologie, Intensivmedizin und Schmerztherapie",Bochum,Landschaftsverband Westfalen-Lippe,landschaftsverband westfalen lippe,Münster,0
+"Universitätsklinikum Knappschaftskrankenhaus Bochum GmbH, Klinik für Anästhesiologie, Intensivmedizin und Schmerztherapie",Bochum,Klinik und Poliklinik für Augenheilkunde am Universitätsklinikum Carl Gustav Carus,hospital und poliklinik fuer augenheilkunde am universitaetsklinikum carl gustav carus,Dresden,0
+"Universitätsklinikum Knappschaftskrankenhaus Bochum GmbH, Klinik für Anästhesiologie, Intensivmedizin und Schmerztherapie",Bochum,Universitätsklinikum Gießen und Marburg,universitaetsklinikum giessen und marburg,Giessen,0
+"Universitätsklinikum Gießen und Marburg, Standort Gießen",Giessen,Universitätsklinikum Gießen und Marburg,universitaetsklinikum giessen und marburg,Giessen,1
+"Universitätsklinikum Gießen und Marburg, Standort Gießen",Giessen,Universitätsklinikum Gießen und Marburg,universitaetsklinikum giessen und marburg,Giessen,1
+"Universitätsklinikum Gießen und Marburg, Standort Gießen",Giessen,Universitätsklinikum Gießen und Marburg,universitaetsklinikum giessen und marburg,Giessen,1
+"Universitätsklinikum Gießen und Marburg, Standort Gießen",Giessen,Universitätsklinikum Gießen und Marburg,universitaetsklinikum giessen und marburg,Giessen,1
+"Universitätsklinikum Gießen und Marburg, Standort Gießen",Giessen,Universities of Giessen and Marburg Lung Center,universities of giessen and marburg lung center,Giessen,1
+"Universitätsklinikum Gießen und Marburg, Standort Gießen",Giessen,Freie Theologische Hochschule Gießen,freie theologische hochschule giessen,Giessen,0
+"Universitätsklinikum Gießen und Marburg, Standort Gießen",Giessen,Philipps University of Marburg,philipps university of marburg,Marburg,0
+"Universitätsklinikum Gießen und Marburg, Standort Gießen",Giessen,Elternverein für Leukämie- und Krebskranke Kinder Gießen,elternverein fuer leukaemie und krebskranke kinder giessen,Friedrichsdorf,0
+"Universitätsklinikum Gießen und Marburg, Standort Gießen",Giessen,University of Siegen,university of siegen,Siegen,0
+"Universitätsklinikum Gießen und Marburg, Standort Gießen",Giessen,Bund gegen Alkohol und Drogen im Straßenverkehr,bund gegen alkohol und drogen im strassenverkehr,Hamburg,0
+Universitätsklinikum Bonn,Bonn,Universitätsklinikum Bonn,universitaetsklinikum bonn,Bonn,1
+Universitätsklinikum Bonn,Bonn,Universitäts-Augenklinik Bonn,universitaets augenklinik bonn,Bonn,1
+Universitätsklinikum Bonn,Bonn,University of Bonn,university of bonn,Bonn,0
+Universitätsklinikum Bonn,Bonn,LVR-Klinik Bonn,lvr hospital bonn,Bonn,0
+Universitätsklinikum Bonn,Bonn,Johanniter-Krankenhaus Bonn,johanniter hospital bonn,Bonn,0
+Universitätsklinikum Bonn,Bonn,Magnetfabrik Bonn (Germany),magnetfabrik bonn,Bonn,0
+Universitätsklinikum Bonn,Bonn,Universitätsklinikum Erlangen,universitaetsklinikum erlangen,Erlangen,0
+Universitätsklinikum Bonn,Bonn,Universitätsklinikum Tübingen,universitaetsklinikum tuebingen,Tübingen,0
+Universitätsklinikum Bonn,Bonn,Universitätsklinikum Aachen,universitaetsklinikum aachen,Aachen,0
+Universitätsklinikum Bonn,Bonn,Universitätsklinikum Würzburg,universitaetsklinikum wuerzburg,Würzburg,0
+Center for Evidence Based Health Care,Dresden,Care-for-Rare Foundation,care for rare foundation,Munich,0
+Center for Evidence Based Health Care,Dresden,Federal Centre for Health Education,federal center for health education,Cologne,0
+Center for Evidence Based Health Care,Dresden,Institute for Quality and Efficiency in Health Care,institute for quality and efficiency in health care,Cologne,0
+Center for Evidence Based Health Care,Dresden,Berlin Center for Epidemiology and Health Research,berlin center for epidemiology and health research,Berlin,0
+Center for Evidence Based Health Care,Dresden,Federal Ministry of Health,federal ministry of health,Bonn,0
+Center for Evidence Based Health Care,Dresden,Institut für Palliative Care,institut fuer palliative care,Oldenburg,0
+Center for Evidence Based Health Care,Dresden,Helmholtz Institute for RNA-based Infection Research,helmholtz institute for rna based infection research,Wurzburg,0
+Center for Evidence Based Health Care,Dresden,Center for NanoScience,center for nanoscience,Munich,0
+Center for Evidence Based Health Care,Dresden,German Cancer Research Center,german cancer research center,Heidelberg,0
+Center for Evidence Based Health Care,Dresden,Comprehensive Cancer Center Mainfranken,comprehensive cancer center mainfranken,Würzburg,0
+ZAGO - Zentrum für ambulante gynäkologische Onkologie,Krefeld,Arbeitsgemeinschaft Gynäkologische Onkologie Studiengruppe,arbeitsgemeinschaft gynaekologische onkologie studiengruppe,Wiesbaden,0
+ZAGO - Zentrum für ambulante gynäkologische Onkologie,Krefeld,Nord-Ostdeutsche Gesellschaft für Gynäkologische Onkologie,nord ostdeutsche gesellschaft fuer gynaekologische onkologie,Berlin,0
+ZAGO - Zentrum für ambulante gynäkologische Onkologie,Krefeld,Centrum für Integrierte Onkologie,centrum fuer integrierte onkologie,Bonn,0
+ZAGO - Zentrum für ambulante gynäkologische Onkologie,Krefeld,Berufsverband Niedergelassener Gynäkologischer Onkologen,berufsverband niedergelassener gynaekologischer onkologen,Neuenhagen,0
+ZAGO - Zentrum für ambulante gynäkologische Onkologie,Krefeld,University Hospital Bonn,university hospital bonn,Bonn,0
+ZAGO - Zentrum für ambulante gynäkologische Onkologie,Krefeld,Praxis für Hämatologie und Onkologie,praxis fuer haematologie und onkologie,Saarbrücken,0
+ZAGO - Zentrum für ambulante gynäkologische Onkologie,Krefeld,Zentrum für Sprachtherapie,center fuer sprachtherapie,Moers,0
+ZAGO - Zentrum für ambulante gynäkologische Onkologie,Krefeld,Zentrum für Kinderheilkunde,center fuer kinderheilkunde,Bonn,0
+ZAGO - Zentrum für ambulante gynäkologische Onkologie,Krefeld,Zentrum für Pränataldiagnostik,center fuer praenataldiagnostik,Berlin,0
+ZAGO - Zentrum für ambulante gynäkologische Onkologie,Krefeld,Arbeitsgemeinschaft Urologische Onkologie,arbeitsgemeinschaft urologische onkologie,Mecklenburg,0
+"Klinikum der Universität München, LMU",München,Universität München,universitaet muenchen,Munich,0
+"Klinikum der Universität München, LMU",München,Technische Universitaet Muenchen,technische universitaet muenchen,Munich,0
+"Klinikum der Universität München, LMU",München,Ludwig-Maximilians-Universität München,ludwig maximilians universitaet muenchen,Munich,0
+"Klinikum der Universität München, LMU",München,Universität der Bundeswehr München,universitaet der bundeswehr muenchen,Munich,0
+"Klinikum der Universität München, LMU",München,Städtisches Klinikum München,staedtisches hospital muenchen,Munich,0
+"Klinikum der Universität München, LMU",München,Klinikum Bogenhausen,hospital bogenhausen,Munich,0
+"Klinikum der Universität München, LMU",München,München Klinik,muenchen hospital,Munich,0
+"Klinikum der Universität München, LMU",München,München Klinik,muenchen hospital,Munich,0
+"Klinikum der Universität München, LMU",München,München Klinik,muenchen hospital,Munich,0
+"Klinikum der Universität München, LMU",München,Urologische Klinik München,urologische hospital muenchen,Planegg,0
+Universitaetsklinikum Jena KöR,Jena,Universitätsklinikum Jena,universitaetsklinikum jena,Jena,1
+Universitaetsklinikum Jena KöR,Jena,Piezosystem Jena (Germany),piezosystem jena,Jena,0
+Universitaetsklinikum Jena KöR,Jena,Helmholtz-Institut Jena,helmholtz institut jena,Jena,0
+Universitaetsklinikum Jena KöR,Jena,BioControl Jena (Germany),biocontrol jena,Jena,0
+Universitaetsklinikum Jena KöR,Jena,Polymet Jena,polymet jena,Jena,0
+Universitaetsklinikum Jena KöR,Jena,Jena Bioscience (Germany),jena bioscience,Jena,0
+Universitaetsklinikum Jena KöR,Jena,Universitätsklinikum Erlangen,universitaetsklinikum erlangen,Erlangen,0
+Universitaetsklinikum Jena KöR,Jena,Universitätsklinikum Tübingen,universitaetsklinikum tuebingen,Tübingen,0
+Universitaetsklinikum Jena KöR,Jena,Universitätsklinikum Aachen,universitaetsklinikum aachen,Aachen,0
+Universitaetsklinikum Jena KöR,Jena,Universitätsklinikum Würzburg,universitaetsklinikum wuerzburg,Würzburg,0
+Universitätsklinikum Köln,Cologne,Uniklinik Köln,universitaetsklinikum koeln,Cologne,1
+Universitätsklinikum Köln,Cologne,Stadtwerke Köln (Germany),stadtwerke koeln,Cologne,0
+Universitätsklinikum Köln,Cologne,Kliniken der Stadt Köln,kliniken der stadt koeln,Cologne,0
+Universitätsklinikum Köln,Cologne,Regionalverkehr Köln (Germany),regionalverkehr koeln,Cologne,0
+Universitätsklinikum Köln,Cologne,LVR-Klinik Köln,lvr hospital koeln,Cologne,0
+Universitätsklinikum Köln,Cologne,Krankenhaus Köln-Holweide,hospital koeln holweide,Cologne,0
+Universitätsklinikum Köln,Cologne,Universitätsklinikum Erlangen,universitaetsklinikum erlangen,Erlangen,0
+Universitätsklinikum Köln,Cologne,Universitätsklinikum Tübingen,universitaetsklinikum tuebingen,Tübingen,0
+Universitätsklinikum Köln,Cologne,Universitätsklinikum Aachen,universitaetsklinikum aachen,Aachen,0
+Universitätsklinikum Köln,Cologne,Universitätsklinikum Würzburg,universitaetsklinikum wuerzburg,Würzburg,0
+"Universitätsklinikum Schleswig-Holstein, Campus Lübeck",Lübeck,University Hospital Schleswig-Holstein,university hospital schleswig holstein,Lübeck,1
+"Universitätsklinikum Schleswig-Holstein, Campus Lübeck",Lübeck,University Hospital Schleswig-Holstein,university hospital schleswig holstein,Lübeck,1
+"Universitätsklinikum Schleswig-Holstein, Campus Lübeck",Lübeck,University Hospital Schleswig-Holstein,university hospital schleswig holstein,Kiel,0
+"Universitätsklinikum Schleswig-Holstein, Campus Lübeck",Lübeck,Wirtschaftsakademie Schleswig-Holstein,wirtschaftsakademie schleswig holstein,Kiel,0
+"Universitätsklinikum Schleswig-Holstein, Campus Lübeck",Lübeck,Duale Hochschule Schleswig-Holstein,duale hochschule schleswig holstein,Kiel,0
+"Universitätsklinikum Schleswig-Holstein, Campus Lübeck",Lübeck,Finanzministerium des Landes Schleswig-Holstein,finanzministerium des landes schleswig holstein,Kiel,0
+"Universitätsklinikum Schleswig-Holstein, Campus Lübeck",Lübeck,"Landesbetrieb für Küstenschutz, Nationalpark und Meeresschutz Schleswig-Holstein",landesbetrieb fuer kuestenschutz nationalpark und meeresschutz schleswig holstein,Husum,0
+"Universitätsklinikum Schleswig-Holstein, Campus Lübeck",Lübeck,Medizin Campus Bodensee,medizin campus bodensee,Friedrichshafen,0
+"Universitätsklinikum Schleswig-Holstein, Campus Lübeck",Lübeck,Universitätsklinikum Erlangen,universitaetsklinikum erlangen,Erlangen,0
+"Universitätsklinikum Schleswig-Holstein, Campus Lübeck",Lübeck,Universitätsklinikum Tübingen,universitaetsklinikum tuebingen,Tübingen,0
+Site Number - 6505,Dresden,National Center for Tumor Diseases Partner Site Dresden,national center for tumor diseases partner site dresden,Dresden,0
+Site Number - 6505,Dresden,Sine Institute,sine institute,Munich,0
+Site Number - 6505,Dresden,Institut für Site und Facility Management,institut fuer site und facility management,Ahlen,0
+Site Number - 6505,Dresden,"Institut für Abfall, Abwasser, Site und Facility Management",institut fuer abfall abwasser site und facility management,Ahlen,0
+Site Number - 6505,Dresden,German Institute of Rubber Technology,german institute of rubber technology,Hanover,0
+Site Number - 6505,Dresden,HUBER Diffraktionstechnik GmbH & Co. KG (Germany),huber diffraktionstechnik and co kg,Rimsting,0
+Site Number - 6505,Dresden,Fraunhofer Institute for Secure Information Technology,fraunhofer institute for secure information technology,Darmstadt,0
+Site Number - 6505,Dresden,ERN-RND,ern rnd,Tübingen,0
+Site Number - 6505,Dresden,ERKNet,erknet,Heidelberg,0
+Site Number - 6505,Dresden,ERN LUNG,ern lung,Frankfurt am Main,0
+"Klinikum Magdeburg, Klinik für Intensivmedizin",Magdeburg,Klinikum Magdeburg,hospital magdeburg,Magdeburg,1
+"Klinikum Magdeburg, Klinik für Intensivmedizin",Magdeburg,Klinik für Frauenheilkunde,hospital fuer frauenheilkunde,Freiburg,0
+"Klinikum Magdeburg, Klinik für Intensivmedizin",Magdeburg,Klinik für Schweine,hospital fuer schweine,Oberschleißheim,0
+"Klinikum Magdeburg, Klinik für Intensivmedizin",Magdeburg,Klinik für Psychosomatik,hospital fuer psychosomatik,Aalen,0
+"Klinikum Magdeburg, Klinik für Intensivmedizin",Magdeburg,München Klinik Bogenhausen,muenchen hospital bogenhausen,Munich,0
+"Klinikum Magdeburg, Klinik für Intensivmedizin",Magdeburg,München Klinik Schwabing,muenchen hospital schwabing,Munich,0
+"Klinikum Magdeburg, Klinik für Intensivmedizin",Magdeburg,München Klinik Harlaching,muenchen hospital harlaching,Munich,0
+"Klinikum Magdeburg, Klinik für Intensivmedizin",Magdeburg,Deutsche Klinik für Diagnostik,deutsche hospital fuer diagnostik,Wiesbaden,0
+"Klinikum Magdeburg, Klinik für Intensivmedizin",Magdeburg,Klinik für Herzchirurgie Karlsruhe,hospital fuer herzchirurgie karlsruhe,Karlsruhe,0
+"Klinikum Magdeburg, Klinik für Intensivmedizin",Magdeburg,Deutsche Gesellschaft für Anästhesiologie und Intensivmedizin,deutsche gesellschaft fuer anaesthesiologie und intensivmedizin,Nuremberg,0
+Universitätsklinikum Jena,Jena,Universitätsklinikum Jena,,Jena,1
+Universitätsklinikum Jena,Jena,Piezosystem Jena (Germany),,Jena,0
+Universitätsklinikum Jena,Jena,Helmholtz-Institut Jena,,Jena,0
+Universitätsklinikum Jena,Jena,BioControl Jena (Germany),,Jena,0
+Universitätsklinikum Jena,Jena,Jena Bioscience (Germany),,Jena,0
+Universitätsklinikum Jena,Jena,Polymet Jena,,Jena,0
+Klinikum am Gesundbrunnen / SLK-Kliniken Heilbronn GmbH,Heilbronn,Hochschule Heilbronn,,Heilbronn,0
+Klinikum am Gesundbrunnen / SLK-Kliniken Heilbronn GmbH,Heilbronn,SLK-Kliniken Heilbronn,,Heilbronn,1
+Klinikum am Gesundbrunnen / SLK-Kliniken Heilbronn GmbH,Heilbronn,ETH Zürich Campus Heilbronn gGmbH,,Heilbronn,0
+Klinikum Gütersloh,Gütersloh,LWL-Klinikum Gütersloh,,Gütersloh,1
+Vivantes Klinikum im Friedrichshain,Berlin,Vivantes Klinikum im Friedrichshain,,Berlin,1
+Vivantes Klinikum im Friedrichshain,Berlin,Vivantes Klinikum,,Berlin,1
+Vivantes Klinikum im Friedrichshain,Berlin,Mathe im Leben,,Berlin,0
+Universitätsklinikum Bonn-Klinik und Poliklinik für Urologie und Kinderurologie ( Site 0680),Bonn,"Klinik und Poliklinik für Mund-, Kiefer- und Plastische Gesichtschirurgie",,Bonn,0
+Krankenhaus Nordwest,Frankfurt,Krankenhaus Nordwest,,Frankfurt am Main,1
+Krankenhaus Nordwest,Frankfurt,Krankenhaus Nordwest,,Frankfurt am Main,1
+Krankenhaus Nordwest,Frankfurt,Krankenhaus Sachsenhausen,,Frankfurt am Main,0
+Universitaetsklinikum Hamburg-Eppendorf,Hamburg,Universitätsklinikum Hamburg-Eppendorf,,Hamburg,1
+Universitaetsklinikum Hamburg-Eppendorf,Hamburg,University Medical Center Hamburg-Eppendorf,,Hamburg,1
+Universitaetsklinikum Hamburg-Eppendorf,Hamburg,University Medical Center Hamburg-Eppendorf,,Hamburg,1
+Universitaetsklinikum Hamburg-Eppendorf,Hamburg,University Medical Center Hamburg-Eppendorf,,Hamburg,1
+LMU - Campus Grosshadern,München,LMU OSC,,Munich,0
+LMU - Campus Grosshadern,München,LMU Klinikum,,Munich,1
+Klinikum Mutterhaus der Borromäerinnen,Trier,Klinikum Mutterhaus der Borromäerinnen,,Trier,1
+Universitaetsklinikum Schleswig-Holstein Campus Kiel,Kiel,Universitätsklinikum Schleswig-Holstein,,Kiel,1
+Universitaetsklinikum Schleswig-Holstein Campus Kiel,Kiel,University of Applied Sciences Kiel,,Kiel,0
+Universitaetsklinikum Schleswig-Holstein Campus Kiel,Kiel,Wirtschaftsakademie Schleswig-Holstein,,Kiel,0
+Universitaetsklinikum Schleswig-Holstein Campus Kiel,Kiel,Wirtschaftsakademie Schleswig-Holstein,,Kiel,0
+Universitaetsklinikum Schleswig-Holstein Campus Kiel,Kiel,Finanzministerium des Landes Schleswig-Holstein,,Kiel,0
+Universitaetsklinikum Schleswig-Holstein Campus Kiel,Kiel,Schmerzklinik Kiel,,Kiel,0
+Universitätsklinikum Schleswig-Holstein-Klinik für Urologie ( Site 0691),Lübeck,University Hospital Schleswig-Holstein,,Lübeck,1
+Universitätsklinikum Schleswig-Holstein-Klinik für Urologie ( Site 0691),Lübeck,University Hospital Schleswig-Holstein,,Lübeck,1
+University of Freiburg,Freiburg im Breisgau,University of Freiburg,,Freiburg im Breisgau,1
+University of Freiburg,Freiburg im Breisgau,University of Freiburg,,Freiburg im Breisgau,1
+University of Freiburg,Freiburg im Breisgau,University of Education Freiburg,,Freiburg,0
+University of Freiburg,Freiburg im Breisgau,Catholic University of Applied Sciences Freiburg,,Freiburg im Breisgau,0
+University of Freiburg,Freiburg im Breisgau,Protestant University of Applied Sciences Freiburg,,Freiburg im Breisgau,0
+University of Freiburg,Freiburg im Breisgau,Dermatologie Freiburg,,Freiburg,0
+University of Freiburg,Freiburg im Breisgau,Schwarzwaldmilch Freiburg (Germany),,Freiburg,0
+University of Freiburg,Freiburg im Breisgau,St. Josefskrankenhaus Freiburg,,Freiburg,0
+University of Freiburg,Freiburg im Breisgau,Wissenschaftliche Gesellschaft Freiburg,,Freiburg,0
+University of Freiburg,Freiburg im Breisgau,Staatliches Weinbauinstitut Freiburg,,Freiburg,0
+Hospital Rechts der Isar,Munich,Klinikum rechts der Isar,,Munich,1
+CaritasKlinikum Saarbruecken St. Theresia ( Site 1304),Saarbrücken,cts CaritasKlinikum Saarbrücken,,Saarbrücken,1
+CaritasKlinikum Saarbruecken St. Theresia ( Site 1304),Saarbrücken,Saarbrücken Stadtwerke (Germany),,Saarbrücken,0
+CaritasKlinikum Saarbruecken St. Theresia ( Site 1304),Saarbrücken,Klinikum Saarbrücken,,Saarbrücken,0
+"Mühlenkreiskliniken, Johannes Wesling Klinikum Minden",Minden,Johannes Wesling Klinikum Minden,,Minden,1
+Universitaetsklinikum Ulm,Ulm,Universitätsklinikum Ulm,,Ulm,1
+Universitaetsklinikum Ulm,Ulm,Universität Ulm,,Ulm,0
+Universitaetsklinikum Ulm,Ulm,Universitäts und Rehabilitationskliniken Ulm,,Ulm,0
+Universitaetsklinikum Ulm,Ulm,Helmholtz-Institut Ulm,,Ulm,0
+Universitaetsklinikum Ulm,Ulm,Technische Hochschule Ulm,,Ulm,0
+Fabry disease center Berlin - Charité - Universitätsmedizin Berlin,Berlin,German Heart Center Berlin,,Berlin,0
+Fabry disease center Berlin - Charité - Universitätsmedizin Berlin,Berlin,Social Science Research Center Berlin,,Berlin,0
+Fabry disease center Berlin - Charité - Universitätsmedizin Berlin,Berlin,Freie Universität Berlin,,Berlin,0
+Fabry disease center Berlin - Charité - Universitätsmedizin Berlin,Berlin,Freie Universität Berlin,,Berlin,0
+Fabry disease center Berlin - Charité - Universitätsmedizin Berlin,Berlin,Ambulantes Reha-Zentrum Berlin Adlershof,,Berlin,0
+Fabry disease center Berlin - Charité - Universitätsmedizin Berlin,Berlin,Einstein Center for Neurosciences Berlin,,Berlin,0
+Fabry disease center Berlin - Charité - Universitätsmedizin Berlin,Berlin,Schmerzmedizin Berlin,,Berlin,0
+Fabry disease center Berlin - Charité - Universitätsmedizin Berlin,Berlin,Unfallkrankenhaus Berlin,,Berlin,0
+Fabry disease center Berlin - Charité - Universitätsmedizin Berlin,Berlin,Berlin Institute for Health Research,,Berlin,0
+Fabry disease center Berlin - Charité - Universitätsmedizin Berlin,Berlin,Evangelisches Waldkrankenhaus Spandau,,Berlin,0
+Charite - Universitätsmedizin Berlin,Berlin,Charité - Universitätsmedizin Berlin,,Berlin,1
+Charite - Universitätsmedizin Berlin,Berlin,Charité - Universitätsmedizin Berlin,,Berlin,1
+Charite - Universitätsmedizin Berlin,Berlin,Charité - Universitätsmedizin Berlin,,Berlin,1
+Charite - Universitätsmedizin Berlin,Berlin,Charité - Universitätsmedizin Berlin,,Berlin,1
+Charite - Universitätsmedizin Berlin,Berlin,Charité - Universitätsmedizin Berlin,,Berlin,1
+Charite - Universitätsmedizin Berlin,Berlin,Schmerzmedizin Berlin,,Berlin,0
+Brüderkrankenhaus St. Josef,Paderborn,Brüderkrankenhaus St. Josef Paderborn,,Paderborn,1
+Philipps-Universität Marburg Fachbereich Medizin,Marburg,Philipps-Universität Marburg,,Marburg,1
+Universitätsklinikum Essen,Essen,Universitätsklinikum Essen,,Essen,1
+Universitätsklinikum Essen,Essen,University of Duisburg-Essen,,Essen,0
+Universitätsklinikum Essen,Essen,Berufsförderungszentrum Essen,,Essen,0
+Universitätsklinikum Essen,Essen,Elisabeth-Krankenhaus Essen,,Essen,0
+Universitätsklinikum Essen,Essen,Katholisches Klinikum Essen,,Essen,0
+"Fabry disease center Cologne, Universitätsklinikum Köln",Cologne,Uniklinik Köln,,Cologne,1
+"Fabry disease center Cologne, Universitätsklinikum Köln",Cologne,Universität zu Köln,,Cologne,0
+"Fabry disease center Cologne, Universitätsklinikum Köln",Cologne,German Sport University Cologne,,Cologne,0
+"Fabry disease center Cologne, Universitätsklinikum Köln",Cologne,Archdiocese of Cologne,,Cologne,0
+St. Elisabeth-Krankenhaus Köln-Hohenlind,Cologne,Krankenhaus Köln-Holweide,,Cologne,0
+Universitaetsklinikum Hamburg-Eppendorf-Onkologisches Zentrum ( Site 0705),Hamburg,Universitätsklinikum Hamburg-Eppendorf,,Hamburg,1
+Universitaetsklinikum Hamburg-Eppendorf-Onkologisches Zentrum ( Site 0705),Hamburg,University Medical Center Hamburg-Eppendorf,,Hamburg,1
+Universitaetsklinikum Hamburg-Eppendorf-Onkologisches Zentrum ( Site 0705),Hamburg,University Medical Center Hamburg-Eppendorf,,Hamburg,1
+Universitaetsklinikum Hamburg-Eppendorf-Onkologisches Zentrum ( Site 0705),Hamburg,University Medical Center Hamburg-Eppendorf,,Hamburg,1
+Universitaetsklinikum Hamburg-Eppendorf-Onkologisches Zentrum ( Site 0705),Hamburg,Infektionsmedizinisches Centrum Hamburg,,Hamburg,0
+Universitaetsklinikum Hamburg-Eppendorf-Onkologisches Zentrum ( Site 0705),Hamburg,Fördergemeinschaft Kinderkrebs-Zentrum Hamburg,,Hamburg,0
+Universitaetsklinikum Hamburg-Eppendorf-Onkologisches Zentrum ( Site 0705),Hamburg,Kinderkrebs-Zentrum Hamburg,,Hamburg,0
+Klinikum Chemnitz,Chemnitz,Klinikum Chemnitz,,Chemnitz,1
+Klinikum Chemnitz,Chemnitz,TU Chemnitz,,Chemnitz,0
+Klinikum Chemnitz,Chemnitz,ICM Chemnitz,,Chemnitz,0
+Klinikum Chemnitz,Chemnitz,GEMAC Chemnitz,,Chemnitz,0
+Klinikum Chemnitz,Chemnitz,Museum für Naturkunde Chemnitz,,Chemnitz,0
+Klinikum Chemnitz,Chemnitz,Chemnitzer Werkstoffmechanik GmbH (Germany),,Chemnitz,0
+Klinikum Chemnitz,Chemnitz,Chemnitz University of Technology,,Chemnitz,0
+Klinikum Ludwigsburg,Ludwigsburg,Klinikum Ludwigsburg,,Ludwigsburg,1
+Klinikum Ludwigsburg,Ludwigsburg,Evangelische Hochschule Ludwigsburg,,Ludwigsburg,0
+Klinikum Ludwigsburg,Ludwigsburg,Pädagogische Hochschule Ludwigsburg,,Ludwigsburg,0
+Saarland University Medical Center,Homburg,Saarland University,,Homburg,0
+"Fabry disease center Münster, Universitätsklinikum Münster",Münster,Universitätsklinikum Münster,,Münster,1
+"Fabry disease center Münster, Universitätsklinikum Münster",Münster,Universitaet Muenster,,Münster,0
+"Fabry disease center Münster, Universitätsklinikum Münster",Münster,FH Muenster University of Applied Sciences,,Münster,0
+"Fabry disease center Münster, Universitätsklinikum Münster",Münster,Gesellschaft für Bioanalytik Münster,,Münster,0
+"Fabry disease center Münster, Universitätsklinikum Münster",Münster,Academy of Fine Arts Münster,,Münster,0
+"Fabry disease center Münster, Universitätsklinikum Münster",Münster,Stadtwerke Münster (Germany),,Münster,0
+"Fabry disease center Münster, Universitätsklinikum Münster",Münster,Raphaelsklinik Münster,,Münster,0
+"Fabry disease center Münster, Universitätsklinikum Münster",Münster,Clemenshospital Münster,,Münster,0
+"Fabry disease center Münster, Universitätsklinikum Münster",Münster,Helmholtz-Institut Münster,,Münster,0
+"Fabry disease center Münster, Universitätsklinikum Münster",Münster,Philosophisch-Theologische Hochschule Münster,,Münster,0
+Universitätsmedizin Essen Hufelandstraße,Essen,Universitätsklinikum Essen,,Essen,1
+Universitätsmedizin Essen Hufelandstraße,Essen,Universität Duisburg-Essen,,Essen,0
+Universitätsmedizin Essen Hufelandstraße,Essen,University of Duisburg-Essen,,Essen,0
+Universitätsmedizin Essen Hufelandstraße,Essen,Berufsförderungszentrum Essen,,Essen,0
+Universitätsmedizin Essen Hufelandstraße,Essen,Elisabeth-Krankenhaus Essen,,Essen,0
+Universitätsmedizin Essen Hufelandstraße,Essen,Katholisches Klinikum Essen,,Essen,0
+"Experimental and Clinical Research Center, Clinical Research Unit",Berlin,Society for Clinical Research,,Berlin,0
+"Experimental and Clinical Research Center, Clinical Research Unit",Berlin,Clinical Research Services,,Berlin,0
+"Experimental and Clinical Research Center, Clinical Research Unit",Berlin,Clinical Research Center for Hair and Skin Science,,Berlin,0
+UniversitaetsMedizin Mannheim,Mannheim,Universität Mannheim,,Mannheim,0
+UniversitaetsMedizin Mannheim,Mannheim,Universitätsklinikum Mannheim,,Mannheim,1
+UniversitaetsMedizin Mannheim,Mannheim,Universitäts HNO Klinik Mannheim,,Mannheim,1
+UniversitaetsMedizin Mannheim,Mannheim,Stadt Mannheim,,Mannheim,0
+UniversitaetsMedizin Mannheim,Mannheim,TH Mannheim,,Mannheim,0
+UniversitaetsMedizin Mannheim,Mannheim,Grosskraftwerk Mannheim (Germany),,Mannheim,0
+"Universitätsklinikum Hamburg-Eppendorf, Klinik für Intensivmedizin",Hamburg,Universitätsklinikum Hamburg-Eppendorf,,Hamburg,1
+"Universitätsklinikum Hamburg-Eppendorf, Klinik für Intensivmedizin",Hamburg,Asklepios Kliniken Hamburg,,Hamburg,0
+"Universitätsklinikum Hamburg-Eppendorf, Klinik für Intensivmedizin",Hamburg,Schön Klinik Hamburg Eilbek,,Hamburg,0
+"Universitätsklinikum Hamburg-Eppendorf, Klinik für Intensivmedizin",Hamburg,BG Klinikum Hamburg,,Hamburg,0
+"Universitätsklinikum Hamburg-Eppendorf, Klinik für Intensivmedizin",Hamburg,Helios Endo-Klinik Hamburg,,Hamburg,0
+Universitaetsklinikum Heidelberg,Heidelberg,Universitätsklinikum Heidelberg,,Heidelberg,1
+Universitaetsklinikum Heidelberg,Heidelberg,University Hospital Heidelberg,,Heidelberg,1
+Universitaetsklinikum Heidelberg,Heidelberg,University Hospital Heidelberg,,Heidelberg,1
+Universitaetsklinikum Heidelberg,Heidelberg,University Hospital Heidelberg,,Heidelberg,1
+Universitaetsklinikum Heidelberg,Heidelberg,University Hospital Heidelberg,,Heidelberg,1
+Universitaetsklinikum Heidelberg,Heidelberg,Nierenzentrum Heidelberg,,Heidelberg,0
+Universitaetsklinikum Heidelberg,Heidelberg,Diabetesinstitut Heidelberg,,Heidelberg,0
+InVO Institut für Versorgungsforschung in der Onkologie,Koblenz,Institut für Versorgungsforschung in der Onkologie,,Koblenz,1
+University Hospital of Würzburg,Würzburg,University Hospital of Wuerzburg,,Würzburg,1
+University Hospital of Würzburg,Würzburg,University of Würzburg,,Würzburg,0
+University Hospital of Würzburg,Würzburg,University of Applied Sciences Würzburg-Schweinfurt,,Würzburg,0
+Klinikum Stuttgart,Stuttgart,Klinikum Stuttgart,,Stuttgart,1
+Klinikum Stuttgart,Stuttgart,Klinikum Stuttgart,,Stuttgart,1
+Klinikum Stuttgart,Stuttgart,Klinikum Stuttgart,,Stuttgart,1
+Klinikum Stuttgart,Stuttgart,Diakonie-Klinikum Stuttgart,,Stuttgart,0
+Klinikum Stuttgart,Stuttgart,Marienhospital Stuttgart,,Stuttgart,0
+Klinikum Stuttgart,Stuttgart,Universität Stuttgart,,Stuttgart,0
+Klinikum Stuttgart,Stuttgart,Sternwarte Stuttgart,,Stuttgart,0
+Klinikum Stuttgart,Stuttgart,Staatsgalerie Stuttgart,,Stuttgart,0
+Klinikum Stuttgart,Stuttgart,Oberlandesgericht Stuttgart,,Stuttgart,0
+Klinikum Stuttgart,Stuttgart,Regierungspräsidium Stuttgart,,Stuttgart,0
+MVZ Nordhausen,Nordhausen,Hochschule Nordhausen,,Nordhausen,0
+Medizinische Hochschule Hannover,Hanover,Medizinische Hochschule Hannover,,Hanover,1
+Medizinische Hochschule Hannover,Hanover,Medizinische Hochschule Hannover,,Hanover,1
+Medizinische Hochschule Hannover,Hanover,Medizinische Hochschule Hannover,,Hanover,1
+Medizinische Hochschule Hannover,Hanover,Technische Hochschule Hannover,,Hanover,0
+Medizinische Hochschule Hannover,Hanover,Hochschule Hannover,,Hanover,0
+Medizinische Hochschule Hannover,Hanover,Musikhochschule Hannover,,Hanover,0
+Medizinische Hochschule Hannover,Hanover,Vinzenzkrankenhaus Hannover,,Hanover,0
+Universitätsklinikum Aachen,Aachen,Universitätsklinikum Aachen,,Aachen,1
+Universitätsklinikum Aachen,Aachen,Universitätsklinikum Aachen,,Aachen,1
+Universitätsklinikum Aachen,Aachen,Aachen University of Applied Sciences,,Aachen,0
+Universitätsklinikum Aachen,Aachen,Luisenhospital Aachen,,Aachen,0
+Universitätsklinikum Aachen,Aachen,Franziskushospital Aachen,,Aachen,0
+Klinikum der Ludwig-Maximilians-Universitaet Muenchen,München,Ludwig-Maximilians-Universität München,,Munich,1
+Klinikum der Ludwig-Maximilians-Universitaet Muenchen,München,Ludwig-Maximilians-Universität München,,Munich,1
+Klinikum der Ludwig-Maximilians-Universitaet Muenchen,München,Ludwig-Maximilians-Universität München,,Munich,1
+Klinikum der Ludwig-Maximilians-Universitaet Muenchen,München,Ludwig-Maximilians-Universität München,,Munich,1
+Klinikum der Ludwig-Maximilians-Universitaet Muenchen,München,Ludwig-Maximilians-Universität München,,Munich,1
+Klinikum der Ludwig-Maximilians-Universitaet Muenchen,München,Ludwig-Maximilians-Universität München,,Munich,1
+Klinikum der Ludwig-Maximilians-Universitaet Muenchen,München,Ludwig-Maximilians-Universität München,,Munich,1
+Klinikum der Ludwig-Maximilians-Universitaet Muenchen,München,Ludwig-Maximilians-Universität München,,Munich,1
+Klinikum der Ludwig-Maximilians-Universitaet Muenchen,München,Ludwig-Maximilians-Universität München,,Munich,1
+Klinikum der Ludwig-Maximilians-Universitaet Muenchen,München,Universität der Bundeswehr München,,Munich,0
+Heloisklinikum Berlin Buch GmbH,Berlin,Helios Hospital Berlin-Buch,,Berlin,1
+Heloisklinikum Berlin Buch GmbH,Berlin,BioTeZ Berlin-Buch GmbH,,Berlin,0
+Heloisklinikum Berlin Buch GmbH,Berlin,Berlin School of Business and Innovation GmbH,,Berlin,0
+Heloisklinikum Berlin Buch GmbH,Berlin,Fachinstitut für Informatik und Grafikdesign,,Berlin,0
+Heloisklinikum Berlin Buch GmbH,Berlin,EvoLogics GmbH (Germany),,Berlin,0
+Technische Universität Dresden,Dresden,Technische Universität Dresden,,Dresden,1
+Technische Universität Dresden,Dresden,Technische Universität Dresden,,Dresden,1
+Technische Universität Dresden,Dresden,Technische Universität Dresden,,Dresden,1
+Technische Universität Dresden,Dresden,Technische Universität Dresden,,Dresden,1
+Technische Universität Dresden,Dresden,Technische Universität Dresden,,Dresden,1
+Universitaetsklinikum Essen,Essen,Universitätsklinikum Essen,,Essen,1
+Universitaetsklinikum Essen,Essen,Universität Duisburg-Essen,,Essen,0
+Universitaetsklinikum Essen,Essen,University of Duisburg-Essen,,Essen,0
+Universitaetsklinikum Essen,Essen,Berufsförderungszentrum Essen,,Essen,0
+Universitaetsklinikum Essen,Essen,Elisabeth-Krankenhaus Essen,,Essen,0
+Universitaetsklinikum Essen,Essen,Katholisches Klinikum Essen,,Essen,0
+Klinikum der Johann Wolfgang Goethe-Universität Frankfurt,Frankfurt am Main,Johann Wolfgang Goethe-Universität Frankfurt am Main,,Frankfurt am Main,1
+Klinikum der Johann Wolfgang Goethe-Universität Frankfurt,Frankfurt am Main,Goethe University Frankfurt Hospital,,Frankfurt am Main,1
+Klinikum der Johann Wolfgang Goethe-Universität Frankfurt,Frankfurt am Main,Klinikum Frankfurt Höchst,,Frankfurt am Main,0
+Klinikum der Johann Wolfgang Goethe-Universität Frankfurt,Frankfurt am Main,Europa-Universität Viadrina Frankfurt,,Frankfurt,0
+Klinikum der Johann Wolfgang Goethe-Universität Frankfurt,Frankfurt am Main,Frankfurter Goethe Haus – Freies Deutsches Hochstift,,Frankfurt am Main,0
+"Universitätsklinikum Heidelberg, Nationales Centrum für Tumorerkrankungen (NCT)",Heidelberg,Universitätsklinikum Heidelberg,,Heidelberg,0
+"Universitätsklinikum Heidelberg, Nationales Centrum für Tumorerkrankungen (NCT)",Heidelberg,Nationale Centrum für Tumorerkrankungen,,Heidelberg,1
+"Universitätsklinikum Heidelberg, Nationales Centrum für Tumorerkrankungen (NCT)",Heidelberg,Nationales Centrum für Tumorerkrankungen Dresden,,Heidelberg,0
+"Universitätsklinikum Heidelberg, Nationales Centrum für Tumorerkrankungen (NCT)",Heidelberg,Chirurgische Universitätsklinik Heidelberg,,Heidelberg,0
+Städt. Klinikum Brandenburg,Brandenburg,Klinikum Brandenburg,,Brandenburg,1
+Städt. Klinikum Brandenburg,Brandenburg,Fachhochschule Brandenburg,,Brandenburg,0
+Städt. Klinikum Brandenburg,Brandenburg,Asklepios Fachklinikum Brandenburg,,Brandenburg,0
+"Universitätsklinikum Augsburg, III. Medizinische Klinik Studienzentrum",Augsburg,Universitätsklinikum Augsburg,,Augsburg,1
+"Universitätsklinikum Augsburg, III. Medizinische Klinik Studienzentrum",Augsburg,Augsburg University of Applied Sciences,,Augsburg,0
+"Universitätsklinikum Augsburg, III. Medizinische Klinik Studienzentrum",Augsburg,"Bezirkskrankenhaus Augsburg : Klinik für Psychiatrie, Psychotherapie und Psychosomatik",,Augsburg,0
+Onkologisches Ambulanzzentrum Hannover,Hanover,Vinzenzkrankenhaus Hannover,,Hanover,0
+Onkologisches Ambulanzzentrum Hannover,Hanover,Laser Zentrum Hannover,,Hanover,0
+Onkologisches Ambulanzzentrum Hannover,Hanover,Technische Universität Hannover,,Hanover,0
+Onkologisches Ambulanzzentrum Hannover,Hanover,Medizinische Hochschule Hannover,,Hanover,0
+Onkologisches Ambulanzzentrum Hannover,Hanover,Klinikum Region Hannover,,Hanover,0
+Onkologisches Ambulanzzentrum Hannover,Hanover,Hochschule Hannover,,Hanover,0
+Onkologisches Ambulanzzentrum Hannover,Hanover,Erlebnis-Zoo Hannover,,Hanover,0
+Onkologisches Ambulanzzentrum Hannover,Hanover,Hannover Re (Germany),,Hanover,0
+Medizinisches Zentrum Klinikum Lueneburg,Lüneburg,Klinikum Lüneburg,,Lüneburg,1
+Medizinisches Zentrum Klinikum Lueneburg,Lüneburg,Museum Foundation Lüneburg,,Lüneburg,0
+MV-Zentrum für Onkologie und Hämatologie,Cologne,Zentrum für Pathologie und Zytodiagnostik,,Cologne,0
+MV-Zentrum für Onkologie und Hämatologie,Cologne,"Zentrum für Zahn-, Mund- und Kieferheilkunde Poliklinik für Zahnerhaltung und Parodontologie",,Cologne,0
+University Medical Center Göttingen,Göttingen,University Medical Center Göttingen,,Göttingen,1
+University Medical Center Göttingen,Göttingen,University of Göttingen,,Göttingen,0
+WB Contracted Clinical Research Site,Berlin,Society for Clinical Research,,Berlin,0
+WB Contracted Clinical Research Site,Berlin,Clinical Research Services,,Berlin,0
+WB Contracted Clinical Research Site,München,FGK Clinical Research,,Munich,0
+WB Contracted Clinical Research Site,Frankfurt am Main,Institute of Clinical Cancer Research,,Frankfurt am Main,0
+WB Contracted Clinical Research Site,Frankfurt am Main,Institute of Clinical Cancer Research,,Frankfurt am Main,0
+WB Contracted Clinical Research Site,München,Süddeutsches Institut für Empirische Sozialforschung,,Munich,0
+Klinikum Hanau GmbH,Hanau,Klinikum Hanau,,Hanau,1
+Novartis Investigative Site,Dresden,National Center for Tumor Diseases Partner Site Dresden,,Dresden,0
+Universitaetsklinikum Schleswig-Holstein AöR,Lübeck,University Hospital Schleswig-Holstein,,Lübeck,1
+Universitaetsklinikum Schleswig-Holstein AöR,Lübeck,University Hospital Schleswig-Holstein,,Lübeck,1
+Klinikum Frankfurt Höchst,Frankfurt am Main,Klinikum Frankfurt Höchst,,Frankfurt am Main,1
+Klinikum Frankfurt Höchst,Frankfurt am Main,University Hospital Frankfurt,,Frankfurt am Main,0
+Klinikum Frankfurt Höchst,Frankfurt am Main,University Hospital Frankfurt,,Frankfurt am Main,0
+Klinikum Frankfurt Höchst,Frankfurt am Main,SPZ Frankfurt Mitte,,Frankfurt am Main,0
+Klinikum Frankfurt Höchst,Frankfurt am Main,CVC Frankfurt,,Frankfurt am Main,0
+Klinikum Frankfurt Höchst,Frankfurt am Main,Kardiologie Frankfurt-Sachsenhausen,,Frankfurt am Main,0
+Klinikum Frankfurt Höchst,Frankfurt am Main,Agaplesion Frankfurter Diakonie Kliniken,,Frankfurt am Main,0
+Klinikum Frankfurt Höchst,Frankfurt am Main,Zoologische Gesellschaft Frankfurt,,Frankfurt am Main,0
+Klinikum Frankfurt Höchst,Frankfurt am Main,Frankfurt Cancer Institute,,Frankfurt am Main,0
+Klinikum Frankfurt Höchst,Frankfurt am Main,DRK Bezirksverband Frankfurt,,Frankfurt am Main,0
+KEM Kliniken Essen-Mitte,Essen,Kliniken Essen-Mitte,,Essen,1
+KEM Kliniken Essen-Mitte,Essen,Kliniken Essen-Mitte,,Essen,1
+KEM Kliniken Essen-Mitte,Essen,Universitätsklinikum Essen,,Essen,0
+KEM Kliniken Essen-Mitte,Essen,Katholisches Klinikum Essen,,Essen,0
+KEM Kliniken Essen-Mitte,Essen,Berufsförderungszentrum Essen,,Essen,0
+KEM Kliniken Essen-Mitte,Essen,Elisabeth-Krankenhaus Essen,,Essen,0
+Klinikum Lippe,Detmold,Klinikum Lippe,,Detmold,1
+Klinikum Lippe,Detmold,Chemisches und Veterinäruntersuchungsamt Ostwestfalen-Lippe,,Detmold,0
+Deutsche Klinik für Diagnostik,Wiesbaden,Deutsche Klinik für Diagnostik,,Wiesbaden,1
+Florence-Nightingale-Krankenhaus Düsseldorf,Düsseldorf,Marien Hospital Düsseldorf,,Düsseldorf,0
+Florence-Nightingale-Krankenhaus Düsseldorf,Düsseldorf,Evangelisches Krankenhaus Düsseldorf,,Düsseldorf,0
+Florence-Nightingale-Krankenhaus Düsseldorf,Düsseldorf,Paracelsus-Klinik Golzheim Düsseldorf,,Düsseldorf,0
+Florence-Nightingale-Krankenhaus Düsseldorf,Düsseldorf,Life Science Center Düsseldorf (Germany),,Düsseldorf,0
+Florence-Nightingale-Krankenhaus Düsseldorf,Düsseldorf,Heinrich-Heine-Universität Düsseldorf,,Düsseldorf,0
+Florence-Nightingale-Krankenhaus Düsseldorf,Düsseldorf,Heinrich Heine University Düsseldorf,,Düsseldorf,0
+Florence-Nightingale-Krankenhaus Düsseldorf,Düsseldorf,Fliedner Fachhochschule Düsseldorf,,Düsseldorf,0
+Florence-Nightingale-Krankenhaus Düsseldorf,Düsseldorf,Verbund Katholischer Kliniken Düsseldorf,,Düsseldorf,0
+Florence-Nightingale-Krankenhaus Düsseldorf,Düsseldorf,Kunstakademie Düsseldorf,,Düsseldorf,0
+Johann Wolfgang Goethe-Universität,Frankfurt am Main,Johann Wolfgang Goethe-Universität Frankfurt am Main,,Frankfurt am Main,1
+Johann Wolfgang Goethe-Universität,Frankfurt am Main,Frankfurter Goethe Haus – Freies Deutsches Hochstift,,Frankfurt am Main,0
+Klinikum der LMU Muenchen,München,Städtisches Klinikum München,,Munich,0
+Klinikum der LMU Muenchen,München,Klinikum rechts der Isar,,Munich,0
+Klinikum der LMU Muenchen,München,LMU Klinikum,,Munich,1
+Klinikum der LMU Muenchen,München,LMU Klinikum,,Munich,1
+Klinikum der LMU Muenchen,München,LMU Klinikum,,Munich,1
+Klinikum der LMU Muenchen,München,LMU Klinikum,,Munich,1
+Klinikum der LMU Muenchen,München,Universität der Bundeswehr München,,Munich,0
+Klinikum der LMU Muenchen,München,Ludwig-Maximilians-Universität München,,Munich,0
+St. Marienkrankenhaus,Ludwigshafen,St. Marien- und St. Annastiftskrankenhaus,,Ludwigshafen am Rhein,1
+TUM Klinikum,München,LMU Klinikum,,Munich,0
+Universitaetsklinikum Schleswig-Holstein - Campus Kiel,Kiel,Universitätsklinikum Schleswig-Holstein,,Kiel,1
+Universitaetsklinikum Schleswig-Holstein - Campus Kiel,Kiel,Wirtschaftsakademie Schleswig-Holstein,,Kiel,0
+Universitaetsklinikum Schleswig-Holstein - Campus Kiel,Kiel,Wirtschaftsakademie Schleswig-Holstein,,Kiel,0
+Universitaetsklinikum Schleswig-Holstein - Campus Kiel,Kiel,Finanzministerium des Landes Schleswig-Holstein,,Kiel,0
+Universitaetsklinikum Schleswig-Holstein - Campus Kiel,Kiel,University of Applied Sciences Kiel,,Kiel,0
+Universitaetsklinikum Schleswig-Holstein - Campus Kiel,Kiel,Schmerzklinik Kiel,,Kiel,0
+Universität Leipzig,Leipzig,Universität Leipzig,,Leipzig,1
+Universität Leipzig,Leipzig,Universitätsklinikum Leipzig,,Leipzig,0
+Universität Leipzig,Leipzig,University Hospital Leipzig,,Leipzig,0
+Universität Leipzig,Leipzig,University of Music and Theatre Leipzig,,Leipzig,0
+Universität Leipzig,Leipzig,Leipzig University of Applied Sciences,,Leipzig,1
+Universität Leipzig,Leipzig,Ev. Diakonissenkrankenhaus Leipzig,,Leipzig,0
+Universität Leipzig,Leipzig,Leipzig Heart Institute,,Leipzig,0
+Universitätsklinikum Leipzig,Leipzig,Universitätsklinikum Leipzig,,Leipzig,1
+Universitätsklinikum Leipzig,Leipzig,Universität Leipzig,,Leipzig,0
+Interdisziplinäres Crohn Colitis Centrum Rhein-Main,Frankfurt am Main,Bürgerhospital Frankfurt am Main,,Frankfurt am Main,0
+Charité Berlin,Berlin,Charité - Universitätsmedizin Berlin,,Berlin,1
+Charité Berlin,Berlin,Charité - Universitätsmedizin Berlin,,Berlin,1
+Charité Berlin,Berlin,Charité - Universitätsmedizin Berlin,,Berlin,1
+Charité Berlin,Berlin,Charité - Universitätsmedizin Berlin,,Berlin,1
+Charité Berlin,Berlin,Charité - Universitätsmedizin Berlin,,Berlin,1
+Charité Berlin,Berlin,HIZ Berlin,,Berlin,0
+Charité Berlin,Berlin,Schmerzmedizin Berlin,,Berlin,0
+Charité Berlin,Berlin,Pathodiagnostik Berlin,,Berlin,0
+Charité Berlin,Berlin,Forschungsverbund Berlin,,Berlin,0
+Charité Berlin,Berlin,Unfallkrankenhaus Berlin,,Berlin,0
+Krankenhaus Waldfriede e. V.,Berlin,Krankenhaus Waldfriede,,Berlin,0
+Zentrum für ambulante gynäkologische Onkologie am HELIOS Klinikum Krefeld,Krefeld,Helios Klinikum Krefeld,,Krefeld,1
+Universitaetsklinikum Schleswig-Holstein - Campus Luebeck,Lübeck,University Hospital Schleswig-Holstein,,Lübeck,1
+Universitaetsklinikum Schleswig-Holstein - Campus Luebeck,Lübeck,University Hospital Schleswig-Holstein,,Lübeck,1
+Hamburgisches Forschungsinstitut fuer Chronisch Entzuendliche Darmerkrankungen,Hamburg,Hamburgische Investitions- und Förderbank,,Hamburg,0
+Hamburgisches Forschungsinstitut fuer Chronisch Entzuendliche Darmerkrankungen,Hamburg,Hamburgische Wissenschaftliche Stiftung,,Hamburg,0
+Hamburgisches Forschungsinstitut fuer Chronisch Entzuendliche Darmerkrankungen,Hamburg,Hamburgische Schiffbau-Versuchsanstalt (Germany),,Hamburg,0
+Rotkreuzklinikum München gGmbH,München,Rotkreuzklinikum München,,Munich,1
+Rotkreuzklinikum München gGmbH,München,Verkehrsinstitut München,,Munich,0
+Rotkreuzklinikum München gGmbH,München,Reproduktionsmedizin München,,Munich,0
+Rotkreuzklinikum München gGmbH,München,KSH München,,Munich,0
+Rotkreuzklinikum München gGmbH,München,AWO München,,Munich,0
+Rotkreuzklinikum München gGmbH,München,Helmholtz Zentrum München,,Munich,0
+Rotkreuzklinikum München gGmbH,München,Städtisches Klinikum München,,Munich,0
+Rotkreuzklinikum München gGmbH,München,München Klinik Bogenhausen,,Munich,0
+Rotkreuzklinikum München gGmbH,München,München Klinik Schwabing,,Munich,0
+Universtitätsklinikum Jena,Jena,Universitätsklinikum Jena,,Jena,1
+Universtitätsklinikum Jena,Jena,Piezosystem Jena (Germany),,Jena,0
+Universtitätsklinikum Jena,Jena,Helmholtz Institute Jena,,Jena,0
+Universtitätsklinikum Jena,Jena,BioControl Jena (Germany),,Jena,0
+Universtitätsklinikum Jena,Jena,Jena Bioscience (Germany),,Jena,0
+Universtitätsklinikum Jena,Jena,Polymet Jena,,Jena,0
+GSK Investigational Site,Cologne,GS1 Germany,,Cologne,0
+Unversity Hospital Mannheim,Mannheim,Universitäts HNO Klinik Mannheim,,Mannheim,1
+Unversity Hospital Mannheim,Mannheim,University of Mannheim,,Mannheim,0
+Research Site,Berlin,TMG Research,,Berlin,0
+Research Site,München,MUC Research (Germany),,Munich,0
+Research Site,Berlin,Clinical Research Services,,Berlin,0
+Research Site,Berlin,Adelphi Research,,Berlin,0
+Research Site,München,Bavarian Research Foundation,,Munich,0
+Research Site,München,Sine Institute,,Munich,0
+Klinikum Südstadt Rostock,Rostock,Klinikum Südstadt Rostock,,Rostock,1
+Klinikum Südstadt Rostock,Rostock,Universität Rostock,,Rostock,0
+Klinikum Südstadt Rostock,Rostock,Universitätsmedizin Rostock,,Rostock,0
+Klinikum Südstadt Rostock,Rostock,Hanseatic University Rostock,,Rostock,0
+Klinikum Südstadt Rostock,Rostock,Hochschule für Musik und Theater Rostock,,Rostock,0
+Klinikum Südstadt Rostock,Rostock,Forschungszentrum für Verbrennungsmotoren und Thermodynamik Rostock (Germany),,Rostock,0
+Universitaetsklinikum Freiburg,Freiburg im Breisgau,Universitätsklinikum Freiburg,,Freiburg im Breisgau,1
+Universitaetsklinikum Freiburg,Freiburg im Breisgau,University of Freiburg,,Freiburg im Breisgau,0
+Universitaetsklinikum Freiburg,Freiburg im Breisgau,Dermatologie Freiburg,,Freiburg,0
+Universitaetsklinikum Freiburg,Freiburg im Breisgau,St. Josefskrankenhaus Freiburg,,Freiburg,0
+Universitaetsklinikum Freiburg,Freiburg im Breisgau,Schwarzwaldmilch Freiburg (Germany),,Freiburg,0
+Universitaetsklinikum Freiburg,Freiburg im Breisgau,Wissenschaftliche Gesellschaft Freiburg,,Freiburg,0
+Universitätsmedizin Halle (Saale),Halle,Universitätsklinikum Halle,,Halle,1
+Universitätsmedizin Halle (Saale),Halle,BioService Halle,,Halle,0
+Universitätsmedizin Halle (Saale),Halle,Leibniz-Institut für Wirtschaftsforschung Halle,,Halle,0
+Universitätsmedizin Halle (Saale),Halle,BG Klinikum Bergmannstrost Halle,,Halle,0
+Universitätsmedizin Halle (Saale),Halle,Zoologischer Garten Halle,,Halle,0
+Universitatsklinikum Jena,Jena,Universitätsklinikum Jena,,Jena,1
+Universitatsklinikum Jena,Jena,Helmholtz-Institut Jena,,Jena,0
+Universitatsklinikum Jena,Jena,Piezosystem Jena (Germany),,Jena,0
+Universitatsklinikum Jena,Jena,BioControl Jena (Germany),,Jena,0
+Universitatsklinikum Jena,Jena,Polymet Jena,,Jena,0
+Universitatsklinikum Jena,Jena,Jena Bioscience (Germany),,Jena,0
+Krankenhaus Nordwest GmbH,Frankfurt,Krankenhaus Nordwest,,Frankfurt am Main,1
+Krankenhaus Nordwest GmbH,Frankfurt,Krankenhaus Nordwest,,Frankfurt am Main,1
+Krankenhaus Nordwest GmbH,Frankfurt am Main,Krankenhaus Nordwest,,Frankfurt am Main,1
+Krankenhaus Nordwest GmbH,Frankfurt am Main,Krankenhaus Nordwest,,Frankfurt am Main,1

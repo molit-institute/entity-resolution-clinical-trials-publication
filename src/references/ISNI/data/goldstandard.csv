@@ -1,0 +1,185 @@
+query_name;query_city;candidate_name;candidate_city;final_score;label
+Charité - Universitätsmedizin Berlin Institute of Health Department of Ophthalmology;Berlin;Berlin Institute of Health at Charite;Berlin;0.489;1
+Augenzentrum am St. Franziskus-Hospital Münster;Münster;Augenzentrum am St Franziskus-Hospital Munster;Münster;0.928;1
+UF Health Cancer Center;Gainesville;UF Health Cancer Institute;Gainesville;0.781;1
+University of Bristol Bristol Medical School;Bristol;University of Bristol;Bristol;0.772;1
+Sarasota Arthritis Res Ctr;Sarasota;Sarasota Orchestra;Sarasota;0.660;0
+West Broward Rheumatology Associates Inc;Tamarac;West Broward Rheumatology Associates Inc;Tamarac;0.976;1
+Massachusetts General Hospital;Boston;Massachusetts General Hospital;Boston;0.964;1
+Kansas City Physician Partners;Kansas City;Kansas City Medical Society;Kansas City;0.677;0
+Dartmouth Hitchcock Medical Center;Lebanon;Dartmouth Hitchcock Medical Center;Lebanon;0.970;1
+Novartis Investigative Site;Basel;Novartis AG;Basel;0.633;0
+University of Miami - Sylvester Comprehensive Cancer Center;Miami;Miami International University of Art & Design;Miami;0.635;0
+Memorial Sloan Kettering Cancer Center;New York;Memorial Sloan Kettering Cancer Center;NewYork;0.973;1
+University Of Texas MD Anderson Cancer Center;Houston;The University of Texas MD Anderson Cancer Center;;0.901;1
+Universitair Ziekenhuis Leuven (UZ Leuven) - Campus Gasthuisberg;Leuven;Vlaams Ziekenhuisnetwerk KU Leuven;Leuven;0.630;0
+Universitätsklinikum Essen West German Tumor Center;Essen;Universitatsklinikum Essen;Essen;0.719;1
+Royal Marsden;London;Royal Marsden School;London;0.808;0
+University Hospital Heidelberg, Department of Neurooncology;Heidelberg;Heidelberg School of Chinese Medicine GmbH;Heidelberg;0.540;0
+University Hospital Bonn, Neurology Clinic;Bonn;Universitatsklinikum Bonn;Bonn;0.635;1
+Chemnitz Hospital, Neurosurgery;Chemnitz;Klinikum Chemnitz gGmbH;Chemnitz;0.500;1
+University Hospital Frankfurt, Neurooncology;Frankfurt;Universitatsklinikum Frankfurt;Frankfurt;0.666;1
+University Hospital of Jena, Neurosurgery;Jena;Universitatsklinikum Jena;Jena;0.630;1
+University Hospital Mannheim, Neurology Clinic;Mannheim;Universitatsklinikum Mannheim;Mannheim;0.658;1
+University Hospital Regensburg, Neurology Clinic;Regensburg;Universitatsklinikum Regensburg;Regensburg;0.667;1
+City of Hope Comprehensive Cancer Center ( Site 0049);Duarte;City of Hope Duarte Cancer Center;Duarte;0.774;1
+Moores Cancer Center ( Site 0010);La Jolla;UC San Diego Health Moores Cancer Center;La Jolla;0.696;1
+Cedars-Sinai Medical Center ( Site 0068);Los Angeles;Cedars-Sinai Medical Center;Los Angeles;0.968;1
+Yale-New Haven Hospital-Yale Cancer Center ( Site 0050);New Haven;Smilow Cancer Hospital at Yale New Haven;New Haven;0.711;1
+Yale-New Haven Hospital-Yale Cancer Center ( Site 0050);New Haven;Yale New Haven Hospital;New Haven;0.786;1
+Yale-New Haven Hospital-Yale Cancer Center ( Site 0050);New Haven;Yale New Haven Health;New Haven;0.692;0
+Washington DC Veterans Affairs Medical Center ( Site 0056);Washington  D.C.;Washington DC VA Medical Center;Washington;0.805;1
+Mayo Clinic in Florida-Mayo Clinic Comprehensive Cancer Center ( Site 0077);Jacksonville;Mayo Clinic in Florida;Jacksonville;0.731;1
+Emory University School of Medicine- Grady Campus ( Site 0103);Atlanta;Emory University;Atlanta;0.674;0
+Emory University School of Medicine- Grady Campus ( Site 0103);Atlanta;Emory University Hospital;Atlanta;0.668;0
+University of Illinois at Chicago-University of Illinois Cancer Center ( Site 0063);Chicago;University of Illinois Chicago;Chicago;0.772;1
+University of Kentucky Chandler Medical Center ( Site 0048);Lexington;University of Kentucky;Lexington;0.725;1
+Beth Israel Deaconess Medical Center ( Site 0043);Boston;Beth Israel Deaconess Medical Center ;Boston;0.969;1
+Beth Israel Deaconess Medical Center ( Site 0043);Boston;Harvard Medical Faculty Physicians at Beth Israel Deaconess Medical Center Inc;Boston;0.704;0
+Dana Farber Cancer Institute ( Site 0012);Boston;Dana-Farber Cancer Institute;Boston;0.970;1
+University of Michigan ( Site 0005);Ann Arbor;University of Michigan;Ann Arbor;0.966;1
+Henry Ford Hospital ( Site 0035);Detroit;Henry Ford Hospital;Detroit;0.971;1
+Cancer and Hematology Centers of Western Michigan ( Site 0015);Grand Rapids;Cancer & Hematology Centers of Western Michigan PC;Grand Rapids;0.953;1
+Mayo Clinic in Rochester, Minnesota-Mayo Clinic Comprehensive Cancer Center ( Site 0078);Rochester;Mayo Clinic Minnesota;Rochester;0.657;1
+Oncology Hematology West P.C. dba Nebraska Cancer Specialists ( Site 0026);Omaha;Nebraska Cancer Specialists;Omaha;0.645;0
+John Theurer Cancer Center at Hackensack University Medical Center ( Site 0016);Hackensack;Hackensack Meridian Hackensack University Medical Center;Hackensack;0.720;1
+Icahn School of Medicine at Mount Sinai ( Site 0009);New York;Icahn School of Medicine at Mount Sinai;New York;0.974;1
+Abramson Cancer Center - Penn Medicine ( Site 0079);Philadelphia;Penn Medicine Rittenhouse;Philadelphia;0.440;0
+SCRI Oncology Partners ( Site 0074);Nashville;Tennessee Oncology;Nashville;0.520;0
+UT Southwestern Medical Center ( Site 0039);Dallas;The University of Texas Southwestern Medical Center;Dallas;0.730;1
+University of Texas-MD Anderson Cancer Center ( Site 0055);Houston;The University of Texas MD Anderson Cancer Center;Houston;0.901;1
+Blue Ridge Cancer Care ( Site 0024);Roanoke;Blue Ridge Literacy;Roanoke;0.697;0
+VA Puget Sound Health Care System ( Site 0054);Seattle;Puget Sound Health Alliance;Seattle;0.695;0
+Fred Hutchinson Cancer Center ( Site 0060);Seattle;Fred Hutchinson Cancer Center;Seattle;0.970;1
+Instituto de Investigaciones Clinicas Mar del Plata ( Site 0129);Mar del Plata;Instituto de Investigaciones Biologicas;Mar del Plata;0.772;1
+Sanatorio Parque ( Site 0126);Rosario;Sanatorio Parque ;Rosario;0.973;1
+Centro Oncologico de Integracion Regional. COIR ( Site 0130);Mendoza;Centro Oncologico de Integracion Regional;Mendoza;0.931;1
+Blacktown Hospital ( Site 0154);Blacktown;Blacktown City Council;Blacktown;0.675;0
+Gallipoli Medical Research Ltd ( Site 0153);Greenslopes;Gallipoli Medical Research Foundation;Greenslopes;0.846;1
+Peter MacCallum Cancer Centre ( Site 0152);Melbourne;Peter MacCallum Cancer Centre;Melbourne;0.971;1
+Ordensklinikum Linz GmbH Elisabethinen-Urologie ( Site 0170);Linz;Ordenskrankenhauser Linz Labor GmbH;Linz;0.599;0
+Klinikum Wels-Grieskirchen GmbH ( Site 0171);Wels;Klinikum Wels-Grieskirchen GmbH Ausbildungszentrum fur Gesundheits-u.Pflegeberufe Wels;Wels;0.693;1
+Uniklinikum Salzburg Universitaetsklinik für Innere Medizin III ( Site 0172);Salzburg;Uniklinikum Salzburg - Christian-Doppler-Klinik;Salzburg;0.691;1
+Hospital Mario Penna ( Site 0179);Belo Horizonte;Instituto Mario Penna;Belo Horizonte;0.720;0
+Irmandade da Santa Casa de Misericórdia de Porto Alegre ( Site 0184);Porto Alegre;Santa Casa de Misericordia de Porto Alegre;Porto Alegre;0.777;1
+Hospital de Base de São José do Rio Preto ( Site 0176);São José do Rio Preto;Hospital de Base;São José do Rio Preto;0.730;1
+IBCC - Núcleo de Pesquisa e Ensino ( Site 0183);São Paulo;Instituto Sirio-Libanes de Ensino e Pesquisa;Sao Paulo;0.406;0
+Peking University First Hospital ( Site 1434);Beijing;Peking University First Hospital;Beijing;0.970;1
+The First Affiliated Hospital of Chonqing Medical University ( Site 1406);Chongqing;The First Affiliated Hospital of Chongqing Medical University;Chongqing;0.929;1
+Chongqing University Three Gorges Hospital ( Site 1405);Chongqing University Three Gorges Hospital ( Site 1405);Chongqing University Three Gorges Hospital;Chongqing;0.971;1
+The First Affiliated Hospital Of Fujian Medical University ( Site 1452);Fuzhou;The First Affiliated Hospital of Fujian Medical University;Fuzhou;0.976;1
+Centro Cancerológico del Caribe (CECAC) ( Site 0227);Barranquilla;Universidad Autonoma del Caribe;Barranquilla;0.560;0
+The First Hospital of Jiaxing ( Site 1416);Jiaxing;First Hospital of Jiaxing;Jiaxing;0.881;1
+The Affiliated Cancer Hospital of Xinjiang Medical University ( Site 1469);Ürümqi;Cancer Hospital of Xinjiang Medical University;Ürümqi;0.818;1
+First Affiliated Hospital Of Shanxi Medical University ( Site 1460);Taiyuan;First Hospital of Shanxi Medical University;Taiyuan;0.859;1
+Sociedad de Oncología Y Hematología del Cesar S.A.S. ( Site 0228);Valledupar;Sociedad de Oncologia y Hematologia del Cesar Ltda;Valledupar;0.836;1
+Clinica Colsanitas S.A, Sede Clínica Universitaria Colombia ( Site 0229);Bogotá;Institucion Universitaria Colegios de Colombia;Bogotá;0.620;0
+Instituto Nacional De Cancerologia ( Site 0237);Bogotá;Instituto Nacional de Cancerologia;Bogota;0.973;1
+FUNDACION CTIC CENTRO DE TRATAMIENTO E INVESTIGACION SOBRE CANCER LUIS CARLOS SARMIENTO ANGULO ( Site 0230);Bogota;Centro de Tratamiento e Investigacion sobre Cancer Luis Carlos Sarmiento Angulo;Bogota;0.859;1
+Oncologos Del Occidente ( Site 0231);Pereira;Oncologos del Occidente SA;Pereira;0.936;1
+Masarykuv onkologicky ustav ( Site 0260);Brno;Sladarsky ustav Brno;Brno;0.507;0
+Herlev and Gentofte Hospital ( Site 0290);Herlev;Herlev Hospital;Herlev;0.757;1
+Aalborg Universitetshospital, Syd ( Site 0293);Aalborg;Aalborg Universitetshospital;Aalborg;0.928;1
+Vejle Sygehus ( Site 0291);Vejle;Vejle Dyrehospital;Vejle;0.651;0
+Hôpital Foch ( Site 0309);Suresnes;Hopital Foch;Suresnes;0.842;1
+Centre François Baclesse ( Site 0311);Caen;Centre Francois Baclesse Centre de Lutte Contre le Cancer;Caen;0.713;1
+Centre Hospitalier Universitaire de Nîmes - Institut de Canc-Medical Oncology ( Site 0313);Nîmes;Centre Hospitalier Universitaire de Nimes;Nimes;0.939;1
+Institut de Cancérologie de Lorraine Alexis Vautrin ( Site 0307);Vandœuvre-lès-Nancy;Institut Regional du Travail Social de Lorraine;Nancy;0.633;0
+CHU de Rouen ( Site 0301);Rouen;ERFPS Rouen;Rouen;0.635;0
+Klinikum Stuttgart - Katharinenhospital ( Site 0355);Stuttgart;Diakonie-Klinikum Stuttgart;Stuttgart;0.790;0
+Urologicum Duisburg ( Site 0361);Duisburg;MVZ Onkologie GmbH Duisburg Nord;Duisburg;0.607;0
+Universitaetsklinikum Schleswig Holstein ( Site 0360);Lübeck;Universitatsklinikum Schleswig-Holstein Campus Lubeck;Lübeck;0.797;1
+Charité Universitaetsmedizin Berlin - Campus Mitte ( Site 0352);Berlin;Forschungsverbund Berlin eV;Berlin;0.561;0
+Universitaetsklinik Hamburg-Eppendorf ( Site 0351);Hamburg;Universitatsklinikum Hamburg-Eppendorf;Hamburg;0.883;1
+Metropolitan General Hospital ( Site 0382);Athens;Metropolitan Hospital Athens;Athens;0.748;0
+University General Hospital Attikon ( Site 0381);Chaidari Athens;Panepistemiako Geniko Nosokomeio Attikon;Chaidari Athens;0.560;0
+Queen Mary Hospital ( Site 0415);Hong Kong;Queen Mary Hospital;Hong Kong;0.967;1
+Cork University Hospital ( Site 0442);Cork;Cork University Hospital;Cork;0.968;1
+Tallaght University Hospital ( Site 0440);Dublin;Tallaght University Hospital;Dublin;0.971;1
+Sourasky Medical Center ( Site 0463);Tel Aviv;Tel Aviv Sourasky Medical Center;Tel Aviv;0.795;1
+Istituto Clinico Humanitas ( Site 0504);Rozzano;IRCCS Humanitas Research Hospital;Rozzano;0.539;0
+Azienda USL 8 di Arezzo ( Site 0503);Arezzo;Accademia Britannica Arezzo;Arezzo;0.574;0
+Azienda Ospedaliero Universitaria Policlinico Riuniti di Foggia ( Site 0510);Foggia;Azienda Ospedaliera Universitaria Foggia;Foggia;0.792;1
+Azienda Ospedaliera Santa Maria Terni ( Site 0509);Terni;Azienda Ospedaliera Santa Maria di Terni;Terni;0.938;1
+Centro Ricerche Cliniche di Verona ( Site 0506);Verona;Universita degli Studi di Verona;Verona;0.565;0
+Nagoya University Hospital ( Site 1508);Nagoya;Nagoya-shi;Nagoya;0.641;0
+Arthritis Center of North Georgia;Gainesville;North Georgia Community Foundation;Gainesville;0.534;0
+Rheumatology Associates of South Florida;Boca Raton;Relationship Center of South Florida;Boca Raton;0.640;0
+Knappschaftskrankenhaus Bochum GmbH, Neurology Clinic;Bochum;Knappschaft Kliniken Universitatsklinikum Bochum;Bochum;0.677;1
+University Hospital Leipzig, Radiation Therapy;Leipzig;Universitat Leipzig;Leipzig;0.666;0
+University Clinic Muehlenkreis, Minden;Minden;Chirurgische Innenstadtklinik Minden GmbH & Co KG;;0.530;0
+Helios Hospital Schwerin, Neurosurgery;Schwerin;Landeshauptstadt Schwerin;Schwerin;0.609;0
+Memphis VA Medical Center ( Site 0072);Memphis;Memphis Cancer Center;Memphis;0.758;1
+Guangzhou First People's Hospital ( Site 1410);Guangzhou;Guangzhou First People's Hospital;Guangzhou;0.978;1
+Akademiska sjukhuset-Blod- och tumörsjukdomar ( Site 0840);Uppsala;Akademiska sjukhuset;Uppsala;0.730;1
+Akershus Universitetssykehus-Onkologisk avdeling ( Site 0650);Lorenskog;Akershus Universitetssykehus HF;Lorenskog;0.782;1
+Bell Land General Hospital ( Site 1509);Sakai;Senmon Gakko Bell Land Kango Josan Daigakko;Sakai;0.501;0
+Cancercare Rondebosch Oncology ( Site 0771);Cape Town;Rondebosch Boys' High School;Cape Town;0.535;1
+Centrum Onkologii im prof Franciszka Lukaszczyka ( Site 0696);Bydgoszcz;Centrum Onkologii im prof Franciszka Lukaszczyka;Bydgoszcz;0.974;0
+Chang Gung Medical Foundation - Kaohsiung ( Site 0872);Kaohsiung City;Kaohsiung Chang Gung Memorial Hospital;Kaohsiung;0.593;0
+Chonnam National University Hwasun Hospital ( Site 0794);Hwasun Gun;Chonnam National University Hwasun Hospital;Hwasun Gun;0.976;1
+Dokkyo Medical University Saitama Medical Center ( Site 1502);Koshigaya;Dokkyo Ika Daigaku Saitama Iryo Center;Koshigaya;0.690;0
+Ehime University Hospital ( Site 1514);T?on;Ehime Juzen Iryo Gakuin;Toon;0.570;0
+Faculty of Medicine Siriraj Hospital ( Site 0885);Bangkoknoi;Navamindradhiraj University Faculty of Medicine Vajira Hospital;Bangkoknoi;0.671;0
+Fakultni nemocnice Olomouc ( Site 0262);Olomouc;Fakultni nemocnice Olomouc;Olomouc;0.975;1
+Fakultni nemocnice u sv. Anny v Brne ( Site 0264);Brno;Fakultni nemocnice u sv Anny v Brne;Brno;0.972;1
+Fondazione IRCCS Istituto Nazionale dei Tumori ( Site 0500);Milan;Fondazione IRCCS Istituto Nazionale dei Tumori;Milano;0.978;1
+Fudan University Shanghai Cancer Center ( Site 1400);Shanghai;Fudan University Shanghai Cancer Center;Shanghai;0.972;1
+Fundación Instituto Valenciano de Oncología ( Site 0821);Valencia;Fundacion Instituto Valenciano de Oncologia;Valencia;0.905;1
+HFR Fribourg - Hôpital Cantonal ( Site 0858);Fribourg;Etat de Fribourg;Fribourg;0.709;0
+Henan Cancer Hospital ( Site 1472);Zhengzhou;Henan Cancer Hospital Affiliated Cancer Hospital of Zhengzhou University;Zhengzhou;0.718;1
+Hokkaido University Hospital ( Site 1500);Sapporo;Hokkaido;Sapporo;0.651;0
+Hospital General Universitario Gregorio Marañón ( Site 0812);Madrid;Hospital General Universitario Gregorio Maranon;Madrid;0.931;1
+Hospital Mario Penna ( Site 0179);Belo Horizonte;Instituto Mario Penna;Belo Horizonte;0.720;0
+Hospital Universitario Marqués de Valdecilla ( Site 0810);Santander;Hospital Universitario Marques de Valdecilla;Santander;0.941;1
+Hospital Universitario Quiron Madrid ( Site 0823);Madrid;Hospital Universitario Quironsalud Madrid;Madrid;0.899;1
+Hospital Universitario Reina Sofia ( Site 0816);Córdoba;Hospital Universitario Reina Sofia;Cordoba;0.972;1
+Hospital Vall D Hebron ( Site 0814);Barcelona;Hospital Universitari Vall d'Hebron;Barcelona;0.791;1
+IPOR Instituto Peruano de Oncología & Radioterapia ( Site 0666);Lima;Instituto Peruano de Orientacion Psicologica;Lima;0.649;0
+Jiangsu Province Hospital ( Site 1426);Nanjing;Jiangsu Province Geriatric Hospital;Nanjing;0.835;1
+Jilin Province People's Hospital ( Site 1461);Changchun;Jilin Province People's Hospital;Changchun;0.981;1
+Kantonspital Aarau ( Site 0857);Aarau;Alte Kantonsschule Aarau;Aarau;0.679;0
+Karolinska Universitetssjukhuset Solna ( Site 0843);Stockholm;Karolinska Universitetssjukhuset;Stockholm;0.903;1
+Kyushu University Hospital ( Site 1515);Fukuoka;Kyushu Denryoku Kabushiki Kaisha;Fukuoka;0.577;0
+Maastricht UMC+ ( Site 0612);Maastricht;Maastricht Universitair Medisch Centrum+;Maastricht;0.658;1
+Martini Ziekenhuis ( Site 0621);Groningen;Martini Ziekenhuis;Groningen;0.968;1
+Meander Medisch Centrum ( Site 0604);Amersfoort;Stichting Meander Medisch Centrum;Amersfoort;0.801;1
+Meir Medical Center ( Site 0464);Kfar Saba;Meir Medical Center;Kfar Saba;0.967;1
+Nanjing Drum Tower Hospital The Affiliated Hospital of Nanjing University Medical School ( Site 1425);Nanjing;Nanjing University Medical School Affiliated Nanjing Drum Tower Hospital;Nanjing;0.801;1
+National Cancer Centre Singapore ( Site 0760);Singapore;National Gallery Singapore;Singapore;0.738;0
+Nederlands Kanker Instituut - Antoni van Leeuwenhoek - NKI-AVL ( Site 0602);Amsterdam;Antoni van Leeuwenhoek;Amsterdam;0.449;0
+Odense Universitetshospital ( Site 0294);Odense;Odense Universitetshospital;Odense;0.98;1
+Oncology Hematology West P.C. dba Nebraska Cancer Specialists ( Site 0026);Grand Island;Grand Island Dermatology PC;Grand Island;0.501;0
+Ordensklinikum Linz GmbH Elisabethinen-Urologie ( Site 0170);Linz;Ordenskrankenhauser Linz Labor GmbH;Linz;0.599;0
+Oslo universitetssykehus, Radiumhospitalet ( Site 0653);Oslo;Oslo universitetssykehus;Oslo;0.782;1
+Peking University First Hospital ( Site 1434);Beijing;Peking University First Hospital;Beijing;0.970;1
+Pratia MCM Krakow ( Site 0692);Krakow;Miasto Krakow;Krakow;0.628;0
+Pratia Onkologia Katowice ( Site 0693);Katowice;ASP Katowice;Katowice;0.578;0
+Rabin Medical Center ( Site 0461);Petah Tikva;Rabin Medical Center;Petah Tikva;0.968;1
+Renji Hospital Shanghai Jiao Tong University School of Medicine ( Site 1457);Shanghai;Shanghai Chest Hospital of Shanghai Jiao Tong University School of Medicine;Shanghai;0.828;1
+Research Center Borstel;Borstel;Forschungszentrum Borstel Leibniz Lungenzentrum;Borstel;0.514;0
+Samsung Medical Center ( Site 0792);Seoul;Seoul Samsung School;Seoul;0.507;0
+Sapporo Medical University Hospital ( Site 1501);Sapporo;Shin Sapporo Seiryo Hospital;Sapporo;0.646;0
+Severance Hospital Yonsei University Health System ( Site 0790);Seoul;Yonsei University Dental Hospital;Seoul;0.679;0
+Shandong Cancer Hospital ( Site 1421);Jinan;Shandong Provincial ENT Hospital;Jinan;0.754;0
+Shanghai Tongji Hospital ( Site 1412);Shanghai;Tongji University Affiliated Shanghai Pulmonary Hospital;Shanghai;0.647;0
+Shonan Kamakura General Hospital ( Site 1530);Kamakura;Shonan Kamakura Iryo Daigaku;Kamakura;0.699;0
+Spaarne Gasthuis - Hoofddorp ( Site 0608);Hoofddorp;Haarlemmermeer Lyceum;Hoofddorp;0.438;0
+St. Antonius Ziekenhuis, locatie Utrecht ( Site 0620);Utrecht;Stichting Kind En Ziekenhuis;Utrecht;0.554;0
+Stadtspital Triemli ( Site 0855);Zurich;Stadtspital Zurich Triemli;Zurich;0.842;1
+Tergooiziekenhuizen, locatie Hilversum ( Site 0619);Hilversum;Volksuniversiteit Hilversum;Hilversum;0.598;0
+The Catholic University of Korea St. Mary s Hospital ( Site 0795);Seocho-gu;The Catholic University of Korea Seoul St Mary's Hospital;Seocho-gu;0.922;1
+Toho University Sakura Medical Center ( Site 1503);Sakura;Toho Daigaku Iryo Center Sakura Byoin;Sakura;0.626;0
+Union Hospital Tongji Medical College Huazhong University of Science and Technology ( Site 1424);Wuhan;Liyuan Hospital of Tongji Medical College of Huazhong University of Science and Technology;Wuhan;0.866;0
+University Hospital Basel ( Site 0859);Basel;Universitatsspital Basel;Basel;0.813;1
+University Hospital Cologne, Neurosurgery;Cologne;Cologne Academy;Cologne;0.470;0
+VieCuri Medisch Centrum, locatie Venlo ( Site 0610);Venlo;VieCuri Medisch Centrum;Venlo;0.813;1
+West China Hospital of Sichuan University ( Site 1451);Chengdu;West China Hospital of Sichuan University;Chengdu;0.973;1
+Winship Cancer Institute, Emory University ( Site 0003);Atlanta;Emory University;Atlanta;0.607;0
+Yamaguchi University Hospital ( Site 1522);Ube;Yamaguchi Daigaku Igakubu Fuzoku Byoin;Ube;0.548;0
+Zhejiang Cancer Hospital ( Site 1447);Hangzhou;Zhejiang Cancer Hospital;Hangzhou;0.969;1
+Zhongda Hospital Southeast University ( Site 1427);Nanjing;Southeast University Zhongda Hospital;Nanjing;0.746;1
+Zhongshan Hospital Fudan University ( Site 1430);Shanghai;Zhongshan Hospital Fudan University;Shanghai;0.973;1
+The first affiliated Hospital of Xi an Jiaotong University ( Site 1408);Xi'an;The First Affiliated Hospital of Xi'an Jiaotong University;Xi'an;0.972;1
+the first affiliated hospital of wenzhou medical university;Wenzhou;The First Affiliated Hospital of Wenzhou Medical University;Wenzhou;0.975;1
+Taichung Veterans General Hospital ( Site 0873);Taichung;Taichung Veterans General Hospital;Taichung;0.972;1

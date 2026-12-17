@@ -1,0 +1,15 @@
+# before_pipeline data
+
+## Purpose
+
+This folder holds the intermediate artifacts of the **deduplication / clustering** stage, i.e. the data-quality baseline measured *before* the matching pipeline runs. The sibling notebooks clean raw clinical-trial registry facility names, cluster near-identical names (garbage filtering → Elasticsearch candidate search → pairwise duplicate decision → cluster merging), draw a statistically representative sample of the clusters for manual review, and compute the before-pipeline data-quality criteria (consistency, variability, completeness, conformity).
+
+## Files
+
+| File | Format | Description
+| --- | --- | --- |
+| `locations.json` | JSON (array) | **Input**. Raw facility list from the clinical trial registries. Each record: `id` (UUID), `name_raw` (unprocessed facility name, e.g. `"Krankenhaus Porz am Rhein"`, `"Local Institution - 0461"`), `city`, `country`. Read at the start of `01_cleaning_and_deduplication.ipynb` (garbage-filtering stage). Not written by any notebook in the repo — it is the extracted source data. |
+| `locations_clean.json` | JSON (object) | **Intermediate/output** of `01_cleaning_and_deduplication.ipynb` (garbage-filtering & exact-dedup stage; printed as "Saved to locations_clean.json (11302 facilities)"). Top level: `facility_count` (11302) and `facilities`, an array of `{facility, city, country}`. Placeholders (`Investigational Site`, `Local Institution`, site codes, region names, …) are removed and exact duplicates on `(name, city)` collapsed. Consumed by `src/candidate_generation/01_elasticsearch_data.ipynb` as `CATS_PATH` for the candidate-retrieval step. |
+| `duplicate_clusters_step2.json` | JSON (array of arrays) | **Intermediate** output of `01_cleaning_and_deduplication.ipynb` (step 2: Elasticsearch candidate search + pairwise duplicate decision & clustering). Each element is a cluster — a list of members with `name`, `city`, `fuzzy` (rapidfuzz similarity score) and `es` (Elasticsearch score). This is the clustering result before the final merge pass. |
+| `merged_clusters.json` | JSON (array of arrays) | **Output** of the final merge pass in `01_cleaning_and_deduplication.ipynb`: cluster representatives (shortest meaningful name per cluster) are compared with a strict fuzzy threshold (≥ 90) under a shared-city constraint to rejoin clusters that retrieval had split. Same record shape as `duplicate_clusters_step2.json` (`name`, `city`, `fuzzy`, `es` per member). Consumed by `02_sampling.ipynb`. |
+| `sampling_95_5.json` | JSON (array of arrays) | **Output** of the sampling step: a random sample of clusters (Cochran's formula, 95 % confidence, ±5 % margin, finite population correction, seed 42) for manual quality review. Same cluster shape as `merged_clusters.json`. Note: `02_sampling.ipynb` reads `data/merged_clusters.json` and writes the sample to `stichprobe_95_5.json` in the notebook's own directory; this file is the corresponding sample stored in the data folder under the name `sampling_95_5.json`. Consumed by `03_data_quality_analysis.ipynb`. |

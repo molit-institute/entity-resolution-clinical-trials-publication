@@ -1,0 +1,78 @@
+# ---------------------------------------------------------------
+# Setup:
+#   - Python 3.13.x (tested on 3.13 in the Jupyter container;
+#     3.12 works as well)
+#   - Virtual environment (venv)
+#
+# Create & activate:
+#   python3.13 -m venv .venv
+#   .venv\Scripts\activate          (Windows)
+#   source .venv/bin/activate       (macOS / Linux)
+#
+# Install:
+#   pip install --upgrade pip
+#   pip install -r requirements.txt
+#
+# Versions are pinned to the working Jupyter Lab environment
+# (GPU stack: torch 2.11.0+cu128, CUDA 12.8 build).
+# ---------------------------------------------------------------
+
+# IMPORTANT: pytorch index must be the PRIMARY index, otherwise
+# mslk gets installed as the PyPI placeholder (0.0.0).
+--index-url https://download.pytorch.org/whl/cu128
+--extra-index-url https://pypi.org/simple
+
+# ---- GPU stack (installed together from the pytorch index) ----
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+torchaudio==2.11.0+cu128
+torchao==0.17.0+cu128
+xformers==0.0.36
+mslk==1.1.1+cu128
+bitsandbytes==0.51.0
+
+# ---- Fine-tuning ----
+unsloth==2026.12.9
+unsloth_zoo==2026.12.7
+peft==0.18.1
+trl==0.22.2
+
+# ---- Data & numerics ----
+pandas==2.3.3
+numpy==2.5.4
+scipy==1.17.1
+
+# ---- ML / metrics ----
+scikit-learn==1.7.1
+
+# ---- String matching ----
+rapidfuzz==3.14.5
+
+# ---- NLP / embeddings ----
+transformers==4.57.6
+sentence-transformers==5.2.0
+datasets==4.3.0
+huggingface_hub==0.36.2
+accelerate==1.16.0
+sentencepiece==0.2.3
+
+# datasets 4.3.0 requires fsspec<=2025.9.0
+fsspec==2025.9.0
+
+# ---- Elasticsearch ----
+elasticsearch==9.5.1
+
+# ---- HTTP / APIs ----
+requests==2.34.2
+boto3==1.45.0
+botocore==1.45.0
+
+# ---- Plotting ----
+matplotlib==3.10.9
+
+# ---- Progress bars ----
+tqdm==4.67.3
+
+# ---- Jupyter ----
+jupyter==1.1.1
+ipykernel==6.30.1

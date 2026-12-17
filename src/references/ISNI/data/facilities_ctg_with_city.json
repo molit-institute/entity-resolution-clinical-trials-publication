@@ -1,0 +1,4565 @@
+{
+  "facility_count": 912,
+  "facilities": [
+    {
+      "facility": "Charité - Universitätsmedizin Berlin Institute of Health Department of Ophthalmology",
+      "city": "Berlin",
+      "country": "Germany"
+    },
+    {
+      "facility": "Augenzentrum am St. Franziskus-Hospital Münster",
+      "city": "Münster",
+      "country": "Germany"
+    },
+    {
+      "facility": "Hospital Universitario Cruces",
+      "city": "Bilbao",
+      "country": "Spain"
+    },
+    {
+      "facility": "Fundación Jiménez Díaz",
+      "city": "Madrid",
+      "country": "Spain"
+    },
+    {
+      "facility": "University of Bristol Bristol Medical School",
+      "city": "Bristol",
+      "country": "United Kingdom"
+    },
+    {
+      "facility": "Sheffield Teaching Hospitals NHS Foundation Trust and Sheffield Children NHS Foundation Trust",
+      "city": "Sheffield",
+      "country": "United Kingdom"
+    },
+    {
+      "facility": "University Hospital , Department of Internal Medicine II",
+      "city": "Tübingen",
+      "country": "Germany"
+    },
+    {
+      "facility": "Arizona Arthritis and Rheumatology Associates PLLC",
+      "city": "Avondale",
+      "country": "United States"
+    },
+    {
+      "facility": "Sun Valley Arthritis Center Ltd",
+      "city": "Peoria",
+      "country": "United States"
+    },
+    {
+      "facility": "Orrin Troum MD and Medical Associates",
+      "city": "Santa Monica",
+      "country": "United States"
+    },
+    {
+      "facility": "Center for Rheumatology Research",
+      "city": "West Hills",
+      "country": "United States"
+    },
+    {
+      "facility": "Millennium Clinical Trials",
+      "city": "Westlake Village",
+      "country": "United States"
+    },
+    {
+      "facility": "Rheumatology Associates of South Florida",
+      "city": "Boca Raton",
+      "country": "United States"
+    },
+    {
+      "facility": "UF Health Cancer Center",
+      "city": "Gainesville",
+      "country": "United States"
+    },
+    {
+      "facility": "Sarasota Arthritis Res Ctr",
+      "city": "Sarasota",
+      "country": "United States"
+    },
+    {
+      "facility": "West Broward Rheumatology Associates Inc",
+      "city": "Tamarac",
+      "country": "United States"
+    },
+    {
+      "facility": "Arthritis Center of North Georgia",
+      "city": "Gainesville",
+      "country": "United States"
+    },
+    {
+      "facility": "Klein and Associates",
+      "city": "Hagerstown",
+      "country": "United States"
+    },
+    {
+      "facility": "Massachusetts General Hospital",
+      "city": "Boston",
+      "country": "United States"
+    },
+    {
+      "facility": "Clinical Research Inst of MI",
+      "city": "Saint Clair Shores",
+      "country": "United States"
+    },
+    {
+      "facility": "Kansas City Physician Partners",
+      "city": "Kansas City",
+      "country": "United States"
+    },
+    {
+      "facility": "Dartmouth Hitchcock Medical Center",
+      "city": "Lebanon",
+      "country": "United States"
+    },
+    {
+      "facility": "Paramount Med Rsrch and Consult LLC",
+      "city": "Middleburg Heights",
+      "country": "United States"
+    },
+    {
+      "facility": "Prolato Clinical Research Center",
+      "city": "Houston",
+      "country": "United States"
+    },
+    {
+      "facility": "Accurate Clinical Research Inc",
+      "city": "San Antonio",
+      "country": "United States"
+    },
+    {
+      "facility": "Advanced Rheumatology of Houston",
+      "city": "Spring",
+      "country": "United States"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Quilmes",
+      "country": "Argentina"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Buenos Aires",
+      "country": "Argentina"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Parramatta",
+      "country": "Australia"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Southport",
+      "country": "Australia"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Heidelberg Heights",
+      "country": "Australia"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Leuven",
+      "country": "Belgium"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Liège",
+      "country": "Belgium"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Porto Alegre",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "São Paulo",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "São Paulo",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Québec",
+      "country": "Canada"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Viña del Mar",
+      "country": "Chile"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Santiago",
+      "country": "Chile"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Santiago",
+      "country": "Chile"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Santiago",
+      "country": "Chile"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Barranquilla",
+      "country": "Colombia"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Barranquilla",
+      "country": "Colombia"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Bogota",
+      "country": "Colombia"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Cali",
+      "country": "Colombia"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Prague",
+      "country": "Czechia"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Brno",
+      "country": "Czechia"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Hlučín",
+      "country": "Czechia"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Prague",
+      "country": "Czechia"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Prague",
+      "country": "Czechia"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Uherské Hradiště",
+      "country": "Czechia"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Zlín",
+      "country": "Czechia"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Esbjerg",
+      "country": "Denmark"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Gandrup",
+      "country": "Denmark"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Vejle",
+      "country": "Denmark"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Limoges",
+      "country": "France"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Toulon",
+      "country": "France"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Brest",
+      "country": "France"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Cholet",
+      "country": "France"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Colmar",
+      "country": "France"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Dijon",
+      "country": "France"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Le Mans",
+      "country": "France"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Montpellier",
+      "country": "France"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Nantes",
+      "country": "France"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Reims",
+      "country": "France"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Strasbourg",
+      "country": "France"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Toulouse",
+      "country": "France"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Freiburg im Breisgau",
+      "country": "Germany"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Würzburg",
+      "country": "Germany"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Dresden",
+      "country": "Germany"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Berlin",
+      "country": "Germany"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Berlin",
+      "country": "Germany"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Herne",
+      "country": "Germany"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Ratingen",
+      "country": "Germany"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Rendsburg",
+      "country": "Germany"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Budapest",
+      "country": "Hungary"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Szeged",
+      "country": "Hungary"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Veszprém",
+      "country": "Hungary"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Ramat Gan",
+      "country": "Israel"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Bolzano",
+      "country": "Italy"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Milan",
+      "country": "Italy"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Milan",
+      "country": "Italy"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Perugia",
+      "country": "Italy"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Pavia",
+      "country": "Italy"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Reggio Emilia",
+      "country": "Italy"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Fukuoka",
+      "country": "Japan"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Asahikawa",
+      "country": "Japan"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Kita-gun",
+      "country": "Japan"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Sagamihara",
+      "country": "Japan"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Yokohama",
+      "country": "Japan"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Nagano",
+      "country": "Japan"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Kawachi-Nagano",
+      "country": "Japan"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Bunkyo Ku",
+      "country": "Japan"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Fuchū",
+      "country": "Japan"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Ōme",
+      "country": "Japan"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Shimonoseki",
+      "country": "Japan"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Chūō",
+      "country": "Japan"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Okayama",
+      "country": "Japan"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Osaka",
+      "country": "Japan"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Beirut",
+      "country": "Lebanon"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Guadalajara",
+      "country": "Mexico"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Almelo",
+      "country": "Netherlands"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Rotterdam",
+      "country": "Netherlands"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Groningen",
+      "country": "Netherlands"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Bytom",
+      "country": "Poland"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Lublin",
+      "country": "Poland"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Warsaw",
+      "country": "Poland"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Warsaw",
+      "country": "Poland"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Cape Town",
+      "country": "South Africa"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Cape Town",
+      "country": "South Africa"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Sabadell",
+      "country": "Spain"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Bilbao",
+      "country": "Spain"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "A Coruña",
+      "country": "Spain"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Barcelona",
+      "country": "Spain"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Madrid",
+      "country": "Spain"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Seville",
+      "country": "Spain"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Valencia",
+      "country": "Spain"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Basel",
+      "country": "Switzerland"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Sankt Gallen",
+      "country": "Switzerland"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Barnet",
+      "country": "United Kingdom"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Hull",
+      "country": "United Kingdom"
+    },
+    {
+      "facility": "Novartis Investigative Site",
+      "city": "Wolverhampton",
+      "country": "United Kingdom"
+    },
+    {
+      "facility": "University of Colorado Denver",
+      "city": "Aurora",
+      "country": "United States"
+    },
+    {
+      "facility": "University of Miami - Sylvester Comprehensive Cancer Center",
+      "city": "Miami",
+      "country": "United States"
+    },
+    {
+      "facility": "Memorial Sloan Kettering Cancer Center",
+      "city": "New York",
+      "country": "United States"
+    },
+    {
+      "facility": "University Of Texas MD Anderson Cancer Center",
+      "city": "Houston",
+      "country": "United States"
+    },
+    {
+      "facility": "Universitair Ziekenhuis Leuven (UZ Leuven) - Campus Gasthuisberg",
+      "city": "Leuven",
+      "country": "Belgium"
+    },
+    {
+      "facility": "Centre Léon Bérard",
+      "city": "Lyon",
+      "country": "France"
+    },
+    {
+      "facility": "Universitätsklinikum Essen West German Tumor Center",
+      "city": "Essen",
+      "country": "Germany"
+    },
+    {
+      "facility": "Royal Marsden",
+      "city": "London",
+      "country": "United Kingdom"
+    },
+    {
+      "facility": "University Hospital Heidelberg, Department of Neurooncology",
+      "city": "Heidelberg",
+      "country": "Germany"
+    },
+    {
+      "facility": "Charité, University Medicine Berlin, Neurosurgery",
+      "city": "Berlin",
+      "country": "Germany"
+    },
+    {
+      "facility": "Knappschaftskrankenhaus Bochum GmbH, Neurology Clinic",
+      "city": "Bochum",
+      "country": "Germany"
+    },
+    {
+      "facility": "University Hospital Bonn, Neurology Clinic",
+      "city": "Bonn",
+      "country": "Germany"
+    },
+    {
+      "facility": "Chemnitz Hospital, Neurosurgery",
+      "city": "Chemnitz",
+      "country": "Germany"
+    },
+    {
+      "facility": "University Hospital Cologne, Neurosurgery",
+      "city": "Cologne",
+      "country": "Germany"
+    },
+    {
+      "facility": "University Hospital Duesseldorf, Neurooncology",
+      "city": "Düsseldorf",
+      "country": "Germany"
+    },
+    {
+      "facility": "University Hospital Frankfurt, Neurooncology",
+      "city": "Frankfurt",
+      "country": "Germany"
+    },
+    {
+      "facility": "University Hospital Göttingen, Neurosurgery",
+      "city": "Göttingen",
+      "country": "Germany"
+    },
+    {
+      "facility": "University Hospital Saarland, Neurosurgery",
+      "city": "Homburg",
+      "country": "Germany"
+    },
+    {
+      "facility": "University Hospital of Jena, Neurosurgery",
+      "city": "Jena",
+      "country": "Germany"
+    },
+    {
+      "facility": "University Hospital Leipzig, Radiation Therapy",
+      "city": "Leipzig",
+      "country": "Germany"
+    },
+    {
+      "facility": "University Hospital Mannheim, Neurology Clinic",
+      "city": "Mannheim",
+      "country": "Germany"
+    },
+    {
+      "facility": "University Clinic Muehlenkreis, Minden",
+      "city": "Minden",
+      "country": "Germany"
+    },
+    {
+      "facility": "University Hospital rechts der Isar, Radiation Oncology",
+      "city": "Munich",
+      "country": "Germany"
+    },
+    {
+      "facility": "University Hospital Regensburg, Neurology Clinic",
+      "city": "Regensburg",
+      "country": "Germany"
+    },
+    {
+      "facility": "Helios Hospital Schwerin, Neurosurgery",
+      "city": "Schwerin",
+      "country": "Germany"
+    },
+    {
+      "facility": "University Hospital Tuebingen, Neurooncology",
+      "city": "Tübingen",
+      "country": "Germany"
+    },
+    {
+      "facility": "University Hospital Wuerzburg, Neurosurgery",
+      "city": "Würzburg",
+      "country": "Germany"
+    },
+    {
+      "facility": "Mayo Clinic in Arizona - Phoenix ( Site 0044)",
+      "city": "Phoenix",
+      "country": "United States"
+    },
+    {
+      "facility": "City of Hope Comprehensive Cancer Center ( Site 0049)",
+      "city": "Duarte",
+      "country": "United States"
+    },
+    {
+      "facility": "City of Hope Lennar Foundation Cancer Center ( Site 0059)",
+      "city": "Irvine",
+      "country": "United States"
+    },
+    {
+      "facility": "Moores Cancer Center ( Site 0010)",
+      "city": "La Jolla",
+      "country": "United States"
+    },
+    {
+      "facility": "Cedars-Sinai Medical Center ( Site 0068)",
+      "city": "Los Angeles",
+      "country": "United States"
+    },
+    {
+      "facility": "UCLA Hematology/Oncology - Santa Monica ( Site 0002)",
+      "city": "Los Angeles",
+      "country": "United States"
+    },
+    {
+      "facility": "University of California, Irvine (UCI) Health - UC Irvine Medical Center ( Site 0006)",
+      "city": "Orange",
+      "country": "United States"
+    },
+    {
+      "facility": "Yale-New Haven Hospital-Yale Cancer Center ( Site 0050)",
+      "city": "New Haven",
+      "country": "United States"
+    },
+    {
+      "facility": "Washington DC Veterans Affairs Medical Center ( Site 0056)",
+      "city": "Washington D.C.",
+      "country": "United States"
+    },
+    {
+      "facility": "Mayo Clinic in Florida-Mayo Clinic Comprehensive Cancer Center ( Site 0077)",
+      "city": "Jacksonville",
+      "country": "United States"
+    },
+    {
+      "facility": "Emory University School of Medicine- Grady Campus ( Site 0103)",
+      "city": "Atlanta",
+      "country": "United States"
+    },
+    {
+      "facility": "Winship Cancer Institute, Emory University ( Site 0003)",
+      "city": "Atlanta",
+      "country": "United States"
+    },
+    {
+      "facility": "University of Illinois at Chicago-University of Illinois Cancer Center ( Site 0063)",
+      "city": "Chicago",
+      "country": "United States"
+    },
+    {
+      "facility": "University of Kentucky Chandler Medical Center ( Site 0048)",
+      "city": "Lexington",
+      "country": "United States"
+    },
+    {
+      "facility": "Greenebaum Comprehensive Cancer Center ( Site 0021)",
+      "city": "Baltimore",
+      "country": "United States"
+    },
+    {
+      "facility": "Beth Israel Deaconess Medical Center ( Site 0043)",
+      "city": "Boston",
+      "country": "United States"
+    },
+    {
+      "facility": "Dana Farber Cancer Institute ( Site 0012)",
+      "city": "Boston",
+      "country": "United States"
+    },
+    {
+      "facility": "University of Michigan ( Site 0005)",
+      "city": "Ann Arbor",
+      "country": "United States"
+    },
+    {
+      "facility": "Henry Ford Hospital ( Site 0035)",
+      "city": "Detroit",
+      "country": "United States"
+    },
+    {
+      "facility": "Cancer and Hematology Centers of Western Michigan ( Site 0015)",
+      "city": "Grand Rapids",
+      "country": "United States"
+    },
+    {
+      "facility": "Mayo Clinic in Rochester, Minnesota-Mayo Clinic Comprehensive Cancer Center ( Site 0078)",
+      "city": "Rochester",
+      "country": "United States"
+    },
+    {
+      "facility": "HealthPartners Cancer Research Center-HealthPartners Frauenshuh Cancer Center ( Site 0032)",
+      "city": "Saint Louis Park",
+      "country": "United States"
+    },
+    {
+      "facility": "HealthPartners Cancer Center at Regions Hospital ( Site 0052)",
+      "city": "Saint Paul",
+      "country": "United States"
+    },
+    {
+      "facility": "St. Vincent Frontier Cancer Center-Research ( Site 0037)",
+      "city": "Billings",
+      "country": "United States"
+    },
+    {
+      "facility": "Oncology Hematology West, PC dba Nebraska Cancer Specialists - Grand Island ( Site 0076)",
+      "city": "Grand Island",
+      "country": "United States"
+    },
+    {
+      "facility": "Oncology Hematology West P.C. dba Nebraska Cancer Specialists ( Site 0026)",
+      "city": "Omaha",
+      "country": "United States"
+    },
+    {
+      "facility": "John Theurer Cancer Center at Hackensack University Medical Center ( Site 0016)",
+      "city": "Hackensack",
+      "country": "United States"
+    },
+    {
+      "facility": "Icahn School of Medicine at Mount Sinai ( Site 0009)",
+      "city": "New York",
+      "country": "United States"
+    },
+    {
+      "facility": "Great Lakes Cancer Care ( Site 0047)",
+      "city": "Williamsville",
+      "country": "United States"
+    },
+    {
+      "facility": "Perelman Center for Advanced Medicine ( Site 0067)",
+      "city": "Philadelphia",
+      "country": "United States"
+    },
+    {
+      "facility": "Abramson Cancer Center - Penn Medicine ( Site 0079)",
+      "city": "Philadelphia",
+      "country": "United States"
+    },
+    {
+      "facility": "Memphis VA Medical Center ( Site 0072)",
+      "city": "Memphis",
+      "country": "United States"
+    },
+    {
+      "facility": "SCRI Oncology Partners ( Site 0074)",
+      "city": "Nashville",
+      "country": "United States"
+    },
+    {
+      "facility": "UT Southwestern Medical Center ( Site 0039)",
+      "city": "Dallas",
+      "country": "United States"
+    },
+    {
+      "facility": "University of Texas-MD Anderson Cancer Center ( Site 0055)",
+      "city": "Houston",
+      "country": "United States"
+    },
+    {
+      "facility": "Blue Ridge Cancer Care ( Site 0024)",
+      "city": "Roanoke",
+      "country": "United States"
+    },
+    {
+      "facility": "VA Puget Sound Health Care System ( Site 0054)",
+      "city": "Seattle",
+      "country": "United States"
+    },
+    {
+      "facility": "Fred Hutchinson Cancer Center ( Site 0060)",
+      "city": "Seattle",
+      "country": "United States"
+    },
+    {
+      "facility": "Centro de Oncologia e Investigacion Buenos Aires COIBA ( Site 0136)",
+      "city": "Berazategui",
+      "country": "Argentina"
+    },
+    {
+      "facility": "Instituto de Investigaciones Clinicas Mar del Plata ( Site 0129)",
+      "city": "Mar del Plata",
+      "country": "Argentina"
+    },
+    {
+      "facility": "Instituto Alexander Fleming ( Site 0125)",
+      "city": "Mar del Plata",
+      "country": "Argentina"
+    },
+    {
+      "facility": "Sanatorio Parque ( Site 0126)",
+      "city": "Rosario",
+      "country": "Argentina"
+    },
+    {
+      "facility": "Centro Medico Dra De Salvo ( Site 0132)",
+      "city": "CABA",
+      "country": "Argentina"
+    },
+    {
+      "facility": "Fundación CORI para la Investigación y Prevención del Cáncer ( Site 0131)",
+      "city": "La Rioja",
+      "country": "Argentina"
+    },
+    {
+      "facility": "Centro Oncologico de Integracion Regional. COIR ( Site 0130)",
+      "city": "Mendoza",
+      "country": "Argentina"
+    },
+    {
+      "facility": "Centro de Diagnostico Investigación y Tratamiento Oncológico (CeDIT) ( Site 0135)",
+      "city": "Salta",
+      "country": "Argentina"
+    },
+    {
+      "facility": "Instituto San Marcos ( Site 0137)",
+      "city": "San Juan",
+      "country": "Argentina"
+    },
+    {
+      "facility": "Blacktown Hospital ( Site 0154)",
+      "city": "Blacktown",
+      "country": "Australia"
+    },
+    {
+      "facility": "Macquarie University-MQ Health Clinical Trials Unit ( Site 0151)",
+      "city": "Macquarie University",
+      "country": "Australia"
+    },
+    {
+      "facility": "Gallipoli Medical Research Ltd ( Site 0153)",
+      "city": "Greenslopes",
+      "country": "Australia"
+    },
+    {
+      "facility": "Peter MacCallum Cancer Centre ( Site 0152)",
+      "city": "Melbourne",
+      "country": "Australia"
+    },
+    {
+      "facility": "Ordensklinikum Linz GmbH Elisabethinen-Urologie ( Site 0170)",
+      "city": "Linz",
+      "country": "Austria"
+    },
+    {
+      "facility": "Klinikum Wels-Grieskirchen GmbH ( Site 0171)",
+      "city": "Wels",
+      "country": "Austria"
+    },
+    {
+      "facility": "Uniklinikum Salzburg Universitaetsklinik für Innere Medizin III ( Site 0172)",
+      "city": "Salzburg",
+      "country": "Austria"
+    },
+    {
+      "facility": "Hospital Mario Penna ( Site 0179)",
+      "city": "Belo Horizonte",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Hospital Universitário Evangélico Mackenzie ( Site 0181)",
+      "city": "Curitiba",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Irmandade da Santa Casa de Misericórdia de Porto Alegre ( Site 0184)",
+      "city": "Porto Alegre",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Hospital de Base de São José do Rio Preto ( Site 0176)",
+      "city": "São José do Rio Preto",
+      "country": "Brazil"
+    },
+    {
+      "facility": "IPITEC ( Site 0189)",
+      "city": "São Paulo",
+      "country": "Brazil"
+    },
+    {
+      "facility": "IBCC - Núcleo de Pesquisa e Ensino ( Site 0183)",
+      "city": "São Paulo",
+      "country": "Brazil"
+    },
+    {
+      "facility": "FALP ( Site 0201)",
+      "city": "Santiago",
+      "country": "Chile"
+    },
+    {
+      "facility": "Bradfordhill ( Site 0200)",
+      "city": "Santiago",
+      "country": "Chile"
+    },
+    {
+      "facility": "Peking University First Hospital ( Site 1434)",
+      "city": "Beijing",
+      "country": "China"
+    },
+    {
+      "facility": "Shanghai General Hospital ( Site 1449)",
+      "city": "Beijing",
+      "country": "China"
+    },
+    {
+      "facility": "The First Affiliated Hospital of Chonqing Medical University ( Site 1406)",
+      "city": "Chongqing",
+      "country": "China"
+    },
+    {
+      "facility": "Chongqing University Three Gorges Hospital ( Site 1405)",
+      "city": "Chongqing",
+      "country": "China"
+    },
+    {
+      "facility": "The First Affiliated Hospital Of Fujian Medical University ( Site 1452)",
+      "city": "Fuzhou",
+      "country": "China"
+    },
+    {
+      "facility": "Guangzhou First People's Hospital ( Site 1410)",
+      "city": "Guangzhou",
+      "country": "China"
+    },
+    {
+      "facility": "Sun Yat-Sen University Cancer Center ( Site 1467)",
+      "city": "Guangzhou",
+      "country": "China"
+    },
+    {
+      "facility": "Sun Yat-sen Memorial Hospital, Sun Yat-sen University ( Site 1402)",
+      "city": "Guangzhou",
+      "country": "China"
+    },
+    {
+      "facility": "Sun Yat-sen University Cancer Center ( Site 1409)",
+      "city": "Guangzhou",
+      "country": "China"
+    },
+    {
+      "facility": "The Fifth Affiliated Hospital of Sun Yat-Sen University ( Site 1459)",
+      "city": "Zhuhai",
+      "country": "China"
+    },
+    {
+      "facility": "Guangxi Medical University Cancer Hospital ( Site 1414)",
+      "city": "Nanning",
+      "country": "China"
+    },
+    {
+      "facility": "Henan Cancer Hospital ( Site 1472)",
+      "city": "Zhengzhou",
+      "country": "China"
+    },
+    {
+      "facility": "Union Hospital Tongji Medical College Huazhong University of Science and Technology ( Site 1424)",
+      "city": "Wuhan",
+      "country": "China"
+    },
+    {
+      "facility": "Hunan Cancer Hospital ( Site 1411)",
+      "city": "Changsha",
+      "country": "China"
+    },
+    {
+      "facility": "Nanjing Drum Tower Hospital The Affiliated Hospital of Nanjing University Medical School ( Site 1425)",
+      "city": "Nanjing",
+      "country": "China"
+    },
+    {
+      "facility": "Jiangsu Province Hospital ( Site 1426)",
+      "city": "Nanjing",
+      "country": "China"
+    },
+    {
+      "facility": "Zhongda Hospital Southeast University ( Site 1427)",
+      "city": "Nanjing",
+      "country": "China"
+    },
+    {
+      "facility": "The Affiliated Hospital of Xuzhou Medical University ( Site 1438)",
+      "city": "Xuzhou",
+      "country": "China"
+    },
+    {
+      "facility": "Jilin Province People's Hospital ( Site 1461)",
+      "city": "Changchun",
+      "country": "China"
+    },
+    {
+      "facility": "The first affiliated Hospital of Xi an Jiaotong University ( Site 1408)",
+      "city": "Xi'an",
+      "country": "China"
+    },
+    {
+      "facility": "Shandong Cancer Hospital ( Site 1421)",
+      "city": "Jinan",
+      "country": "China"
+    },
+    {
+      "facility": "Shanghai Tenth People's Hospital ( Site 1441)",
+      "city": "Shanghai",
+      "country": "China"
+    },
+    {
+      "facility": "Fudan University Shanghai Cancer Center ( Site 1400)",
+      "city": "Shanghai",
+      "country": "China"
+    },
+    {
+      "facility": "Zhongshan Hospital Fudan University ( Site 1430)",
+      "city": "Shanghai",
+      "country": "China"
+    },
+    {
+      "facility": "Shanghai Tongji Hospital ( Site 1412)",
+      "city": "Shanghai",
+      "country": "China"
+    },
+    {
+      "facility": "Renji Hospital Shanghai Jiao Tong University School of Medicine ( Site 1457)",
+      "city": "Shanghai",
+      "country": "China"
+    },
+    {
+      "facility": "First Affiliated Hospital Of Shanxi Medical University ( Site 1460)",
+      "city": "Taiyuan",
+      "country": "China"
+    },
+    {
+      "facility": "West China Hospital of Sichuan University ( Site 1451)",
+      "city": "Chengdu",
+      "country": "China"
+    },
+    {
+      "facility": "West China Hospital, Sichuan University ( Site 1468)",
+      "city": "Chengdu",
+      "country": "China"
+    },
+    {
+      "facility": "The Affiliated Cancer Hospital of Xinjiang Medical University ( Site 1469)",
+      "city": "Ürümqi",
+      "country": "China"
+    },
+    {
+      "facility": "Zhejiang Cancer Hospital ( Site 1447)",
+      "city": "Hangzhou",
+      "country": "China"
+    },
+    {
+      "facility": "The First Hospital of Jiaxing ( Site 1416)",
+      "city": "Jiaxing",
+      "country": "China"
+    },
+    {
+      "facility": "The First Affiliated Hospital of Ningbo University ( Site 1419)",
+      "city": "Ningbo",
+      "country": "China"
+    },
+    {
+      "facility": "The First Affiliated Hospital of Wenzhou Medical University ( Site 1437)",
+      "city": "Wenzhou",
+      "country": "China"
+    },
+    {
+      "facility": "Instituto de Cancerología S.A.S ( Site 0234)",
+      "city": "Medellín",
+      "country": "Colombia"
+    },
+    {
+      "facility": "Centro Cancerológico del Caribe (CECAC) ( Site 0227)",
+      "city": "Barranquilla",
+      "country": "Colombia"
+    },
+    {
+      "facility": "Instituto Nacional De Cancerologia ( Site 0237)",
+      "city": "Bogotá",
+      "country": "Colombia"
+    },
+    {
+      "facility": "Clinica Colsanitas S.A, Sede Clínica Universitaria Colombia ( Site 0229)",
+      "city": "Bogotá",
+      "country": "Colombia"
+    },
+    {
+      "facility": "Sociedad de Oncología Y Hematología del Cesar S.A.S. ( Site 0228)",
+      "city": "Valledupar",
+      "country": "Colombia"
+    },
+    {
+      "facility": "FUNDACION CTIC CENTRO DE TRATAMIENTO E INVESTIGACION SOBRE CANCER LUIS CARLOS SARMIENTO ANGULO ( Site 0230)",
+      "city": "Bogota",
+      "country": "Colombia"
+    },
+    {
+      "facility": "Oncologos Del Occidente ( Site 0231)",
+      "city": "Pereira",
+      "country": "Colombia"
+    },
+    {
+      "facility": "Fakultni nemocnice u sv. Anny v Brne ( Site 0264)",
+      "city": "Brno",
+      "country": "Czechia"
+    },
+    {
+      "facility": "Masarykuv onkologicky ustav ( Site 0260)",
+      "city": "Brno",
+      "country": "Czechia"
+    },
+    {
+      "facility": "Fakultni Nemocnice v Motole ( Site 0261)",
+      "city": "Prague",
+      "country": "Czechia"
+    },
+    {
+      "facility": "Fakultni nemocnice Olomouc ( Site 0262)",
+      "city": "Olomouc",
+      "country": "Czechia"
+    },
+    {
+      "facility": "Herlev and Gentofte Hospital ( Site 0290)",
+      "city": "Herlev",
+      "country": "Denmark"
+    },
+    {
+      "facility": "Aalborg Universitetshospital, Syd ( Site 0293)",
+      "city": "Aalborg",
+      "country": "Denmark"
+    },
+    {
+      "facility": "Odense Universitetshospital ( Site 0294)",
+      "city": "Odense",
+      "country": "Denmark"
+    },
+    {
+      "facility": "Vejle Sygehus ( Site 0291)",
+      "city": "Vejle",
+      "country": "Denmark"
+    },
+    {
+      "facility": "Hôpital Foch ( Site 0309)",
+      "city": "Suresnes",
+      "country": "France"
+    },
+    {
+      "facility": "Hôpital Privé Clairval ( Site 0303)",
+      "city": "Marseille",
+      "country": "France"
+    },
+    {
+      "facility": "Centre François Baclesse ( Site 0311)",
+      "city": "Caen",
+      "country": "France"
+    },
+    {
+      "facility": "CHU Besançon ( Site 0305)",
+      "city": "Besançon",
+      "country": "France"
+    },
+    {
+      "facility": "Centre Hospitalier Universitaire de Nîmes - Institut de Canc-Medical Oncology ( Site 0313)",
+      "city": "Nîmes",
+      "country": "France"
+    },
+    {
+      "facility": "Clinique Francois Chenieux ( Site 0312)",
+      "city": "Limoges",
+      "country": "France"
+    },
+    {
+      "facility": "Institut de Cancérologie de Lorraine Alexis Vautrin ( Site 0307)",
+      "city": "Vandœuvre-lès-Nancy",
+      "country": "France"
+    },
+    {
+      "facility": "CHU de Rouen ( Site 0301)",
+      "city": "Rouen",
+      "country": "France"
+    },
+    {
+      "facility": "Hôpital Saint-Louis ( Site 0310)",
+      "city": "Paris",
+      "country": "France"
+    },
+    {
+      "facility": "Studienpraxis Urologie ( Site 0358)",
+      "city": "Nürtingen",
+      "country": "Germany"
+    },
+    {
+      "facility": "Klinikum Stuttgart - Katharinenhospital ( Site 0355)",
+      "city": "Stuttgart",
+      "country": "Germany"
+    },
+    {
+      "facility": "klinikum rechts der isar der technischen universität münchen ( Site 0350)",
+      "city": "Munich",
+      "country": "Germany"
+    },
+    {
+      "facility": "Klinikum Nuernberg Nord ( Site 0353)",
+      "city": "Nuremberg",
+      "country": "Germany"
+    },
+    {
+      "facility": "Urologicum Duisburg ( Site 0361)",
+      "city": "Duisburg",
+      "country": "Germany"
+    },
+    {
+      "facility": "Universitaetsklinikum Schleswig Holstein ( Site 0360)",
+      "city": "Lübeck",
+      "country": "Germany"
+    },
+    {
+      "facility": "Charité Universitaetsmedizin Berlin - Campus Mitte ( Site 0352)",
+      "city": "Berlin",
+      "country": "Germany"
+    },
+    {
+      "facility": "Universitaetsklinik Hamburg-Eppendorf ( Site 0351)",
+      "city": "Hamburg",
+      "country": "Germany"
+    },
+    {
+      "facility": "Henry Dunant Hospital ( Site 0385)",
+      "city": "Athens",
+      "country": "Greece"
+    },
+    {
+      "facility": "Metropolitan General Hospital ( Site 0382)",
+      "city": "Athens",
+      "country": "Greece"
+    },
+    {
+      "facility": "University General Hospital Attikon ( Site 0381)",
+      "city": "Chaidari Athens",
+      "country": "Greece"
+    },
+    {
+      "facility": "General Oncology Hospital of Kifisia \"Agioi Anargyroi\" ( Site 0384)",
+      "city": "Kifissia",
+      "country": "Greece"
+    },
+    {
+      "facility": "Athens Medical Center ( Site 0383)",
+      "city": "Marousi",
+      "country": "Greece"
+    },
+    {
+      "facility": "MEDI-K ( Site 0401)",
+      "city": "Guatemala City",
+      "country": "Guatemala"
+    },
+    {
+      "facility": "Med Clinic ( Site 0403)",
+      "city": "Guatemala City",
+      "country": "Guatemala"
+    },
+    {
+      "facility": "Onco Go ( Site 0402)",
+      "city": "Guatemala City",
+      "country": "Guatemala"
+    },
+    {
+      "facility": "Queen Mary Hospital ( Site 0415)",
+      "city": "Hong Kong",
+      "country": "Hong Kong"
+    },
+    {
+      "facility": "Tuen Mun Hospital ( Site 0416)",
+      "city": "New Territories",
+      "country": "Hong Kong"
+    },
+    {
+      "facility": "Cork University Hospital ( Site 0442)",
+      "city": "Cork",
+      "country": "Ireland"
+    },
+    {
+      "facility": "Tallaght University Hospital ( Site 0440)",
+      "city": "Dublin",
+      "country": "Ireland"
+    },
+    {
+      "facility": "Rambam Health Care Campus ( Site 0462)",
+      "city": "Haifa",
+      "country": "Israel"
+    },
+    {
+      "facility": "Meir Medical Center ( Site 0464)",
+      "city": "Kfar Saba",
+      "country": "Israel"
+    },
+    {
+      "facility": "Rabin Medical Center ( Site 0461)",
+      "city": "Petah Tikva",
+      "country": "Israel"
+    },
+    {
+      "facility": "Sheba Medical Center ( Site 0460)",
+      "city": "Ramat Gan",
+      "country": "Israel"
+    },
+    {
+      "facility": "Sourasky Medical Center ( Site 0463)",
+      "city": "Tel Aviv",
+      "country": "Israel"
+    },
+    {
+      "facility": "Yitzhak Shamir Medical Center. ( Site 0466)",
+      "city": "Ẕerifin",
+      "country": "Israel"
+    },
+    {
+      "facility": "Fondazione IRCCS Istituto Nazionale dei Tumori ( Site 0500)",
+      "city": "Milan",
+      "country": "Italy"
+    },
+    {
+      "facility": "Istituto Clinico Humanitas ( Site 0504)",
+      "city": "Rozzano",
+      "country": "Italy"
+    },
+    {
+      "facility": "Istituto Nazionale Tumori Regina Elena ( Site 0507)",
+      "city": "Rome",
+      "country": "Italy"
+    },
+    {
+      "facility": "Azienda USL 8 di Arezzo ( Site 0503)",
+      "city": "Arezzo",
+      "country": "Italy"
+    },
+    {
+      "facility": "Humanitas Gavazzeni ( Site 0508)",
+      "city": "Bergamo",
+      "country": "Italy"
+    },
+    {
+      "facility": "Azienda Ospedaliero Universitaria Policlinico Riuniti di Foggia ( Site 0510)",
+      "city": "Foggia",
+      "country": "Italy"
+    },
+    {
+      "facility": "Azienda Ospedaliera Santa Maria Terni ( Site 0509)",
+      "city": "Terni",
+      "country": "Italy"
+    },
+    {
+      "facility": "Centro Ricerche Cliniche di Verona ( Site 0506)",
+      "city": "Verona",
+      "country": "Italy"
+    },
+    {
+      "facility": "Nagoya University Hospital ( Site 1508)",
+      "city": "Nagoya",
+      "country": "Japan"
+    },
+    {
+      "facility": "Toho University Sakura Medical Center ( Site 1503)",
+      "city": "Sakura",
+      "country": "Japan"
+    },
+    {
+      "facility": "Ehime University Hospital ( Site 1514)",
+      "city": "Tōon",
+      "country": "Japan"
+    },
+    {
+      "facility": "Hospital of the University of Occupational and Environmental Health, Japan ( Site 1510)",
+      "city": "Kitakyushu",
+      "country": "Japan"
+    },
+    {
+      "facility": "Kurume University Hospital ( Site 1516)",
+      "city": "Kurume",
+      "country": "Japan"
+    },
+    {
+      "facility": "Sapporo Medical University Hospital ( Site 1501)",
+      "city": "Sapporo",
+      "country": "Japan"
+    },
+    {
+      "facility": "Hokkaido University Hospital ( Site 1500)",
+      "city": "Sapporo",
+      "country": "Japan"
+    },
+    {
+      "facility": "Kobe University Hospital ( Site 1511)",
+      "city": "Kobe",
+      "country": "Japan"
+    },
+    {
+      "facility": "Kanazawa Medical University Hospital ( Site 1507)",
+      "city": "Kahoku-gun",
+      "country": "Japan"
+    },
+    {
+      "facility": "Shonan Kamakura General Hospital ( Site 1530)",
+      "city": "Kamakura",
+      "country": "Japan"
+    },
+    {
+      "facility": "Oita University Hospital ( Site 1521)",
+      "city": "Yufu",
+      "country": "Japan"
+    },
+    {
+      "facility": "University of the Ryukyus Hospital ( Site 1519)",
+      "city": "Ginowan",
+      "country": "Japan"
+    },
+    {
+      "facility": "Bell Land General Hospital ( Site 1509)",
+      "city": "Sakai",
+      "country": "Japan"
+    },
+    {
+      "facility": "Dokkyo Medical University Saitama Medical Center ( Site 1502)",
+      "city": "Koshigaya",
+      "country": "Japan"
+    },
+    {
+      "facility": "Hamamatsu University Hospital ( Site 1520)",
+      "city": "Hamamatsu",
+      "country": "Japan"
+    },
+    {
+      "facility": "The Jikei University Hospital ( Site 1504)",
+      "city": "Minato",
+      "country": "Japan"
+    },
+    {
+      "facility": "Tokyo Women's Medical University ( Site 1505)",
+      "city": "Shinjuku",
+      "country": "Japan"
+    },
+    {
+      "facility": "Yamaguchi University Hospital ( Site 1522)",
+      "city": "Ube",
+      "country": "Japan"
+    },
+    {
+      "facility": "University of Yamanashi Hospital ( Site 1506)",
+      "city": "Chūō",
+      "country": "Japan"
+    },
+    {
+      "facility": "Harasanshin Hospital ( Site 1517)",
+      "city": "Fukuoka",
+      "country": "Japan"
+    },
+    {
+      "facility": "Kyushu University Hospital ( Site 1515)",
+      "city": "Fukuoka",
+      "country": "Japan"
+    },
+    {
+      "facility": "Gifu University Hospital ( Site 1527)",
+      "city": "Gifu",
+      "country": "Japan"
+    },
+    {
+      "facility": "Hiroshima University Hospital ( Site 1512)",
+      "city": "Hiroshima",
+      "country": "Japan"
+    },
+    {
+      "facility": "Kagoshima University Hospital ( Site 1518)",
+      "city": "Kagoshima",
+      "country": "Japan"
+    },
+    {
+      "facility": "Kagoshima City Hospital ( Site 1528)",
+      "city": "Kagoshima",
+      "country": "Japan"
+    },
+    {
+      "facility": "National Hospital Organization Kumamoto Medical Center ( Site 1524)",
+      "city": "Kumamoto",
+      "country": "Japan"
+    },
+    {
+      "facility": "University Hospital,Kyoto Prefectural University of Medicine ( Site 1525)",
+      "city": "Kyoto",
+      "country": "Japan"
+    },
+    {
+      "facility": "Nagano Municipal Hospital ( Site 1526)",
+      "city": "Nagano",
+      "country": "Japan"
+    },
+    {
+      "facility": "Nagasaki University Hospital ( Site 1523)",
+      "city": "Nagasaki",
+      "country": "Japan"
+    },
+    {
+      "facility": "Niigata Cancer Center Hospital ( Site 1529)",
+      "city": "Niigata",
+      "country": "Japan"
+    },
+    {
+      "facility": "Tokushima University Hospital ( Site 1513)",
+      "city": "Tokushima",
+      "country": "Japan"
+    },
+    {
+      "facility": "UMC St. Radboud ( Site 0601)",
+      "city": "Nijmegen",
+      "country": "Netherlands"
+    },
+    {
+      "facility": "Maastricht UMC+ ( Site 0612)",
+      "city": "Maastricht",
+      "country": "Netherlands"
+    },
+    {
+      "facility": "VieCuri Medisch Centrum, locatie Venlo ( Site 0610)",
+      "city": "Venlo",
+      "country": "Netherlands"
+    },
+    {
+      "facility": "Nederlands Kanker Instituut - Antoni van Leeuwenhoek - NKI-AVL ( Site 0602)",
+      "city": "Amsterdam",
+      "country": "Netherlands"
+    },
+    {
+      "facility": "Tergooiziekenhuizen, locatie Hilversum ( Site 0619)",
+      "city": "Hilversum",
+      "country": "Netherlands"
+    },
+    {
+      "facility": "Spaarne Gasthuis - Hoofddorp ( Site 0608)",
+      "city": "Hoofddorp",
+      "country": "Netherlands"
+    },
+    {
+      "facility": "Ziekenhuisgroep Twente, locatie Almelo ( Site 0615)",
+      "city": "Hengelo",
+      "country": "Netherlands"
+    },
+    {
+      "facility": "Erasmus Medisch Centrum ( Site 0611)",
+      "city": "Rotterdam",
+      "country": "Netherlands"
+    },
+    {
+      "facility": "Franciscus Gasthuis & Vlietland, Locatie Vlietland ( Site 0600)",
+      "city": "Schiedam",
+      "country": "Netherlands"
+    },
+    {
+      "facility": "Haga Ziekenhuis locatie Leyweg ( Site 0607)",
+      "city": "The Hague",
+      "country": "Netherlands"
+    },
+    {
+      "facility": "Meander Medisch Centrum ( Site 0604)",
+      "city": "Amersfoort",
+      "country": "Netherlands"
+    },
+    {
+      "facility": "Martini Ziekenhuis ( Site 0621)",
+      "city": "Groningen",
+      "country": "Netherlands"
+    },
+    {
+      "facility": "St. Antonius Ziekenhuis, locatie Utrecht ( Site 0620)",
+      "city": "Utrecht",
+      "country": "Netherlands"
+    },
+    {
+      "facility": "Akershus Universitetssykehus-Onkologisk avdeling ( Site 0650)",
+      "city": "Lorenskog",
+      "country": "Norway"
+    },
+    {
+      "facility": "Sykehuset Innlandet HF Gjøvik ( Site 0652)",
+      "city": "Gjøvik",
+      "country": "Norway"
+    },
+    {
+      "facility": "St. Olavs Hospital-Kreftklinikken ( Site 0651)",
+      "city": "Trondheim",
+      "country": "Norway"
+    },
+    {
+      "facility": "Oslo universitetssykehus, Radiumhospitalet ( Site 0653)",
+      "city": "Oslo",
+      "country": "Norway"
+    },
+    {
+      "facility": "IPOR Instituto Peruano de Oncología & Radioterapia ( Site 0666)",
+      "city": "Lima",
+      "country": "Peru"
+    },
+    {
+      "facility": "Instituto Neuro Cardiovascular de las Americas ( Site 0668)",
+      "city": "Lima",
+      "country": "Peru"
+    },
+    {
+      "facility": "Clinical Research Center Spółka z ograniczoną odpowiedzialnością MEDIC-R Sp.k ( Site 0688)",
+      "city": "Poznan",
+      "country": "Poland"
+    },
+    {
+      "facility": "Centrum Onkologii im prof Franciszka Lukaszczyka ( Site 0696)",
+      "city": "Bydgoszcz",
+      "country": "Poland"
+    },
+    {
+      "facility": "Pratia MCM Krakow ( Site 0692)",
+      "city": "Krakow",
+      "country": "Poland"
+    },
+    {
+      "facility": "Mazowiecki Szpital Wojewódzki w Siedlcach-Siedleckie Centrum Onkologii ( Site 0686)",
+      "city": "Siedlce",
+      "country": "Poland"
+    },
+    {
+      "facility": "Narodowy Instytut Onkologii im. Marii Skłodowskiej Curie ( Site 0685)",
+      "city": "Warsaw",
+      "country": "Poland"
+    },
+    {
+      "facility": "Pratia Onkologia Katowice ( Site 0693)",
+      "city": "Katowice",
+      "country": "Poland"
+    },
+    {
+      "facility": "National Cancer Centre Singapore ( Site 0760)",
+      "city": "Singapore",
+      "country": "Singapore"
+    },
+    {
+      "facility": "Tan Tock Seng Hospital ( Site 0761)",
+      "city": "Singapore",
+      "country": "Singapore"
+    },
+    {
+      "facility": "Cancercare Rondebosch Oncology ( Site 0771)",
+      "city": "Cape Town",
+      "country": "South Africa"
+    },
+    {
+      "facility": "Wits Clinical Research ( Site 0776)",
+      "city": "Johannesburg",
+      "country": "South Africa"
+    },
+    {
+      "facility": "Wilgers Oncology Centre ( Site 0775)",
+      "city": "Pretoria",
+      "country": "South Africa"
+    },
+    {
+      "facility": "Curo Oncology Centre ( Site 0779)",
+      "city": "Pretoria",
+      "country": "South Africa"
+    },
+    {
+      "facility": "LIFE GROENKLOOF ( Site 0777)",
+      "city": "Pretoria",
+      "country": "South Africa"
+    },
+    {
+      "facility": "Chonnam National University Hwasun Hospital ( Site 0794)",
+      "city": "Hwasun Gun",
+      "country": "South Korea"
+    },
+    {
+      "facility": "The Catholic University of Korea St. Mary s Hospital ( Site 0795)",
+      "city": "Seocho-gu",
+      "country": "South Korea"
+    },
+    {
+      "facility": "Asan Medical Center ( Site 0791)",
+      "city": "Songpagu",
+      "country": "South Korea"
+    },
+    {
+      "facility": "Ulsan University Hospital ( Site 0793)",
+      "city": "Donggu",
+      "country": "South Korea"
+    },
+    {
+      "facility": "Severance Hospital Yonsei University Health System ( Site 0790)",
+      "city": "Seoul",
+      "country": "South Korea"
+    },
+    {
+      "facility": "Samsung Medical Center ( Site 0792)",
+      "city": "Seoul",
+      "country": "South Korea"
+    },
+    {
+      "facility": "Hospital Universitario Marqués de Valdecilla ( Site 0810)",
+      "city": "Santander",
+      "country": "Spain"
+    },
+    {
+      "facility": "CHUS - Hospital Clinico Universitario ( Site 0815)",
+      "city": "Santiago de Compostela",
+      "country": "Spain"
+    },
+    {
+      "facility": "HOSPITAL UNIVERSITARIO PUERTA DE HIERRO MAJADAHONDA ( Site 0811)",
+      "city": "Majadahonda Madrid",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital General Universitario Gregorio Marañón ( Site 0812)",
+      "city": "Madrid",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital del Mar ( Site 0822)",
+      "city": "Barcelona",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Vall D Hebron ( Site 0814)",
+      "city": "Barcelona",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Universitario Reina Sofia ( Site 0816)",
+      "city": "Córdoba",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Lucus Augusti ( Site 0813)",
+      "city": "Lugo",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Universitario Quiron Madrid ( Site 0823)",
+      "city": "Madrid",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Universitario Virgen de Valme ( Site 0819)",
+      "city": "Seville",
+      "country": "Spain"
+    },
+    {
+      "facility": "Fundación Instituto Valenciano de Oncología ( Site 0821)",
+      "city": "Valencia",
+      "country": "Spain"
+    },
+    {
+      "facility": "Skånes Universitetssjukhus Malmö ( Site 0841)",
+      "city": "Malmo",
+      "country": "Sweden"
+    },
+    {
+      "facility": "Södersjukhuset ( Site 0844)",
+      "city": "Stockholm",
+      "country": "Sweden"
+    },
+    {
+      "facility": "Karolinska Universitetssjukhuset Solna ( Site 0843)",
+      "city": "Stockholm",
+      "country": "Sweden"
+    },
+    {
+      "facility": "Akademiska sjukhuset-Blod- och tumörsjukdomar ( Site 0840)",
+      "city": "Uppsala",
+      "country": "Sweden"
+    },
+    {
+      "facility": "Kantonspital Aarau ( Site 0857)",
+      "city": "Aarau",
+      "country": "Switzerland"
+    },
+    {
+      "facility": "University Hospital Basel ( Site 0859)",
+      "city": "Basel",
+      "country": "Switzerland"
+    },
+    {
+      "facility": "Hopitaux Universitaires de Geneve HUG. ( Site 0856)",
+      "city": "Geneva",
+      "country": "Switzerland"
+    },
+    {
+      "facility": "HFR Fribourg - Hôpital Cantonal ( Site 0858)",
+      "city": "Fribourg",
+      "country": "Switzerland"
+    },
+    {
+      "facility": "Stadtspital Triemli ( Site 0855)",
+      "city": "Zurich",
+      "country": "Switzerland"
+    },
+    {
+      "facility": "National Taiwan University Hospital ( Site 0870)",
+      "city": "Taiwan",
+      "country": "Taiwan"
+    },
+    {
+      "facility": "Chang Gung Medical Foundation - Kaohsiung ( Site 0872)",
+      "city": "Kaohsiung City",
+      "country": "Taiwan"
+    },
+    {
+      "facility": "Taichung Veterans General Hospital ( Site 0873)",
+      "city": "Taichung",
+      "country": "Taiwan"
+    },
+    {
+      "facility": "Taipei Veterans General Hospital ( Site 0875)",
+      "city": "Taipei",
+      "country": "Taiwan"
+    },
+    {
+      "facility": "Faculty of Medicine Siriraj Hospital ( Site 0885)",
+      "city": "Bangkoknoi",
+      "country": "Thailand"
+    },
+    {
+      "facility": "Bangkok Metropolitan Administration Medical College and Vajira Hospital ( Site 0887)",
+      "city": "Dusit",
+      "country": "Thailand"
+    },
+    {
+      "facility": "University Hospital Bonn",
+      "city": "Bonn",
+      "country": "Germany"
+    },
+    {
+      "facility": "Research Center Borstel",
+      "city": "Borstel",
+      "country": "Germany"
+    },
+    {
+      "facility": "University Hospital of Cologne",
+      "city": "Cologne",
+      "country": "Germany"
+    },
+    {
+      "facility": "University Hospital Frankfurt",
+      "city": "Frankfurt",
+      "country": "Germany"
+    },
+    {
+      "facility": "University Hospital Hamburg",
+      "city": "Hamburg",
+      "country": "Germany"
+    },
+    {
+      "facility": "University Hospital Heidelberg",
+      "city": "Heidelberg",
+      "country": "Germany"
+    },
+    {
+      "facility": "Aresus Pharma GmbH",
+      "city": "Strausberg",
+      "country": "Germany"
+    },
+    {
+      "facility": "Southern Cancer Center, PC",
+      "city": "Daphne",
+      "country": "United States"
+    },
+    {
+      "facility": "Ironwood Cancer and Research Centers",
+      "city": "Chandler",
+      "country": "United States"
+    },
+    {
+      "facility": "Banner MD Anderson Cancer Center",
+      "city": "Gilbert",
+      "country": "United States"
+    },
+    {
+      "facility": "Mayo Clinic",
+      "city": "Scottsdale",
+      "country": "United States"
+    },
+    {
+      "facility": "Arizona Clinical Research Center, Inc.",
+      "city": "Tucson",
+      "country": "United States"
+    },
+    {
+      "facility": "University of Arizona Cancer Center",
+      "city": "Tucson",
+      "country": "United States"
+    },
+    {
+      "facility": "Highlands Oncology Group, PA",
+      "city": "Springdale",
+      "country": "United States"
+    },
+    {
+      "facility": "Comprehensive Blood & Cancer Center",
+      "city": "Bakersfield",
+      "country": "United States"
+    },
+    {
+      "facility": "UCSF Cancer Center Berkeley",
+      "city": "Berkeley",
+      "country": "United States"
+    },
+    {
+      "facility": "UCSF Wash Cancer CNTR",
+      "city": "Fremont",
+      "country": "United States"
+    },
+    {
+      "facility": "UC San Diego Moores Cancer Center",
+      "city": "La Jolla",
+      "country": "United States"
+    },
+    {
+      "facility": "Helios Clinical Research",
+      "city": "Long Beach",
+      "country": "United States"
+    },
+    {
+      "facility": "Cancer and Blood Research Center, LLC",
+      "city": "Los Alamitos",
+      "country": "United States"
+    },
+    {
+      "facility": "USC/Norris Comprehensive Cancer Center",
+      "city": "Los Angeles",
+      "country": "United States"
+    },
+    {
+      "facility": "UCLA Department of Medicine - Hematology/Oncology",
+      "city": "Los Angeles",
+      "country": "United States"
+    },
+    {
+      "facility": "Hoag Memorial Hospital Presbyterian",
+      "city": "Newport Beach",
+      "country": "United States"
+    },
+    {
+      "facility": "UC Irvine Health, Chao Family Comprehensive Cancer Center",
+      "city": "Orange",
+      "country": "United States"
+    },
+    {
+      "facility": "Stanford Women's Cancer Center",
+      "city": "Palo Alto",
+      "country": "United States"
+    },
+    {
+      "facility": "Dignity Health dba Health Research Institute",
+      "city": "Sacramento",
+      "country": "United States"
+    },
+    {
+      "facility": "Sutter Institute for Medical Research",
+      "city": "Sacramento",
+      "country": "United States"
+    },
+    {
+      "facility": "UCSF Zuckerberg SF General",
+      "city": "San Francisco",
+      "country": "United States"
+    },
+    {
+      "facility": "University of California, San Francisco (UCSF)",
+      "city": "San Francisco",
+      "country": "United States"
+    },
+    {
+      "facility": "Southern California Kaiser Medical Center-San Marcos Medical",
+      "city": "San Marcos",
+      "country": "United States"
+    },
+    {
+      "facility": "UCSF Cancer Center San Mateo",
+      "city": "San Mateo",
+      "country": "United States"
+    },
+    {
+      "facility": "Sansum Clinic",
+      "city": "Solvang",
+      "country": "United States"
+    },
+    {
+      "facility": "Torrance Memorial Physician Network- Cancer Care",
+      "city": "Torrance",
+      "country": "United States"
+    },
+    {
+      "facility": "St.Joseph Hospital- Cancer Centers of Colorado",
+      "city": "Denver",
+      "country": "United States"
+    },
+    {
+      "facility": "Rocky Mountain Cancer Centers, LLP",
+      "city": "Lone Tree",
+      "country": "United States"
+    },
+    {
+      "facility": "AHMG Hematology and Oncology",
+      "city": "Parker",
+      "country": "United States"
+    },
+    {
+      "facility": "Cancer Care at CommonSpirit St. Anthony North Hospital",
+      "city": "Westminster",
+      "country": "United States"
+    },
+    {
+      "facility": "Yale New Haven Hospital- Yale Cancer Center",
+      "city": "New Haven",
+      "country": "United States"
+    },
+    {
+      "facility": "The George Washington Medical Faculty Associates",
+      "city": "Washington D.C.",
+      "country": "United States"
+    },
+    {
+      "facility": "Boca Raton Regional Hospital (BRRH) - Lynn Cancer Institute",
+      "city": "Boca Raton",
+      "country": "United States"
+    },
+    {
+      "facility": "Florida Cancer Specialists",
+      "city": "Fort Myers",
+      "country": "United States"
+    },
+    {
+      "facility": "Mayo Clinic",
+      "city": "Jacksonville",
+      "country": "United States"
+    },
+    {
+      "facility": "Helios Clinical",
+      "city": "Lakeland",
+      "country": "United States"
+    },
+    {
+      "facility": "Miami Cancer Institute at Baptist Health Inc.",
+      "city": "Miami",
+      "country": "United States"
+    },
+    {
+      "facility": "University of Miami",
+      "city": "Miami",
+      "country": "United States"
+    },
+    {
+      "facility": "AdventHealth Orlando Infusion Center",
+      "city": "Orlando",
+      "country": "United States"
+    },
+    {
+      "facility": "Cancer Care Centers of Brevard (CCCB) - Palm Bay",
+      "city": "Palm Bay",
+      "country": "United States"
+    },
+    {
+      "facility": "Memorial Healthcare System",
+      "city": "Pembroke Pines",
+      "country": "United States"
+    },
+    {
+      "facility": "Miami Cancer Institute at Plantation",
+      "city": "Plantation",
+      "country": "United States"
+    },
+    {
+      "facility": "Florida Cancer Specialists",
+      "city": "St. Petersburg",
+      "country": "United States"
+    },
+    {
+      "facility": "Comprehensive Hematology Oncology",
+      "city": "St. Petersburg",
+      "country": "United States"
+    },
+    {
+      "facility": "Moffitt Cancer Center",
+      "city": "Tampa",
+      "country": "United States"
+    },
+    {
+      "facility": "Florida Cancer Specialists",
+      "city": "West Palm Beach",
+      "country": "United States"
+    },
+    {
+      "facility": "University Blood & Cancer Center, LLC",
+      "city": "Athens",
+      "country": "United States"
+    },
+    {
+      "facility": "Winship Cancer Institute",
+      "city": "Atlanta",
+      "country": "United States"
+    },
+    {
+      "facility": "Northside Hospital",
+      "city": "Atlanta",
+      "country": "United States"
+    },
+    {
+      "facility": "Kaiser Permanente Hawaii Moanalua Medical Center",
+      "city": "Honolulu",
+      "country": "United States"
+    },
+    {
+      "facility": "Illinois Cancer Specialists",
+      "city": "Arlington Heights",
+      "country": "United States"
+    },
+    {
+      "facility": "Northwestern Memorial Hospital",
+      "city": "Chicago",
+      "country": "United States"
+    },
+    {
+      "facility": "RUSH MD Anderson Cancer Center",
+      "city": "Chicago",
+      "country": "United States"
+    },
+    {
+      "facility": "Northwest Cancer Centers, PC",
+      "city": "Dyer",
+      "country": "United States"
+    },
+    {
+      "facility": "Mission Cancer and Blood",
+      "city": "Des Moines",
+      "country": "United States"
+    },
+    {
+      "facility": "Cancer Center of Kansas",
+      "city": "Wichita",
+      "country": "United States"
+    },
+    {
+      "facility": "University Medical Center-New Orleans",
+      "city": "New Orleans",
+      "country": "United States"
+    },
+    {
+      "facility": "Mercy Medical Center",
+      "city": "Baltimore",
+      "country": "United States"
+    },
+    {
+      "facility": "Ascension St. Agnes Hospital",
+      "city": "Baltimore",
+      "country": "United States"
+    },
+    {
+      "facility": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
+      "city": "Baltimore",
+      "country": "United States"
+    },
+    {
+      "facility": "Maryland Oncology Hematology, P.A.",
+      "city": "Columbia",
+      "country": "United States"
+    },
+    {
+      "facility": "Massachusetts General Hospital",
+      "city": "Boston",
+      "country": "United States"
+    },
+    {
+      "facility": "Boston Medical Center",
+      "city": "Boston",
+      "country": "United States"
+    },
+    {
+      "facility": "Beth Israel Deaconess Medical Center",
+      "city": "Boston",
+      "country": "United States"
+    },
+    {
+      "facility": "Dana Farber Cancer Institute",
+      "city": "Boston",
+      "country": "United States"
+    },
+    {
+      "facility": "Dana Farber Cancer Institute at Foxborough",
+      "city": "Foxborough",
+      "country": "United States"
+    },
+    {
+      "facility": "Dana Farber Cancer Institute - Merrimack Valley",
+      "city": "Methuen",
+      "country": "United States"
+    },
+    {
+      "facility": "Dana-Farber Cancer Institute at Milford Regional",
+      "city": "Milford",
+      "country": "United States"
+    },
+    {
+      "facility": "Dana-Farber/Brigham and Women's Cancer Center (DF/BWCC) in Clinical Affiliation with South Shore Hospital",
+      "city": "South Weymouth",
+      "country": "United States"
+    },
+    {
+      "facility": "The Cancer & Hematology Centers",
+      "city": "Grand Rapids",
+      "country": "United States"
+    },
+    {
+      "facility": "Mayo Clinic Health System - Albert Lea",
+      "city": "Albert Lea",
+      "country": "United States"
+    },
+    {
+      "facility": "Mayo Clinic - Mankato",
+      "city": "Mankato",
+      "country": "United States"
+    },
+    {
+      "facility": "Allina Health Cancer Institute - Abbott Northwestern Hospital",
+      "city": "Minneapolis",
+      "country": "United States"
+    },
+    {
+      "facility": "Mayo Clinic",
+      "city": "Rochester",
+      "country": "United States"
+    },
+    {
+      "facility": "Siteman Cancer Center",
+      "city": "St Louis",
+      "country": "United States"
+    },
+    {
+      "facility": "NHO Revive Research Institute LLC",
+      "city": "Lincoln",
+      "country": "United States"
+    },
+    {
+      "facility": "Oncology Hematology West, PC dba Nebraska Cancer Specialists - Legacy",
+      "city": "Omaha",
+      "country": "United States"
+    },
+    {
+      "facility": "University of Nebraska Medical Center",
+      "city": "Omaha",
+      "country": "United States"
+    },
+    {
+      "facility": "MD Anderson Cancer Center at Cooper",
+      "city": "Camden",
+      "country": "United States"
+    },
+    {
+      "facility": "Summit Medical Group",
+      "city": "Florham Park",
+      "country": "United States"
+    },
+    {
+      "facility": "John Theurer Ctr-Hackensack UMC",
+      "city": "Hackensack",
+      "country": "United States"
+    },
+    {
+      "facility": "Rutgers Cancer Institute",
+      "city": "New Brunswick",
+      "country": "United States"
+    },
+    {
+      "facility": "Exigent Research LLC/New Mexico Oncology Hematology Consultants Ltd.",
+      "city": "Albuquerque",
+      "country": "United States"
+    },
+    {
+      "facility": "Kings County Hospital Center",
+      "city": "Brooklyn",
+      "country": "United States"
+    },
+    {
+      "facility": "Hematology Oncology Associates of Central New York, PC",
+      "city": "East Syracuse",
+      "country": "United States"
+    },
+    {
+      "facility": "Cayuga Medical Center",
+      "city": "Ithaca",
+      "country": "United States"
+    },
+    {
+      "facility": "NYU Langone Hospital-Long Island",
+      "city": "Mineola",
+      "country": "United States"
+    },
+    {
+      "facility": "The Blavatnik Family - Chelsea Medical Center at Mount Sinai",
+      "city": "New York",
+      "country": "United States"
+    },
+    {
+      "facility": "Laura and Isaac Perlmutter Cancer Center/NYU Langone Health",
+      "city": "New York",
+      "country": "United States"
+    },
+    {
+      "facility": "Mount Sinai West",
+      "city": "New York",
+      "country": "United States"
+    },
+    {
+      "facility": "Icahn School of Medicine Mount Sinai",
+      "city": "New York",
+      "country": "United States"
+    },
+    {
+      "facility": "Columbia University Medical Center",
+      "city": "New York",
+      "country": "United States"
+    },
+    {
+      "facility": "University of Rochester Medical",
+      "city": "Rochester",
+      "country": "United States"
+    },
+    {
+      "facility": "Duke Cancer Institute",
+      "city": "Durham",
+      "country": "United States"
+    },
+    {
+      "facility": "Cape Fear Valley Medical Center",
+      "city": "Fayetteville",
+      "country": "United States"
+    },
+    {
+      "facility": "Cone Health Cancer Center at Wesley Long",
+      "city": "Greensboro",
+      "country": "United States"
+    },
+    {
+      "facility": "Miami Valley Hospital South",
+      "city": "Centerville",
+      "country": "United States"
+    },
+    {
+      "facility": "MetroHealth",
+      "city": "Cleveland",
+      "country": "United States"
+    },
+    {
+      "facility": "Oncology_Hematology Care Clinical Trials, LLC",
+      "city": "Fairfield",
+      "country": "United States"
+    },
+    {
+      "facility": "Oklahoma Cancer Specialists and Research Institute (OCSRI) - Tulsa Cancer Center",
+      "city": "Tulsa",
+      "country": "United States"
+    },
+    {
+      "facility": "Providence Cancer Institute Franz Clinic",
+      "city": "Portland",
+      "country": "United States"
+    },
+    {
+      "facility": "Oregon Oncology Specialists",
+      "city": "Salem",
+      "country": "United States"
+    },
+    {
+      "facility": "Northwest Cancer Specialists, P.C.",
+      "city": "Tigard",
+      "country": "United States"
+    },
+    {
+      "facility": "Lehigh Valley Health Network - Cedar Crest",
+      "city": "Allen",
+      "country": "United States"
+    },
+    {
+      "facility": "Consultants In Medical Oncology and Hematology, P.C.",
+      "city": "Broomall",
+      "country": "United States"
+    },
+    {
+      "facility": "Penn State Milton S. Hershey Medical Center",
+      "city": "Hershey",
+      "country": "United States"
+    },
+    {
+      "facility": "Alliance Cancer Specialists, PC",
+      "city": "Media",
+      "country": "United States"
+    },
+    {
+      "facility": "Lankenau Medical Center",
+      "city": "Wynnewood",
+      "country": "United States"
+    },
+    {
+      "facility": "Cancer Care Associates of York, Inc.",
+      "city": "York",
+      "country": "United States"
+    },
+    {
+      "facility": "Rhode Island Hospital",
+      "city": "Providence",
+      "country": "United States"
+    },
+    {
+      "facility": "Hollings Cancer Center",
+      "city": "Charleston",
+      "country": "United States"
+    },
+    {
+      "facility": "Avera Cancer Institute",
+      "city": "Sioux Falls",
+      "country": "United States"
+    },
+    {
+      "facility": "Baptist Cancer Center",
+      "city": "Memphis",
+      "country": "United States"
+    },
+    {
+      "facility": "SCRI Oncology Partners",
+      "city": "Nashville",
+      "country": "United States"
+    },
+    {
+      "facility": "Tennessee Oncology, PLLC",
+      "city": "Nashville",
+      "country": "United States"
+    },
+    {
+      "facility": "Henry - Joyce Cancer Clinic",
+      "city": "Nashville",
+      "country": "United States"
+    },
+    {
+      "facility": "Hendrick Cancer Center",
+      "city": "Abilene",
+      "country": "United States"
+    },
+    {
+      "facility": "Texas Oncology-Northeast Texas",
+      "city": "Allen",
+      "country": "United States"
+    },
+    {
+      "facility": "Texas Oncology - DFW",
+      "city": "Dallas",
+      "country": "United States"
+    },
+    {
+      "facility": "Oncology Consultants, P.A.",
+      "city": "Houston",
+      "country": "United States"
+    },
+    {
+      "facility": "The University of Texas MD Anderson Cancer Center",
+      "city": "Houston",
+      "country": "United States"
+    },
+    {
+      "facility": "O'Quinn Medical Tower - McNair Campus",
+      "city": "Houston",
+      "country": "United States"
+    },
+    {
+      "facility": "Texas Oncology - San Antonio",
+      "city": "New Braunfels",
+      "country": "United States"
+    },
+    {
+      "facility": "Texas Oncology-Gulf Coast",
+      "city": "Pearland",
+      "country": "United States"
+    },
+    {
+      "facility": "Mays Cancer Center",
+      "city": "San Antonio",
+      "country": "United States"
+    },
+    {
+      "facility": "Texas Oncology- Central South",
+      "city": "Weslaco",
+      "country": "United States"
+    },
+    {
+      "facility": "Utah Cancer Specialists",
+      "city": "Salt Lake City",
+      "country": "United States"
+    },
+    {
+      "facility": "Huntsman Cancer Institute, University of Utah",
+      "city": "Salt Lake City",
+      "country": "United States"
+    },
+    {
+      "facility": "University of Vermont Medical Center",
+      "city": "Burlington",
+      "country": "United States"
+    },
+    {
+      "facility": "Inova Schar Cancer Institute",
+      "city": "Fairfax",
+      "country": "United States"
+    },
+    {
+      "facility": "Virginia Oncology Associates",
+      "city": "Newport News",
+      "country": "United States"
+    },
+    {
+      "facility": "Virginia Cancer Institute",
+      "city": "Richmond",
+      "country": "United States"
+    },
+    {
+      "facility": "Oncology & Hematology Associates of Southwest Virginia, Inc",
+      "city": "Wytheville",
+      "country": "United States"
+    },
+    {
+      "facility": "Vista Oncology",
+      "city": "Olympia",
+      "country": "United States"
+    },
+    {
+      "facility": "Virginia Mason Medical Center",
+      "city": "Seattle",
+      "country": "United States"
+    },
+    {
+      "facility": "Swedish Cancer Institute",
+      "city": "Seattle",
+      "country": "United States"
+    },
+    {
+      "facility": "Fred Hutchinson Cancer Center",
+      "city": "Seattle",
+      "country": "United States"
+    },
+    {
+      "facility": "Cancer Care Northwest",
+      "city": "Spokane Valley",
+      "country": "United States"
+    },
+    {
+      "facility": "MultiCare Cancer Institute - Tacoma",
+      "city": "Tacoma",
+      "country": "United States"
+    },
+    {
+      "facility": "Northwest Medical Specialties PLLC",
+      "city": "Tacoma",
+      "country": "United States"
+    },
+    {
+      "facility": "Mayo Clinic Health System - Eau Claire",
+      "city": "Eau Claire",
+      "country": "United States"
+    },
+    {
+      "facility": "Mayo Clinic Health System - La Crosse",
+      "city": "La Crosse",
+      "country": "United States"
+    },
+    {
+      "facility": "University of Wisconsin Carbone Cancer Center- University Hospital",
+      "city": "Madison",
+      "country": "United States"
+    },
+    {
+      "facility": "UW Cancer Center at ProHealth Care",
+      "city": "Waukesha",
+      "country": "United States"
+    },
+    {
+      "facility": "(COIBA)Centro de Oncologia e Investigacion Buenos Aires",
+      "city": "Berazategui",
+      "country": "Argentina"
+    },
+    {
+      "facility": "Fundacion Respirar",
+      "city": "Buenos Aires",
+      "country": "Argentina"
+    },
+    {
+      "facility": "Organizacion Medica de Investigacion (OMI)",
+      "city": "Buenos Aires",
+      "country": "Argentina"
+    },
+    {
+      "facility": "Centro de Investigación CIPREC",
+      "city": "C.a.b.a.",
+      "country": "Argentina"
+    },
+    {
+      "facility": "Centro Oncológico Korben",
+      "city": "CABA",
+      "country": "Argentina"
+    },
+    {
+      "facility": "Centro Medico Privado CEMAIC",
+      "city": "Córdoba",
+      "country": "Argentina"
+    },
+    {
+      "facility": "Inst Med Fund Estudios Clinicos",
+      "city": "Rosario",
+      "country": "Argentina"
+    },
+    {
+      "facility": "Instituto de Oncologia de Rosario",
+      "city": "Rosario",
+      "country": "Argentina"
+    },
+    {
+      "facility": "Clinica Adventista Belgrano",
+      "city": "Buenos Aires",
+      "country": "Argentina"
+    },
+    {
+      "facility": "Instituto Argentino de Diagnostico y Tratamiento",
+      "city": "Buenos Aires",
+      "country": "Argentina"
+    },
+    {
+      "facility": "Centro Oncologico de Excelencia",
+      "city": "San Juan",
+      "country": "Argentina"
+    },
+    {
+      "facility": "St Vincent's Hospital Sydney",
+      "city": "Darlinghurst",
+      "country": "Australia"
+    },
+    {
+      "facility": "Lake Macquarie Private Hospital - Oncology",
+      "city": "Gateshead",
+      "country": "Australia"
+    },
+    {
+      "facility": "St George Hospital - Medical Oncology",
+      "city": "Kogarah",
+      "country": "Australia"
+    },
+    {
+      "facility": "Lismore Base Hospital - Cancer Care , Haematology Unit",
+      "city": "Lismore",
+      "country": "Australia"
+    },
+    {
+      "facility": "Macquarie University",
+      "city": "Macquarie Park",
+      "country": "Australia"
+    },
+    {
+      "facility": "Mater Hospital Sydney",
+      "city": "North Sydney",
+      "country": "Australia"
+    },
+    {
+      "facility": "Westmead Hospital",
+      "city": "Westmead",
+      "country": "Australia"
+    },
+    {
+      "facility": "Icon Cancer Centre Townsville",
+      "city": "Hyde Park",
+      "country": "Australia"
+    },
+    {
+      "facility": "Icon Cancer Centre Southport",
+      "city": "Southport",
+      "country": "Australia"
+    },
+    {
+      "facility": "Icon Cancer Centre Wesley",
+      "city": "Auchenflower",
+      "country": "Australia"
+    },
+    {
+      "facility": "Cancer Research SA",
+      "city": "Adelaide",
+      "country": "Australia"
+    },
+    {
+      "facility": "Royal Adelaide Hospital - Oncology",
+      "city": "Adelaide",
+      "country": "Australia"
+    },
+    {
+      "facility": "Flinders Medical Centre",
+      "city": "Bedford Park",
+      "country": "Australia"
+    },
+    {
+      "facility": "Icon Cancer Centre Kurralta Park",
+      "city": "Kurralta Park",
+      "country": "Australia"
+    },
+    {
+      "facility": "The Queen Elizabeth Hospital",
+      "city": "Woodville",
+      "country": "Australia"
+    },
+    {
+      "facility": "Box Hill Hospital",
+      "city": "Box Hill",
+      "country": "Australia"
+    },
+    {
+      "facility": "Monash Medical Centre",
+      "city": "Clayton",
+      "country": "Australia"
+    },
+    {
+      "facility": "Northern Hospital",
+      "city": "Epping",
+      "country": "Australia"
+    },
+    {
+      "facility": "Goulburn Valley Health",
+      "city": "Shepparton",
+      "country": "Australia"
+    },
+    {
+      "facility": "Breast Cancer Research Centre",
+      "city": "Nedlands",
+      "country": "Australia"
+    },
+    {
+      "facility": "Icon Cancer Centre Hobart",
+      "city": "Hobart",
+      "country": "Australia"
+    },
+    {
+      "facility": "Mid North Coast Cancer Institute",
+      "city": "Port Macquarie",
+      "country": "Australia"
+    },
+    {
+      "facility": "Universitätsklinikum Krems",
+      "city": "Krems",
+      "country": "Austria"
+    },
+    {
+      "facility": "Universitatsklinikum St. Polten",
+      "city": "Sankt Pölten",
+      "country": "Austria"
+    },
+    {
+      "facility": "LKH Hochsteiermark",
+      "city": "Leoben",
+      "country": "Austria"
+    },
+    {
+      "facility": "Brustgesundheitszentrum Süd",
+      "city": "Weiz",
+      "country": "Austria"
+    },
+    {
+      "facility": "Hanusch Krankenhaus",
+      "city": "Vienna",
+      "country": "Austria"
+    },
+    {
+      "facility": "Algemeen Ziekenhuis Klina",
+      "city": "Brasschaat",
+      "country": "Belgium"
+    },
+    {
+      "facility": "Clnique Saint Pierre Ottignies - Oncologie-Hématologie",
+      "city": "Ottignies",
+      "country": "Belgium"
+    },
+    {
+      "facility": "Edith Cavell Inter-regional Hospital Centre (CHIREC) - Delta Hospital",
+      "city": "Aalst",
+      "country": "Belgium"
+    },
+    {
+      "facility": "CHU Saint-Pierre",
+      "city": "Brussels",
+      "country": "Belgium"
+    },
+    {
+      "facility": "Grand Hopital de Charleroi - Site Les Viviers",
+      "city": "Charleroi",
+      "country": "Belgium"
+    },
+    {
+      "facility": "Jessa Ziekenhuis - Campus Virga Jesse - Medische Oncologie",
+      "city": "Hasselt",
+      "country": "Belgium"
+    },
+    {
+      "facility": "VITAZ Campus Sint-Niklaas Moerland",
+      "city": "Sint-Niklaas",
+      "country": "Belgium"
+    },
+    {
+      "facility": "UZ Leuven",
+      "city": "Leuven",
+      "country": "Belgium"
+    },
+    {
+      "facility": "Institut Jules Bordet",
+      "city": "Brussels",
+      "country": "Belgium"
+    },
+    {
+      "facility": "CHU De Liège - Oncologie Médicale",
+      "city": "Liège",
+      "country": "Belgium"
+    },
+    {
+      "facility": "CHC - Oncologie - Hémato-Immunopatho",
+      "city": "Liège",
+      "country": "Belgium"
+    },
+    {
+      "facility": "CHU UCL Namur - Site Ste Elisabeth - Oncologie",
+      "city": "Namur",
+      "country": "Belgium"
+    },
+    {
+      "facility": "Instituto D'Or de Pesquisa e Ensino (Oncocentro Servicos Medicos e Hospitalares LTDA)",
+      "city": "Fortaleza",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Centro de Pesquisas Clínicas em Oncologia",
+      "city": "Cachoeiro de Itapemirim",
+      "country": "Brazil"
+    },
+    {
+      "facility": "CEDOES - Centro de Pesquisa Clinica e Diagnostico do Espirito Santo LTDA",
+      "city": "Vitória",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Hospital Araujo Jorge",
+      "city": "Goiânia",
+      "country": "Brazil"
+    },
+    {
+      "facility": "CETUS Oncologia S.A",
+      "city": "Belo Horizonte",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Hospital Santa Cruz Sociedade Anonima",
+      "city": "Curitiba",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Centro Integrado Oncologia Curitiba",
+      "city": "Curitiba",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Instituto de Câncer de Londrina",
+      "city": "Londrina",
+      "country": "Brazil"
+    },
+    {
+      "facility": "CTO Centro de Tratamento Oncologico LTDA",
+      "city": "Belém",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Hospital da Fundacao Oswaldo Aranha",
+      "city": "Volta Redonda",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Sociedade Beneficência e Caridade de Lajeado (Hospital Bruno Born)",
+      "city": "Lajeado",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Futtura Oncologia",
+      "city": "Porto Alegre",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Centro Gaucho Integrado de Oncologia, Hematologia, Ensino e Pesquisa - Hospital Mae de Deus",
+      "city": "Porto Alegre",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Fundação PIO XII - Hospital de Amor Amazônia",
+      "city": "Porto Velho",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Centro de Pesquisas Oncologicas - CEPON",
+      "city": "Florianópolis",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Clinica de Neoplasias Litoral",
+      "city": "Itajaí",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Fundação Pio XII - Hospital de Amor de Barretos",
+      "city": "Barretos",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Instituto do Cancer do Estado de Sao Paulo (ICESP)",
+      "city": "Barueri",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Universidade de Sao Paulo (USP) - Hospital das Clinicas da Faculdade de Medicina de Ribeirao Preto (HCFMRP)",
+      "city": "Ribeirão Preto",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Hospital de Base de São José do Rio Preto - CIP",
+      "city": "São José do Rio Preto",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Instituto Brasileiro de Controle do Cancer - ibcc - Hematology / Oncology",
+      "city": "São Paulo",
+      "country": "Brazil"
+    },
+    {
+      "facility": "PUCRS - Hospital São Lucas",
+      "city": "Porto Alegre",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Instituto Nacional do Cancer - INCA-HC III",
+      "city": "Rio de Janeiro",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Instituto de Educacao, Pesquisa e Gestao em Saude",
+      "city": "Rio de Janeiro",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Clínica de Pesquisas e Centro de Estudos em Oncologia Ginecológica e Mamária Ltda",
+      "city": "São Paulo",
+      "country": "Brazil"
+    },
+    {
+      "facility": "A.C.Camargo Cancer Center",
+      "city": "São Paulo",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Instituto de Assistencia Medica ao Servidor Publico Estadual (IAMSPE)",
+      "city": "São Paulo",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Onco Star SP Oncologia LTDA (Onco Star)",
+      "city": "São Paulo",
+      "country": "Brazil"
+    },
+    {
+      "facility": "Hospital Universitario y Politecnico La Fe - Oncología Médica",
+      "city": "Valência",
+      "country": "Brazil"
+    },
+    {
+      "facility": "BC Cancer -Surrey",
+      "city": "Surrey",
+      "country": "Canada"
+    },
+    {
+      "facility": "BC Cancer Agency",
+      "city": "Vancouver",
+      "country": "Canada"
+    },
+    {
+      "facility": "Royal Victoria Regional Health Centre; c/o Oncology Clinical Trials",
+      "city": "Barrie",
+      "country": "Canada"
+    },
+    {
+      "facility": "London Health Sciences Centre",
+      "city": "London",
+      "country": "Canada"
+    },
+    {
+      "facility": "St. Michaels Hospital",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    {
+      "facility": "Mount Sinai Hospital - Study Supplies",
+      "city": "Toronto",
+      "country": "Canada"
+    },
+    {
+      "facility": "Jewish General Hospital",
+      "city": "Montreal",
+      "country": "Canada"
+    },
+    {
+      "facility": "Centre hospitalier régional de Lanaudière",
+      "city": "Saint-Charles-Borromée",
+      "country": "Canada"
+    },
+    {
+      "facility": "Regional Hospital Saint-Jerome",
+      "city": "Saint-Jérôme",
+      "country": "Canada"
+    },
+    {
+      "facility": "Hôpital du Saint-Sacrement",
+      "city": "Québec",
+      "country": "Canada"
+    },
+    {
+      "facility": "Masarykuv onkologicky ustav - Klinika komplexni onkol. pece",
+      "city": "Brno",
+      "country": "Czechia"
+    },
+    {
+      "facility": "Multiscan s.r.o.",
+      "city": "Hořovice",
+      "country": "Czechia"
+    },
+    {
+      "facility": "FN Kralovske Vinohrady - Radioterapeuticka a onkologicka klinika",
+      "city": "Prague",
+      "country": "Czechia"
+    },
+    {
+      "facility": "Fakultni Thomayerova nemocnice - Onkologicka klinika",
+      "city": "Prague",
+      "country": "Czechia"
+    },
+    {
+      "facility": "Hillerod Hospital",
+      "city": "Hillerød",
+      "country": "Denmark"
+    },
+    {
+      "facility": "Odense Universitetshospital - Oncology",
+      "city": "Odense",
+      "country": "Denmark"
+    },
+    {
+      "facility": "Soenderborg Sygehus",
+      "city": "Sønderborg",
+      "country": "Denmark"
+    },
+    {
+      "facility": "Docrates Mehiläinen Syöpäsairaala, Mehiläinen Oy",
+      "city": "Helsinki",
+      "country": "Finland"
+    },
+    {
+      "facility": "Tampere University Hospital",
+      "city": "Tampere",
+      "country": "Finland"
+    },
+    {
+      "facility": "Turku University Hospital",
+      "city": "Turku",
+      "country": "Finland"
+    },
+    {
+      "facility": "Helsinki University Central Hospital (HUCH) - Meilahden Sair",
+      "city": "Helsinki",
+      "country": "Finland"
+    },
+    {
+      "facility": "Vaasa Central Hospital",
+      "city": "Vaasa",
+      "country": "Finland"
+    },
+    {
+      "facility": "Kuopio University Hospital, Pohjois-Savon hyvinvointialue",
+      "city": "Kuopio",
+      "country": "Finland"
+    },
+    {
+      "facility": "Centre Hospitalier Regional et Universitaire (CHRU) de Besancon - L'Hopital Jean Minjoz",
+      "city": "Besançon",
+      "country": "France"
+    },
+    {
+      "facility": "Polyclinique Saint George",
+      "city": "Nice",
+      "country": "France"
+    },
+    {
+      "facility": "Inst Cancerologie Strasbourg Europe",
+      "city": "Strasbourg",
+      "country": "France"
+    },
+    {
+      "facility": "CHU de Grenoble",
+      "city": "Grenoble",
+      "country": "France"
+    },
+    {
+      "facility": "Centre de cancerologie Les Dentellieres",
+      "city": "Valenciennes",
+      "country": "France"
+    },
+    {
+      "facility": "Ct Oncologie Radiotherapie CORT 37",
+      "city": "Chambray-lès-Tours",
+      "country": "France"
+    },
+    {
+      "facility": "Hopital Universitaire Dupuytren",
+      "city": "Limoges",
+      "country": "France"
+    },
+    {
+      "facility": "Polyclinique de Blois",
+      "city": "La Chaussée-Saint-Victor",
+      "country": "France"
+    },
+    {
+      "facility": "Institut de Cancerologie de l'Ouest - Oncology",
+      "city": "Saint-Herblain",
+      "country": "France"
+    },
+    {
+      "facility": "ICONE",
+      "city": "Bezannes",
+      "country": "France"
+    },
+    {
+      "facility": "CRLCC Jean Godinot",
+      "city": "Reims",
+      "country": "France"
+    },
+    {
+      "facility": "Centre Jean Perrin",
+      "city": "Clermont-Ferrand",
+      "country": "France"
+    },
+    {
+      "facility": "Centre Hospitalier De Pau",
+      "city": "Pau",
+      "country": "France"
+    },
+    {
+      "facility": "Institut de Cancerologie Bourgogne",
+      "city": "Dijon",
+      "country": "France"
+    },
+    {
+      "facility": "CHU Amiens - Picardie Site Sud",
+      "city": "Amiens",
+      "country": "France"
+    },
+    {
+      "facility": "Institut Gustave Roussy",
+      "city": "Villejuif",
+      "country": "France"
+    },
+    {
+      "facility": "CHI De Fréjus / Saint-Raphael",
+      "city": "Fréjus",
+      "country": "France"
+    },
+    {
+      "facility": "Institut Sainte Catherine",
+      "city": "Avignon",
+      "country": "France"
+    },
+    {
+      "facility": "CHD Vendee",
+      "city": "La Roche-sur-Yon",
+      "country": "France"
+    },
+    {
+      "facility": "Centre Hospitalier Universitaire De Poitiers - Pôle Régional de Cancérologie",
+      "city": "Poitiers",
+      "country": "France"
+    },
+    {
+      "facility": "Institut de Cancérologie de Lorraine",
+      "city": "Vandœuvre-lès-Nancy",
+      "country": "France"
+    },
+    {
+      "facility": "Hopital Tenon",
+      "city": "Paris",
+      "country": "France"
+    },
+    {
+      "facility": "Praxisklinik am Rosengarten",
+      "city": "Mannheim",
+      "country": "Germany"
+    },
+    {
+      "facility": "Universitätsmedizin Mannheim (UMM)",
+      "city": "Mannheim",
+      "country": "Germany"
+    },
+    {
+      "facility": "Hämatologie-Onkologie Zentrum MVZ",
+      "city": "Augsburg",
+      "country": "Germany"
+    },
+    {
+      "facility": "Universitätsklinikum Augsburg",
+      "city": "Augsburg",
+      "country": "Germany"
+    },
+    {
+      "facility": "Studienzentrale für das MVZ e.K",
+      "city": "Eggenfelden",
+      "country": "Germany"
+    },
+    {
+      "facility": "Universitaetsklinikum Erlangen",
+      "city": "Erlangen",
+      "country": "Germany"
+    },
+    {
+      "facility": "LMU - Klinikum Innenstadt",
+      "city": "München",
+      "country": "Germany"
+    },
+    {
+      "facility": "Klinikum rechts der Isar, TUM München",
+      "city": "München",
+      "country": "Germany"
+    },
+    {
+      "facility": "Caritas-Krankenhaus St. Josef - Frauenheilkunde und Geburtshilfe",
+      "city": "Regensburg",
+      "country": "Germany"
+    },
+    {
+      "facility": "Immanuel Klinik Rüdersdorf",
+      "city": "Rüdersdorf",
+      "country": "Germany"
+    },
+    {
+      "facility": "'Klinikum Esslingen GmbH",
+      "city": "Esslingen am Neckar",
+      "country": "Germany"
+    },
+    {
+      "facility": "'Schwerpunktpraxis Fuer Gynaekologie und Onkologie",
+      "city": "Brandenburg",
+      "country": "Germany"
+    },
+    {
+      "facility": "Klinikum Frankfurt Höchst GmbH",
+      "city": "Frankfurt am Main",
+      "country": "Germany"
+    },
+    {
+      "facility": "Marienhospital Bottrop gGmbH",
+      "city": "Bottrop",
+      "country": "Germany"
+    },
+    {
+      "facility": "GynOnco Duesseldorf",
+      "city": "Düsseldorf",
+      "country": "Germany"
+    },
+    {
+      "facility": "Evang. Kliniken Essen-Mitte",
+      "city": "Essen",
+      "country": "Germany"
+    },
+    {
+      "facility": "Evangelisches Krankenhaus Bethesda",
+      "city": "Mönchengladbach",
+      "country": "Germany"
+    },
+    {
+      "facility": "Marien Hospital Witten",
+      "city": "Witten",
+      "country": "Germany"
+    },
+    {
+      "facility": "Klinikum Worms gGmbH",
+      "city": "Worms",
+      "country": "Germany"
+    },
+    {
+      "facility": "Universitätsklinikum des Saarlandes",
+      "city": "Homburg/Saar",
+      "country": "Germany"
+    },
+    {
+      "facility": "Gemeinschaftspraxis Haematologie - Onkologie",
+      "city": "Dresden",
+      "country": "Germany"
+    },
+    {
+      "facility": "University Hospital Of Leipzig - Frauen- und Kindermedizin",
+      "city": "Leipzig",
+      "country": "Germany"
+    },
+    {
+      "facility": "Universitätsklinikum Schleswig-Holstein, Campus Lübeck",
+      "city": "Lübeck",
+      "country": "Germany"
+    },
+    {
+      "facility": "Praxisklinik Krebsheilkunde",
+      "city": "Berlin",
+      "country": "Germany"
+    },
+    {
+      "facility": "Helios Klinikum Berlin-Buch",
+      "city": "Berlin",
+      "country": "Germany"
+    },
+    {
+      "facility": "Charite-Universitaetsmedizin Berlin - Campus Charite Mitte (CCM)",
+      "city": "Berlin",
+      "country": "Germany"
+    },
+    {
+      "facility": "Staedtisches Klinikum Dessau",
+      "city": "Dessau",
+      "country": "Germany"
+    },
+    {
+      "facility": "Mammazentrum Hamburg MVZ GbR",
+      "city": "Hamburg",
+      "country": "Germany"
+    },
+    {
+      "facility": "Hong Kong Sanatorium & Hospital (HKSH)",
+      "city": "Happy Valley",
+      "country": "Hong Kong"
+    },
+    {
+      "facility": "Pamela Youde Nethersole Eastern Hospital",
+      "city": "Hong Kong",
+      "country": "Hong Kong"
+    },
+    {
+      "facility": "Queen Mary Hospital - Clinical Oncology",
+      "city": "Hong Kong",
+      "country": "Hong Kong"
+    },
+    {
+      "facility": "Prince of Wales Hospital (PWH) - The Chinese University of Hong Kong (CUHK) - Clinical Oncology",
+      "city": "Shatin",
+      "country": "Hong Kong"
+    },
+    {
+      "facility": "University Of Pécs - Oncology dept.",
+      "city": "Pécs",
+      "country": "Hungary"
+    },
+    {
+      "facility": "Békés Megyei Központi Kórház Pándy Kálmán Tagkórház - Oncology",
+      "city": "Gyula",
+      "country": "Hungary"
+    },
+    {
+      "facility": "Bacs-Kiskun Varmegyei Oktatakorhaz",
+      "city": "Kecskemét",
+      "country": "Hungary"
+    },
+    {
+      "facility": "Debreceni Egyetem Klinikai Kozpont",
+      "city": "Debrecen",
+      "country": "Hungary"
+    },
+    {
+      "facility": "Nograd Varmegyei Szent Lazar Korhaz",
+      "city": "Salgótarján",
+      "country": "Hungary"
+    },
+    {
+      "facility": "Zala Vármegyei Szent Rafael Korhaz - Onkologiai Osztaly",
+      "city": "Zalaegerszeg",
+      "country": "Hungary"
+    },
+    {
+      "facility": "Budapesti Uzsoki Utcai Korhaz",
+      "city": "Budapest",
+      "country": "Hungary"
+    },
+    {
+      "facility": "Ospedale Casa Sollievo della Sofferen IRCCS, Opera di San Pio da Pietrelcina",
+      "city": "San Giovanni Rotondo",
+      "country": "Italy"
+    },
+    {
+      "facility": "AOU Cagliari",
+      "city": "Monserrato",
+      "country": "Italy"
+    },
+    {
+      "facility": "Ist.Oncologico del Mediterraneo",
+      "city": "Viagrande",
+      "country": "Italy"
+    },
+    {
+      "facility": "SSD Oncologia Medica Zamagni, IRCCS Azienda Ospedaliero- Universitaria di Bologna, Policlinico di Sant'Orsola",
+      "city": "Bologna",
+      "country": "Italy"
+    },
+    {
+      "facility": "IRST Dino Amadori IRCCS",
+      "city": "Meldola",
+      "country": "Italy"
+    },
+    {
+      "facility": "IRCCS San Gerardo dei Tintori",
+      "city": "Monza",
+      "country": "Italy"
+    },
+    {
+      "facility": "Azienda Sanitaria Locale Napoli 2 Nord",
+      "city": "Frattamaggiore",
+      "country": "Italy"
+    },
+    {
+      "facility": "Centro di Riferimento Oncologico, IRCCS",
+      "city": "Aviano",
+      "country": "Italy"
+    },
+    {
+      "facility": "Fond. Piemonte per l'Oncologia - Istituto di Candiolo IRCCS",
+      "city": "Candiolo",
+      "country": "Italy"
+    },
+    {
+      "facility": "Divisione di Oncologia Medica ASST Spedali Civili di Brescia",
+      "city": "Brescia",
+      "country": "Italy"
+    },
+    {
+      "facility": "Ospedale di Cremona, ASST Cremona",
+      "city": "Cremona",
+      "country": "Italy"
+    },
+    {
+      "facility": "SOD Radioterapia Oncologica, AOU Careggi",
+      "city": "Florence",
+      "country": "Italy"
+    },
+    {
+      "facility": "Ospedale San Martino IRCCS",
+      "city": "Genova",
+      "country": "Italy"
+    },
+    {
+      "facility": "Azienda Unità Sanitaria Locale Toscana Nord Ovest",
+      "city": "Livorno",
+      "country": "Italy"
+    },
+    {
+      "facility": "Ospedale Generale Provinciale di Macerata",
+      "city": "Macerata",
+      "country": "Italy"
+    },
+    {
+      "facility": "Istituto Nazionale dei Tumori,IRCCS",
+      "city": "Milan",
+      "country": "Italy"
+    },
+    {
+      "facility": "Istituto Europeo di Oncologia IRCCS",
+      "city": "Milan",
+      "country": "Italy"
+    },
+    {
+      "facility": "S. C. Oncologia, Centro Oncologico Modenese (COM) - A.O.U. di Modena -Policlinico di Modena",
+      "city": "Modena",
+      "country": "Italy"
+    },
+    {
+      "facility": "Azienda Ospedaliera Universitaria Federico II",
+      "city": "Napoli",
+      "country": "Italy"
+    },
+    {
+      "facility": "IRCCS Istituto Nazionale Tumori Fondazione Pascale",
+      "city": "Napoli",
+      "country": "Italy"
+    },
+    {
+      "facility": "UOC Oncologia - A.O.R.N. \"A. Cardarelli\"",
+      "city": "Napoli",
+      "country": "Italy"
+    },
+    {
+      "facility": "AOU Maggiore della Carità - Oncologia",
+      "city": "Novara",
+      "country": "Italy"
+    },
+    {
+      "facility": "Istituto Oncologico Veneto",
+      "city": "Padua",
+      "country": "Italy"
+    },
+    {
+      "facility": "IRCCS ICS Maugeri",
+      "city": "Pavia",
+      "country": "Italy"
+    },
+    {
+      "facility": "IRCCS Policlinico San Matteo, Università degli studi di Pavia",
+      "city": "Pavia",
+      "country": "Italy"
+    },
+    {
+      "facility": "Ospedale Santa Maria Della Misericordia",
+      "city": "Perugia",
+      "country": "Italy"
+    },
+    {
+      "facility": "PO S.Chiara, AOU Pisana",
+      "city": "Pisa",
+      "country": "Italy"
+    },
+    {
+      "facility": "PO S Carlo, Azienda Ospedaliera Regionale San Carlo - Oncologia",
+      "city": "Potenza",
+      "country": "Italy"
+    },
+    {
+      "facility": "Azienda USL Toscana Centro",
+      "city": "Prato",
+      "country": "Italy"
+    },
+    {
+      "facility": "Azienda Unita Sanitaria Locale della Romagna",
+      "city": "Rimini",
+      "country": "Italy"
+    },
+    {
+      "facility": "Irccs Crob",
+      "city": "Rionero in Vulture",
+      "country": "Italy"
+    },
+    {
+      "facility": "Fondazione PU Campus Biomedico",
+      "city": "Roma",
+      "country": "Italy"
+    },
+    {
+      "facility": "U.O. Ginecologia Oncologica - Fondazione Policlinico A. Gemelli",
+      "city": "Roma",
+      "country": "Italy"
+    },
+    {
+      "facility": "IRCCS Istituto Nazionale Tumori Regina Elena,UOSD Sperimentazioni di fase IV",
+      "city": "Roma",
+      "country": "Italy"
+    },
+    {
+      "facility": "AOCO S. Giovanni - Addolorata",
+      "city": "Roma",
+      "country": "Italy"
+    },
+    {
+      "facility": "Azienda Ospedaliero Universitaria Di Sassari",
+      "city": "Sassari",
+      "country": "Italy"
+    },
+    {
+      "facility": "Azienda Ospedaliera Universitaria Senese",
+      "city": "Siena",
+      "country": "Italy"
+    },
+    {
+      "facility": "SOC Oncologia - P.O. \"Santa Maria della Misericordia\"",
+      "city": "Udine",
+      "country": "Italy"
+    },
+    {
+      "facility": "Ospedale Sacro cuore Don Calabria- Negrar di Valpolicella",
+      "city": "Verona",
+      "country": "Italy"
+    },
+    {
+      "facility": "Universiti Sains Malaysia /ID# 200101",
+      "city": "Kota Bharu",
+      "country": "Malaysia"
+    },
+    {
+      "facility": "Pantai Hospital Kuala Lumpur",
+      "city": "Kuala Lumpur",
+      "country": "Malaysia"
+    },
+    {
+      "facility": "UKM Medical Centre",
+      "city": "Kuala Lumpur",
+      "country": "Malaysia"
+    },
+    {
+      "facility": "Beacon Hospital",
+      "city": "Kuala Lumpur",
+      "country": "Malaysia"
+    },
+    {
+      "facility": "Universiti Malaya Medical Centre",
+      "city": "Kuala Lumpur",
+      "country": "Malaysia"
+    },
+    {
+      "facility": "Institut Kanser Negara",
+      "city": "Putrajaya",
+      "country": "Malaysia"
+    },
+    {
+      "facility": "Hospital Raja Permaisuri Bainun",
+      "city": "Ipoh",
+      "country": "Malaysia"
+    },
+    {
+      "facility": "Hospital Pulau Pinang - Rheumatology",
+      "city": "George Town",
+      "country": "Malaysia"
+    },
+    {
+      "facility": "Institut Perubatan & Pergigian Termaju (IPPT) - USM (Kepala Batas, Pulau Pinang)",
+      "city": "Kepala Batas",
+      "country": "Malaysia"
+    },
+    {
+      "facility": "Hospital Sultan Ismail",
+      "city": "Johor Bahru",
+      "country": "Malaysia"
+    },
+    {
+      "facility": "Hospital Kuala Lumpur",
+      "city": "Kuala Lumpur",
+      "country": "Malaysia"
+    },
+    {
+      "facility": "Mahkota Medical Center",
+      "city": "Malacca",
+      "country": "Malaysia"
+    },
+    {
+      "facility": "Elisabeth-TweeSteden Ziekenhuis",
+      "city": "Tilburg",
+      "country": "Netherlands"
+    },
+    {
+      "facility": "Albert Schweitzer Ziekenhuis Locatie Dordwijk",
+      "city": "Dordrecht",
+      "country": "Netherlands"
+    },
+    {
+      "facility": "Haga Ziekenhuis - Internal Medicine",
+      "city": "The Hague",
+      "country": "Netherlands"
+    },
+    {
+      "facility": "Catharina Ziekenhuis",
+      "city": "Eindhoven",
+      "country": "Netherlands"
+    },
+    {
+      "facility": "Pratia Poznan",
+      "city": "Poznan",
+      "country": "Poland"
+    },
+    {
+      "facility": "Wielkopolskie Centrum Onkologii Oddzial Onkologii Klinicznej i Immunoonkologii",
+      "city": "Poznan",
+      "country": "Poland"
+    },
+    {
+      "facility": "Dolnoslaskie Centrum Onkologii, Pulmonologii i Hematologii - Oddzial Onkologii Klinicznej/Chemioterapii",
+      "city": "Wroclaw",
+      "country": "Poland"
+    },
+    {
+      "facility": "Centrum Onkologii Ziemi Lubelskiej im. sw. Jana z Dukli - I Oddzial Onkologii Klinicznej",
+      "city": "Lublin",
+      "country": "Poland"
+    },
+    {
+      "facility": "Europejskie Centrum Zdrowia Otwock, Szpital im. F. Chopina - Oddział Onkologii Klinicznej",
+      "city": "Otwock",
+      "country": "Poland"
+    },
+    {
+      "facility": "Narodowy Instytut Onkologii im. Marii Sklodowskiej-Curie Panstwowy Instytut Badawczy",
+      "city": "Warsaw",
+      "country": "Poland"
+    },
+    {
+      "facility": "Szpitale Pomorskie Sp. z o.o. Oddzial Onkologii Klinicznej",
+      "city": "Gdynia",
+      "country": "Poland"
+    },
+    {
+      "facility": "IP Clinic Sp. z o.o.",
+      "city": "Lodz",
+      "country": "Poland"
+    },
+    {
+      "facility": "Hospital Beatriz Ângelo. Hospital de Loures - Oncologia Medica",
+      "city": "Loures",
+      "country": "Portugal"
+    },
+    {
+      "facility": "Hospital De Vila Franca De Xira E.P.E.",
+      "city": "Vila Franca de Xira",
+      "country": "Portugal"
+    },
+    {
+      "facility": "IPO Porto FG, EPE",
+      "city": "Porto",
+      "country": "Portugal"
+    },
+    {
+      "facility": "C.H. de Vila Nova de Gaia/Espinho - Oftalmologia",
+      "city": "Vila Nova de Gaia",
+      "country": "Portugal"
+    },
+    {
+      "facility": "CHUC - Centro Hospitalar e Universitário de Coimbra",
+      "city": "Coimbra",
+      "country": "Portugal"
+    },
+    {
+      "facility": "Unidade Local de Saúde do Algarve, E. P. E.",
+      "city": "Faro",
+      "country": "Portugal"
+    },
+    {
+      "facility": "Instituto Portugues de Oncologia de Lisboa Francisco Gentil - Oncologia Medica",
+      "city": "Lisbon",
+      "country": "Portugal"
+    },
+    {
+      "facility": "ULS Lisboa Ocidental (ULSLO)",
+      "city": "Lisbon",
+      "country": "Portugal"
+    },
+    {
+      "facility": "Hospital CUF Descobertas",
+      "city": "Lisbon",
+      "country": "Portugal"
+    },
+    {
+      "facility": "Unidade Local De Saude De Santo Antonio E.P.E.",
+      "city": "Porto",
+      "country": "Portugal"
+    },
+    {
+      "facility": "Hospital da Luz de Setubal",
+      "city": "Setúbal",
+      "country": "Portugal"
+    },
+    {
+      "facility": "Unidade Local de Saúde de Arrábida",
+      "city": "Setúbal",
+      "country": "Portugal"
+    },
+    {
+      "facility": "Centro Hospitalar de Trás-os-Montes e Alto Douro, EPE",
+      "city": "Vila Real",
+      "country": "Portugal"
+    },
+    {
+      "facility": "Institutul Oncologic Prof Dr Ion Chiricuta Cluj-Napoca",
+      "city": "Cluj-Napoca",
+      "country": "Romania"
+    },
+    {
+      "facility": "Oncolab - Medical Oncology",
+      "city": "Craiova",
+      "country": "Romania"
+    },
+    {
+      "facility": "Onco Clinic Consult - Ambulatory",
+      "city": "Craiova",
+      "country": "Romania"
+    },
+    {
+      "facility": "Centrul de Oncologie Sf. Nectarie",
+      "city": "Craiova",
+      "country": "Romania"
+    },
+    {
+      "facility": "Oncomed - Medical Oncology",
+      "city": "Timișoara",
+      "country": "Romania"
+    },
+    {
+      "facility": "Spitalul Clinic Filantropia",
+      "city": "Bucharest",
+      "country": "Romania"
+    },
+    {
+      "facility": "Spitalul Clinic CF Nr 2 Bucuresti",
+      "city": "Bucharest",
+      "country": "Romania"
+    },
+    {
+      "facility": "Memorial Healthcare International",
+      "city": "Bucharest",
+      "country": "Romania"
+    },
+    {
+      "facility": "Radiotherapy Center Cluj",
+      "city": "Floreşti",
+      "country": "Romania"
+    },
+    {
+      "facility": "Institutul Regional de Oncologie Iasi - Medical Oncology",
+      "city": "Iași",
+      "country": "Romania"
+    },
+    {
+      "facility": "National University Hospital",
+      "city": "Singapore",
+      "country": "Singapore"
+    },
+    {
+      "facility": "OncoCare Cancer Centre",
+      "city": "Singapore",
+      "country": "Singapore"
+    },
+    {
+      "facility": "Raffles Hospital",
+      "city": "Singapore",
+      "country": "Singapore"
+    },
+    {
+      "facility": "Curie Oncology (Farrer)",
+      "city": "Singapore",
+      "country": "Singapore"
+    },
+    {
+      "facility": "Chungbuk National University Hospital",
+      "city": "Cheongju-si",
+      "country": "South Korea"
+    },
+    {
+      "facility": "CHA Bundang Medical Center, CHA University",
+      "city": "Seongnam-si",
+      "country": "South Korea"
+    },
+    {
+      "facility": "Gachon University Gil Medical Center",
+      "city": "Incheon",
+      "country": "South Korea"
+    },
+    {
+      "facility": "Severance Hospital, Yonsei University Health System",
+      "city": "Seoul",
+      "country": "South Korea"
+    },
+    {
+      "facility": "Asan Medical Center",
+      "city": "Seoul",
+      "country": "South Korea"
+    },
+    {
+      "facility": "Gangnam Severance Hospital - Oncology",
+      "city": "Seoul",
+      "country": "South Korea"
+    },
+    {
+      "facility": "Korea University Guro Hospital",
+      "city": "Seoul",
+      "country": "South Korea"
+    },
+    {
+      "facility": "Korea University Anam Hospital",
+      "city": "Seoul",
+      "country": "South Korea"
+    },
+    {
+      "facility": "Ewha Womans University Mokdong Hospital",
+      "city": "Seoul",
+      "country": "South Korea"
+    },
+    {
+      "facility": "Inje University Haeundae Paik Hospital",
+      "city": "Busan",
+      "country": "South Korea"
+    },
+    {
+      "facility": "National Cancer Center",
+      "city": "Gyeonggi-do",
+      "country": "South Korea"
+    },
+    {
+      "facility": "Ajou University Hospital",
+      "city": "Gyeonggi-do",
+      "country": "South Korea"
+    },
+    {
+      "facility": "Seoul National University Hospital",
+      "city": "Seoul",
+      "country": "South Korea"
+    },
+    {
+      "facility": "The Catholic University of Korea, Seoul St. Mary's Hospital",
+      "city": "Seoul",
+      "country": "South Korea"
+    },
+    {
+      "facility": "Ulsan University Hospital",
+      "city": "Ulsan",
+      "country": "South Korea"
+    },
+    {
+      "facility": "Hospital Alvaro Cunqueiro",
+      "city": "Vigo",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Universitario Virgen del Rocío",
+      "city": "Seville",
+      "country": "Spain"
+    },
+    {
+      "facility": "H. Virgen de Valme",
+      "city": "Seville",
+      "country": "Spain"
+    },
+    {
+      "facility": "ICO Badalona-Hospital Germans Trias i Pujol",
+      "city": "Badalona",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Universitari General de Catalunya",
+      "city": "Sant Cugat del Vallès",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital de Sant Joan Despi Moises Broggi",
+      "city": "Sant Joan Despí",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Universitario de Canarias",
+      "city": "San Cristóbal de La Laguna",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Universitario Rey Juan Carlos",
+      "city": "Móstoles",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Clínico Universitario Virgen De La Arrixaca",
+      "city": "El Palmar",
+      "country": "Spain"
+    },
+    {
+      "facility": "Fundación Instituto Valenciano Oncologia",
+      "city": "Valencia",
+      "country": "Spain"
+    },
+    {
+      "facility": "Complexo Hospitalario Universitario A Coruña",
+      "city": "A Coruña",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Universitari Vall D Hebron",
+      "city": "Barcelona",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Clinic De Barcelona - Oncología Médica",
+      "city": "Barcelona",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital de La Santa Creu i Sant Pau",
+      "city": "Barcelona",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Universitario Reina Sofia",
+      "city": "Córdoba",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Universitario de Jaén",
+      "city": "Jaén",
+      "country": "Spain"
+    },
+    {
+      "facility": "H.U. Insular Gran Canaria",
+      "city": "Las Palmas de Gran Canaria",
+      "country": "Spain"
+    },
+    {
+      "facility": "H.U Arnau De Vilanova Lleida",
+      "city": "Lleida",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Universitario Lucus Augusti",
+      "city": "Lugo",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Beata Maria Ana",
+      "city": "Madrid",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital General Universitario Gregorio Marañón - Oncology",
+      "city": "Madrid",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Universitario Ramón y Cajal",
+      "city": "Madrid",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Clínico San Carlos",
+      "city": "Madrid",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Universitario Fundacion Jimenez Diaz",
+      "city": "Madrid",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Universitario 12 de Octubre",
+      "city": "Madrid",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Universitario La Paz",
+      "city": "Madrid",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Universitario Virgen De La Victoria",
+      "city": "Málaga",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Regional Universitario de Málaga (Hospital Civil)",
+      "city": "Málaga",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Universitario de Santiago",
+      "city": "Santiago de Compostela",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Universitario Virgen de la Macarena - Oncología Médica",
+      "city": "Seville",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Clinico Universitario De Valencia",
+      "city": "Valencia",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Quironsalud Valencia",
+      "city": "Valencia",
+      "country": "Spain"
+    },
+    {
+      "facility": "Hospital Clínico Universitario Lozano Blesa - Oncología Médica",
+      "city": "Zaragoza",
+      "country": "Spain"
+    },
+    {
+      "facility": "Tumor Zentrum Aarau",
+      "city": "Aarau",
+      "country": "Switzerland"
+    },
+    {
+      "facility": "Kantonsspital Badenv",
+      "city": "Baden",
+      "country": "Switzerland"
+    },
+    {
+      "facility": "Kantonsspital Baselland",
+      "city": "Liestal",
+      "country": "Switzerland"
+    },
+    {
+      "facility": "Universitätsspital Basel",
+      "city": "Basel",
+      "country": "Switzerland"
+    },
+    {
+      "facility": "HOCH Health Ostschweiz - Kantonsspital St.Gallen",
+      "city": "Sankt Gallen",
+      "country": "Switzerland"
+    },
+    {
+      "facility": "Centre Hospitalier Universitaire Vaudois (CHUV)Département d'oncologie",
+      "city": "Lausanne",
+      "country": "Switzerland"
+    },
+    {
+      "facility": "Kantonsspital Winterthur",
+      "city": "Winterthur",
+      "country": "Switzerland"
+    },
+    {
+      "facility": "Brust-Zentrum AG Zurich",
+      "city": "Zurich",
+      "country": "Switzerland"
+    },
+    {
+      "facility": "Inselspital, Universitätsspital Bern",
+      "city": "Bern",
+      "country": "Switzerland"
+    },
+    {
+      "facility": "Hopitaux Universitaires de Geneve (HUG) - Hopital Cantonal",
+      "city": "Geneva",
+      "country": "Switzerland"
+    },
+    {
+      "facility": "Spitaeler Schaffhausen Kantonspital",
+      "city": "Schaffhausen",
+      "country": "Switzerland"
+    },
+    {
+      "facility": "Universitätsspital Zürich",
+      "city": "Zurich",
+      "country": "Switzerland"
+    },
+    {
+      "facility": "Kuang Tien General Hospital - Shalu Xiangshang Division - Hemato-Oncology",
+      "city": "Taichung",
+      "country": "Taiwan"
+    },
+    {
+      "facility": "Taipei Tzu Chi Hospital, Buddhist Tzu Chi Medical Foundation",
+      "city": "New Taipei City",
+      "country": "Taiwan"
+    },
+    {
+      "facility": "Taipei Medical University - Shuang Ho Hospital Ministry of Health and Welfare - Hematology & Oncology",
+      "city": "New Taipei City",
+      "country": "Taiwan"
+    },
+    {
+      "facility": "Taipei Veterans General Hospital - Hematology",
+      "city": "Taipei City",
+      "country": "Taiwan"
+    },
+    {
+      "facility": "National Defense Medical Center (NDMC) - Tri-Service General Hospital - Neihu Branch",
+      "city": "Taipei City",
+      "country": "Taiwan"
+    },
+    {
+      "facility": "Koo Foundation Sun Yat-Sen Cancer Center - Hematology",
+      "city": "Taipei",
+      "country": "Taiwan"
+    },
+    {
+      "facility": "Chang Gung Medical Foundation - LinKou Chang Gung Memorial Hospital - Breast Surgery",
+      "city": "Taiyuan",
+      "country": "Taiwan"
+    },
+    {
+      "facility": "Changhua Christian Medical Foundation Changhua Christian Hospital",
+      "city": "Changhua",
+      "country": "Taiwan"
+    },
+    {
+      "facility": "China Medical University Hospital - Breast Surgery",
+      "city": "Taichung",
+      "country": "Taiwan"
+    },
+    {
+      "facility": "National Cheng Kung University Hospital",
+      "city": "Tainan",
+      "country": "Taiwan"
+    },
+    {
+      "facility": "Chi Mei Medical Center - Liouying - Oncology",
+      "city": "Tainan",
+      "country": "Taiwan"
+    },
+    {
+      "facility": "National Taiwan University Hospital - Surgery",
+      "city": "Taipei",
+      "country": "Taiwan"
+    },
+    {
+      "facility": "Baskent Universitesi Adana Uygulama ve Arastirma Merkezi",
+      "city": "Adana",
+      "country": "Turkey (Türkiye)"
+    },
+    {
+      "facility": "Sakarya Egit ve Aras Hast",
+      "city": "Sakarya",
+      "country": "Turkey (Türkiye)"
+    },
+    {
+      "facility": "Dr Abdurrahman Yurtaslan EAH",
+      "city": "Ankara",
+      "country": "Turkey (Türkiye)"
+    },
+    {
+      "facility": "Memorial Ankara Hastanesi",
+      "city": "Ankara",
+      "country": "Turkey (Türkiye)"
+    },
+    {
+      "facility": "Ankara City Hospital - Medical Oncology",
+      "city": "Ankara",
+      "country": "Turkey (Türkiye)"
+    },
+    {
+      "facility": "Prof. Dr. Suleyman Yalcin Sehir Hastanesi",
+      "city": "Kadıköy",
+      "country": "Turkey (Türkiye)"
+    },
+    {
+      "facility": "VM MedicalPark Pendik Hospital",
+      "city": "Istanbul",
+      "country": "Turkey (Türkiye)"
+    },
+    {
+      "facility": "Dokuz Eylul Universitesi - Tip Fakultesi",
+      "city": "Balçova",
+      "country": "Turkey (Türkiye)"
+    },
+    {
+      "facility": "Kocaeli Uni Egt ve Uyg Hast",
+      "city": "İzmit",
+      "country": "Turkey (Türkiye)"
+    },
+    {
+      "facility": "Necmettin Erbakan Universitesi Tip Fakultesi Hastanesi",
+      "city": "Konya",
+      "country": "Turkey (Türkiye)"
+    },
+    {
+      "facility": "VM Medical Park Mersin Hastanesi",
+      "city": "Mersin",
+      "country": "Turkey (Türkiye)"
+    },
+    {
+      "facility": "Medical Park Seyhan Hospital",
+      "city": "Adana",
+      "country": "Turkey (Türkiye)"
+    },
+    {
+      "facility": "Gazi Uni Hast",
+      "city": "Ankara",
+      "country": "Turkey (Türkiye)"
+    },
+    {
+      "facility": "Adana Sehir Egitim ve Arastirma Hastanesi",
+      "city": "Adana",
+      "country": "Turkey (Türkiye)"
+    },
+    {
+      "facility": "Ankara Etlik Sehir Hastanesi - Tıbbi Onkoloji",
+      "city": "Ankara",
+      "country": "Turkey (Türkiye)"
+    },
+    {
+      "facility": "Hacettepe University Medical Faculty - Medical Oncology",
+      "city": "Ankara",
+      "country": "Turkey (Türkiye)"
+    },
+    {
+      "facility": "Gulhane Training and Research Hospital",
+      "city": "Ankara",
+      "country": "Turkey (Türkiye)"
+    },
+    {
+      "facility": "Ankara Universitesi Tip Fakultesi Cebeci Arastirma Ve Uygulama Hastanesi",
+      "city": "Ankara",
+      "country": "Turkey (Türkiye)"
+    },
+    {
+      "facility": "Adnan Menderes Universitesi - Uygulama ve Arastirma Hastanesi",
+      "city": "Aydin",
+      "country": "Turkey (Türkiye)"
+    },
+    {
+      "facility": "Dicle Universitesi Hastanesi",
+      "city": "Diyarbakır",
+      "country": "Turkey (Türkiye)"
+    },
+    {
+      "facility": "Medical Park Florya Hastanesi",
+      "city": "Istanbul",
+      "country": "Turkey (Türkiye)"
+    },
+    {
+      "facility": "Medical Point Izmir Hospital",
+      "city": "Izmir",
+      "country": "Turkey (Türkiye)"
+    },
+    {
+      "facility": "VM Medical Park Samsun Hospital - Medical oncology",
+      "city": "Samsun",
+      "country": "Turkey (Türkiye)"
+    },
+    {
+      "facility": "Royal Cornwall Hospital (RCH) - Sunrise Centre",
+      "city": "Truro",
+      "country": "United Kingdom"
+    },
+    {
+      "facility": "Whittington Health NHS Trust - Whittington Hospital",
+      "city": "London",
+      "country": "United Kingdom"
+    },
+    {
+      "facility": "Cheltenham General Hospital",
+      "city": "Cheltenham",
+      "country": "United Kingdom"
+    },
+    {
+      "facility": "Mount Vernon Cancer Centre - Main Site",
+      "city": "Northwood",
+      "country": "United Kingdom"
+    },
+    {
+      "facility": "Blackpool Victoria Hospital",
+      "city": "Blackpool",
+      "country": "United Kingdom"
+    },
+    {
+      "facility": "Royal Preston Hospital",
+      "city": "Preston",
+      "country": "United Kingdom"
+    },
+    {
+      "facility": "University College London Hospitals",
+      "city": "London",
+      "country": "United Kingdom"
+    },
+    {
+      "facility": "St John's Hospital - NHS Lothian",
+      "city": "Livingston",
+      "country": "United Kingdom"
+    },
+    {
+      "facility": "Musgrove Park Hospital",
+      "city": "Taunton",
+      "country": "United Kingdom"
+    },
+    {
+      "facility": "Western General Hospital",
+      "city": "Edinburgh",
+      "country": "United Kingdom"
+    },
+    {
+      "facility": "Leeds Cancer Centre",
+      "city": "Leeds",
+      "country": "United Kingdom"
+    },
+    {
+      "facility": "St Bartholomew's Hospital",
+      "city": "London",
+      "country": "United Kingdom"
+    },
+    {
+      "facility": "Maidstone Hospital Kent Oncology Centre",
+      "city": "Maidstone",
+      "country": "United Kingdom"
+    },
+    {
+      "facility": "University Hospital Dresden, Department of Medicine I",
+      "city": "Dresden",
+      "country": "Germany"
+    },
+    {
+      "facility": "University Hospital Heidelberg, Internal Medicine V",
+      "city": "Heidelberg",
+      "country": "Germany"
+    }
+  ]
+}
